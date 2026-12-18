@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "nature",
+      "titleTr": "Doğa",
+      "titleEn": "Nature"
+    },
+    {
+      "id": "space",
+      "titleTr": "Uzay",
+      "titleEn": "Space"
+    },
+    {
+      "id": "ocean",
+      "titleTr": "Okyanus",
+      "titleEn": "Ocean"
+    },
+    {
+      "id": "abstract",
+      "titleTr": "Soyut",
+      "titleEn": "Abstract"
+    },
+    {
+      "id": "minimal",
+      "titleTr": "Minimal",
+      "titleEn": "Minimal"
+    },
+    {
+      "id": "pastel",
+      "titleTr": "Pastel",
+      "titleEn": "Pastel"
+    }
+  ],
+  "items": [
+    {
+      "id": "ocean-bioluminescence",
+      "category": "ocean",
+      "thumbURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/thumb/ocean-bioluminescence.jpg",
+      "fullURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/full/ocean-bioluminescence.jpg",
+      "premium": false,
+      "palette": [
+        "#030D19",
+        "#031B2C",
+        "#064654",
+        "#0F7689",
+        "#19BDC9"
+      ]
+    },
+    {
+      "id": "nature-cedars",
+      "category": "nature",
+      "thumbURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/thumb/nature-cedars.jpg",
+      "fullURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/full/nature-cedars.jpg",
+      "premium": false,
+      "palette": [
+        "#CCB8A6",
+        "#A68E72",
+        "#272513",
+        "#473F20",
+        "#79633F"
+      ]
+    },
+    {
+      "id": "space-lunar",
+      "category": "space",
+      "thumbURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/thumb/space-lunar.jpg",
+      "fullURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/full/space-lunar.jpg",
+      "premium": true,
+      "palette": [
+        "#051528",
+        "#10243B",
+        "#203A54",
+        "#3C5973",
+        "#648098"
+      ]
+    },
+    {
+      "id": "minimal-canyon",
+      "category": "minimal",
+      "thumbURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/thumb/minimal-canyon.jpg",
+      "fullURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/full/minimal-canyon.jpg",
+      "premium": false,
+      "palette": [
+        "#A14637",
+        "#4B0F05",
+        "#BB5A4C",
+        "#D0766A",
+        "#6D1D0F"
+      ]
+    },
+    {
+      "id": "pastel-morning",
+      "category": "pastel",
+      "thumbURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/thumb/pastel-morning.jpg",
+      "fullURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/full/pastel-morning.jpg",
+      "premium": false,
+      "palette": [
+        "#AFB1E3",
+        "#CAA0B5",
+        "#F5C0B9",
+        "#D4C5E2",
+        "#A68DAD"
+      ]
+    },
+    {
+      "id": "abstract-inlay",
+      "category": "abstract",
+      "thumbURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/thumb/abstract-inlay.jpg",
+      "fullURL": "https://nihatbasmaci.github.io/wallpaper-exclusive/collection/full/abstract-inlay.jpg",
+      "premium": true,
+      "palette": [
+        "#011B30",
+        "#1D4554",
+        "#C4C0AE",
+        "#74786A",
+        "#2E6F81"
+      ]
+    }
+  ]
+}

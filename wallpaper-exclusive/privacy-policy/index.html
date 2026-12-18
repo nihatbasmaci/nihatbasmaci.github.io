@@ -17,7 +17,7 @@
 <h2>Kısaca</h2>
 <p>Hesap oluşturmazsın. Fotoğraf kitaplığını okumayız. Seni uygulamalar arasında izlemeyiz.</p>
 <h2>Yapay zekâ ile üretim</h2>
-<p>Bir görsel ürettiğinde seçtiğin stil, yazdığın kısa konu ve renk tercihin sunucumuza (Cloudflare Worker) gider; oradan görseli üreten fal.ai'ye iletilir. Uygulama senin hiçbir fotoğrafını göndermez. Konu metinleri üretimden önce kontrol edilir; uygunsuz konular reddedilir. Üretilen görseller yalnızca cihazında saklanır; sunucumuz görselleri saklamaz.</p>
+<p>Onay verdiğinde seçtiğin stil, yazdığın kısa konu ve renk tercihin sunucumuza (Cloudflare Worker) gider ve görseli üretmesi için fal.ai ile paylaşılır. Konu alanına kişisel bilgi yazma. Bu izni <em>Kitim → Ayarlar</em> bölümünden kaldırabilirsin. Uygulama fotoğraflarını göndermez. Konu metinleri üretimden önce kontrol edilir; uygunsuz konular reddedilir. Uygulamamız üretilen görselleri cihazına kaydeder.</p>
 <h2>Sunucuda tuttuğumuz veriler</h2>
 <ul>
 <li><strong>Kötüye kullanım günlüğü, 30 gün:</strong> karma (hash) hale getirilmiş cihaz kimliği, stil, konu metni ve güvenlik işaretleri. 30 gün sonra silinir.</li>
@@ -49,7 +49,7 @@
 <h2>In short</h2>
 <p>There are no accounts. We never read your photo library. We do not track you across apps.</p>
 <h2>AI generation</h2>
-<p>When you generate an image, the style you pick, the short subject you type and your colour choice are sent to our server (a Cloudflare Worker), which forwards them to fal.ai, the service that generates the image. The app sends none of your photos. Prompts are moderated before generation and unsuitable ones are rejected. Generated images are stored on your device only; our server does not store the images.</p>
+<p>With your permission, your style, short prompt and colour choices go to our server (a Cloudflare Worker) and are shared with fal.ai to create the image. Keep personal information out of the prompt. You can revoke this permission in <em>My Kit → Settings</em>. The app does not send your photos. Prompts are moderated before generation and unsuitable ones are rejected. Our app saves generated images to your device.</p>
 <h2>What our server keeps</h2>
 <ul>
 <li><strong>Abuse log, 30 days:</strong> a hashed device identifier, style, subject text and safety flags. Deleted after 30 days.</li>

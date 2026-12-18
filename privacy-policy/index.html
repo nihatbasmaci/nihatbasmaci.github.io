@@ -32,9 +32,10 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 29 October 2026</p>
+<p class="updated">Last updated: 18 December 2026</p>
 
-<p>This Privacy Policy describes what information Nova IPTV and Apex IPTV (the "Application") collect,
+<p>This Privacy Policy describes what information Nova IPTV and Apex IPTV (the "Application") collect
+on iPhone, iPad and Apple TV and, for Apex IPTV, on Android phones, tablets and Android TV,
 why, who receives it, how long it is kept, and what choices and rights You have. The Application is
 published by Nihat Basmacı, an individual developer based in Turkey ("We", "Us", "Our"). We are the
 data controller for the processing described here.</p>
@@ -48,8 +49,9 @@ playlists, credentials, watch history and favourites stay on Your Device (and, i
 on, in Your own iCloud). We collect usage and crash diagnostics, connection-failure diagnostics and the
 purchase records needed to restore Your Premium access. If You open the in-app support chat, what You
 type is stored so that We can answer. If You turn on the optional AI features, channel names from Your
-playlist are sent to an AI provider. The Application shows no advertisements, uses no advertising
-identifier and does not track You across other apps or websites. We do not sell Your personal data.</p>
+playlist are sent to an AI provider. Without Premium, the Application shows advertisements from Google
+AdMob on iPhone, iPad and Android phones and tablets; Premium shows none, and Apple TV and Android TV
+show none. We do not sell Your personal data.</p>
 </div>
 
 <h2>Interpretation and Definitions</h2>
@@ -66,8 +68,8 @@ singular or in plural.</p>
   <li><strong>Publisher</strong> (referred to as "We", "Us" or "Our") refers to Nihat Basmacı, the
       individual developer who publishes the Application. There is no company behind the Application.</li>
   <li><strong>Country</strong> refers to: Turkey.</li>
-  <li><strong>Device</strong> means any device that can access the Service, such as an iPhone, iPad or
-      Apple TV.</li>
+  <li><strong>Device</strong> means any device that can access the Service, such as an iPhone, iPad, Apple TV,
+      Android phone or tablet, or Android TV.</li>
   <li><strong>Personal Data</strong> is any information that relates to an identified or identifiable
       individual.</li>
   <li><strong>Premium</strong> means the paid access unlocked by an in-app purchase.</li>
@@ -84,13 +86,28 @@ account system. Any playlist address, username or password You enter in order to
 media provider is stored on Your Device and is transmitted only to the provider You have chosen. We do
 not receive, store or have access to those credentials, and We do not receive the content You play.</p>
 
-<h2>No Advertising and No Tracking</h2>
-<p>The Application contains no advertising of any kind. It does not use an advertising network, does not
-read the advertising identifier (IDFA), does not show the App Tracking Transparency prompt, and does not
-link data about You with data from other companies' apps or websites for advertising or measurement
-purposes. The Apple Search Ads attribution described below tells Us only which Apple campaign, if any,
-led to the installation; Apple designs it so that it does not identify You and it is not "tracking" in the
-App Store sense.</p>
+<h2>Advertising</h2>
+<p>The free version of the Application shows advertisements served by Google AdMob on iPhone, iPad and
+Android phones and tablets: an optional rewarded video that You can choose to watch for extra free
+watching time, a full-screen ad once after You add Your first playlist, and an occasional ad when You
+open the Application. Ads never interrupt a video while it plays, and none are shown to Devices with Premium, or on
+Apple TV and Android TV.</p>
+<ul>
+  <li><strong>Consent.</strong> In the European Economic Area, the United Kingdom and Switzerland, and
+      wherever else the law requires it, the Application shows Google's consent form before any ad is
+      requested. You can change Your choice at any time under Settings › Privacy choices. Without consent,
+      Google may show only limited or non-personalised ads, or none.</li>
+  <li><strong>iPhone and iPad.</strong> The Application asks for App Tracking Transparency permission only
+      when You choose to watch a rewarded video. Only if You allow it can AdMob read Your device's
+      advertising identifier (IDFA); otherwise it cannot, and You still get the reward.</li>
+  <li><strong>Android.</strong> AdMob can read Your device's advertising identifier. You can reset or
+      delete it, or opt out of personalised ads, in Android Settings › Privacy › Ads (the wording differs
+      between devices).</li>
+</ul>
+<p>Apart from Google AdMob, the Application does not link data about You with data from other companies'
+apps or websites for advertising. Firebase Analytics in the Application does not collect the advertising
+identifier. The Apple Search Ads attribution described below tells Us only which Apple campaign, if any,
+led to the installation; Apple designs it so that it does not identify You.</p>
 
 <h2>What We Collect and Who Receives It</h2>
 <p>Everything below is listed per Service Provider so that You can see exactly what leaves Your Device.
@@ -102,6 +119,11 @@ Each provider processes data under its own privacy policy.</p>
       diagnostics, whether the Device has Premium, and the host name (never the username or password) of
       the playlist server You connect to, which We use to understand connection failures. Google may
       derive an approximate region from Your IP address. You can turn this off (see "Your Choices").</li>
+  <li><strong>Google AdMob (free version, not on Apple TV or Android TV)</strong> — to choose, show and
+      measure ads and to prevent ad fraud, Google receives Your IP address (from which it can derive an
+      approximate location), information about Your Device and the Application, Your interactions with
+      ads, and, where You allowed it (see "Advertising"), the advertising identifier. Google processes
+      this data under its own privacy policy: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</li>
   <li><strong>Google Firestore (Our own database)</strong> — receives (a) a connection-error record when a
       playlist fails to load: time, error type, the playlist address with credentials removed, the host
       name, the HTTP status, the Application version, the network type (Wi-Fi or cellular) and a
@@ -110,8 +132,8 @@ Each provider processes data under its own privacy policy.</p>
   <li><strong>RevenueCat</strong> — manages in-app purchases. It records the purchase, the selected plan,
       the transaction status and a device-scoped identifier so that Your Premium access can be recognised
       and restored. It also receives the Firebase app-instance identifier and the Apple Search Ads
-      attribution token. Payment card details are handled entirely by Apple and are never seen by or
-      shared with Us or RevenueCat.</li>
+      attribution token. Payment card details are handled entirely by Apple, or by Google Play on
+      Android, and are never seen by or shared with Us or RevenueCat.</li>
   <li><strong>Apple Search Ads attribution and SKAdNetwork</strong> — on first launch the Application asks
       Apple for an attribution token and reports conversion values through Apple's SKAdNetwork. This tells
       Us which campaign, if any, led to the installation. It does not identify You and is not tracking.</li>
@@ -140,7 +162,8 @@ Each provider processes data under its own privacy policy.</p>
       fields) are synchronised between Your own devices through Your own iCloud private database. The data
       lives in Your iCloud account; We cannot read it. Turn it off in Settings; delete it with "Delete my
       data" in Settings, or by removing the Application's iCloud data in iOS Settings › your name › iCloud
-      › Manage Storage.</li>
+      › Manage Storage. If a
+      Device holds premium and iCloud sync is on, its purchase identifier is also stored there, so that "Restore Purchases" on Your other devices can confirm that purchase with RevenueCat.</li>
 </ul>
 
 <h2>In-App Support Chat</h2>
@@ -159,17 +182,32 @@ months after the last message.</p>
 
 <h2>Identifiers</h2>
 <p>The Application generates three random identifiers and stores them in the Device Keychain: a purchase
-identifier used by RevenueCat, the support conversation identifier and an identifier for the AI relay.
+identifier used by RevenueCat (also stored in Your iCloud private database when that Device holds premium and iCloud sync is on; it is kept there for up to 180 days after it was last refreshed and is removed by Delete my data), the support conversation identifier and an identifier for the AI relay.
 They are not derived from You or Your Apple Account, but they survive deleting and reinstalling the
 Application. A short hash derived from the purchase identifier (the "device hash") is attached to the
 connection-error diagnostics and to the support device record so that We can match a support request
 with the errors that Device reported. The hash is pseudonymous, not anonymous: it does not name You, but
 it consistently identifies one Device. "Delete my data" in Settings resets all three identifiers.</p>
 
+<h2>Apex IPTV on Android</h2>
+<p>The Android version has fewer features, so less leaves the Device. It has no support chat, no AI
+features, no iCloud sync and no sports scores, and it sends no connection-error records to Firestore.
+What it does send: Firebase Analytics and Crashlytics (which You can turn off), Google AdMob (see
+"Advertising"), RevenueCat with Google Play Billing for purchases, and TMDB title searches, each as
+described above. RevenueCat identifies the Device with a random identifier kept in the Application's
+storage; it is removed when You uninstall the Application. Purchases are made through Google Play and are
+cancelled or refunded there. The Apple-specific items above (Apple Search Ads, SKAdNetwork, App Check with
+DeviceCheck, Keychain and iCloud) do not apply on Android.</p>
+
 <h2>Your Choices</h2>
 <ul>
   <li><strong>Share usage analytics</strong> (Settings › Privacy) — turn off to stop Firebase Analytics and
       Crashlytics from collecting anything on this Device.</li>
+  <li><strong>Privacy choices</strong> (Settings, shown where the law requires consent for ads) — change
+      or withdraw Your advertising consent.</li>
+  <li><strong>Advertising identifier</strong> — on iPhone and iPad, allow or deny tracking for the
+      Application in iOS Settings › Privacy &amp; Security › Tracking; on Android, reset or delete it in
+      Android Settings › Privacy › Ads. Premium removes all ads.</li>
   <li><strong>AI features</strong> (Settings) — off by default. Turn on to enable the AI channel organiser;
       turn off to stop all AI calls.</li>
   <li><strong>Your devices</strong> (Settings) — turn iCloud sync off to keep Your data on this Device
@@ -193,7 +231,8 @@ retain it.</p>
   <tr><td>Crash reports (Crashlytics)</td><td>90 days</td></tr>
   <tr><td>Connection-error diagnostics (Firestore)</td><td>90 days</td></tr>
   <tr><td>Support chat and device record</td><td>12 months after the last message, or until You delete it</td></tr>
-  <tr><td>Purchase records (RevenueCat, Apple)</td><td>As long as needed to honour the purchase, plus any legal retention period</td></tr>
+  <tr><td>Advertising data (Google AdMob)</td><td>Under Google's own retention policy</td></tr>
+  <tr><td>Purchase records (RevenueCat, Apple, Google Play)</td><td>As long as needed to honour the purchase, plus any legal retention period</td></tr>
   <tr><td>AI relay request counters</td><td>2 days</td></tr>
   <tr><td>AI relay IP hash</td><td>10 minutes</td></tr>
   <tr><td>iCloud sync data</td><td>In Your own iCloud, until You delete it</td></tr>
@@ -205,10 +244,11 @@ retain it.</p>
   <li><strong>Performance of a contract</strong> — recording and restoring the Premium access You
       purchased, and answering Your support requests.</li>
   <li><strong>Legitimate interests</strong> — crash and connection diagnostics, understanding which
-      features are used, keeping the AI relay and Our database safe from abuse.</li>
+      features are used, keeping the AI relay and Our database safe from abuse, and funding the free
+      version with ads where the law does not require consent.</li>
   <li><strong>Consent</strong> — the AI features (opt-in in Settings), iCloud sync (which You can turn
-      off), and usage analytics where Your country requires consent. You can withdraw consent at any time
-      in Settings.</li>
+      off), and usage analytics where Your country requires consent, and advertising where Your country requires
+      consent (Google's consent form). You can withdraw consent at any time in Settings.</li>
 </ul>
 
 <h2>Your Rights</h2>
@@ -247,7 +287,8 @@ absolute security.</p>
 
 <h2>Children's Privacy</h2>
 <p>The Service does not address anyone under the age of 13, and the Application is rated 17+ on the App
-Store because the content You add to it is not restricted by Us. We do not knowingly collect personally
+Store and intended for adults (18+) on Google Play, because the content You add to it is not restricted
+by Us. We do not knowingly collect personally
 identifiable information from anyone under the age of 13. If You are a parent or guardian and You are
 aware that Your child has provided Us with personal data, please contact Us. If We become aware that We
 have collected personal data from anyone under the age of 13 without verification of parental consent,
@@ -270,7 +311,9 @@ necessary to comply with a legal obligation, to protect and defend Our rights or
 investigate possible wrongdoing in connection with the Service, to protect the personal safety of users
 of the Service or the public, or to protect against legal liability.</p>
 
-<p><strong>We do not sell Your personal data.</strong></p>
+<p><strong>We do not sell Your personal data.</strong> Where a US state privacy law treats personalised
+advertising as "selling" or "sharing" personal data, You can opt out of it as described under
+"Advertising identifier" in "Your Choices", or by buying Premium.</p>
 
 <h2>Links to Other Websites</h2>
 <p>The Service may contain links to other websites that are not operated by Us. If You click a

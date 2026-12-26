@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore 738 recipes, plan meals from your pantry and track nutrition with Sofra for iPhone. 12 languages. No ads or account required.">
+<meta name="description" content="Explore 738 recipes, plan meals from your pantry and track nutrition with Sofra for iPhone. 12 languages. Free diary, optional Sofra Plus subscriptions and rewarded ads.">
 <title>Sofra · Calorie &amp; Meal Tracker</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#133a30;background:#f7f7ef;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header,main,footer{max-width:1180px;margin:auto;padding:24px clamp(18px,4vw,54px)}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}header{font:bold 36px Georgia,serif}select{font:500 16px system-ui;color:inherit;border-radius:30px;border:1px solid #b7c7ba;padding:10px 14px;background:white;max-width:58vw}main{display:grid;grid-template-columns:1fr 1.06fr;gap:clamp(25px,5vw,74px);align-items:center;padding-block:clamp(24px,6vw,90px)}h1{font:700 clamp(42px,5.6vw,72px)/1.05 Georgia,serif;letter-spacing:-.035em;text-wrap:balance;margin:.34em 0;overflow-wrap:anywhere}p{margin:1em 0}.sub{font-weight:650;color:#08654a}.details{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.details span{background:#d9f3c2;border-radius:24px;padding:7px 15px;font-weight:650}.details span+span{background:#fce4cb}small,footer{font-size:15px;color:#435d55}img{display:block;width:100%;height:auto;border-radius:26px}a{color:#075b48;text-underline-offset:4px}footer{border-top:1px solid #d5e0d8}html[dir=rtl] h1{letter-spacing:normal;line-height:1.32}@media(max-width:790px){main{grid-template-columns:1fr;padding-top:8px}img{max-width:600px;justify-self:center}header{font-size:31px}.details{margin:16px 0}}
@@ -17,7 +17,7 @@
 <h1 id="title">What can you cook tonight?</h1>
 <p id="copy">Find a recipe using what you have, adjust portions and save your meal. Review photo estimates on your iPhone before you log them.</p>
 <div class="details"><span id="recipes">738 recipes</span><span id="languages">12 languages</span></div>
-<small id="note">No ads or account required. New subscription sales are disabled.</small>
+<small id="note">The diary is free. Adults can subscribe to Sofra Plus for unlimited weekly plans, custom portions and receipt scanning. Monthly or yearly subscriptions renew automatically until canceled. Without Plus, adults can choose to watch an ad to earn one weekly plan per day.</small>
 </section>
 <img id="image" width="600" height="435" alt="Sofra on iPhone" src="preview/en.png">
 </main>
@@ -31,7 +31,7 @@ const strings = {
   "Find a recipe using what you have, adjust portions and save your meal. Review photo estimates on your iPhone before you log them.",
   "recipes",
   "languages",
-  "No ads or account required. New subscription sales are disabled.",
+  "The diary is free. Adults can subscribe to Sofra Plus for unlimited weekly plans, custom portions and receipt scanning. Monthly or yearly subscriptions renew automatically until canceled. Without Plus, adults can choose to watch an ad to earn one weekly plan per day.",
   "Support",
   "Privacy",
   "Language",
@@ -45,7 +45,7 @@ const strings = {
   "Evdeki malzemelerle tarif bul, porsiyonu ayarla ve öğününü kaydet. Fotoğraftan yapılan tahminleri kaydetmeden önce iPhone’unda kontrol et.",
   "tarif",
   "dil",
-  "Reklam yok. Hesap gerekmez. Yeni abonelik satışları kapalı.",
+  "Günlük ücretsizdir. Yetişkinler sınırsız haftalık plan, kişisel porsiyonlar ve fiş tarama için Sofra Plus’a abone olabilir. Aylık veya yıllık abonelik iptal edilene kadar otomatik yenilenir. Plus kullanmayan yetişkinler isteğe bağlı reklam izleyerek günde bir haftalık plan hakkı kazanabilir.",
   "Destek",
   "Gizlilik",
   "Dil",
@@ -59,7 +59,7 @@ const strings = {
   "Finde Rezepte für deine Vorräte, passe die Portionen an und trage dein Essen ein. Prüfe die Schätzungen aus Fotos vor dem Speichern auf deinem iPhone.",
   "Rezepte",
   "Sprachen",
-  "Ohne Werbung und ohne Konto. Neue Abos sind derzeit deaktiviert.",
+  "Das Tagebuch ist kostenlos. Sofra Plus bietet Erwachsenen unbegrenzt Wochenpläne, eigene Portionen und einen Bonscanner. Das Monats- oder Jahresabo verlängert sich automatisch bis zur Kündigung. Ohne Plus können Erwachsene freiwillig einen Werbespot ansehen und so täglich einen Wochenplan freischalten.",
   "Hilfe",
   "Datenschutz",
   "Sprache",
@@ -73,7 +73,7 @@ const strings = {
   "Busca recetas con lo que tienes en casa, ajusta las raciones y registra la comida. Revisa las estimaciones de las fotos en tu iPhone antes de guardarlas.",
   "recetas",
   "idiomas",
-  "Sin anuncios ni cuenta. Las nuevas suscripciones están desactivadas.",
+  "El diario es gratis. Sofra Plus ofrece a los adultos planes semanales ilimitados, porciones personalizadas y escaneo de recibos. La suscripción mensual o anual se renueva automáticamente hasta que se cancele. Sin Plus, los adultos pueden optar por ver un anuncio para desbloquear un plan semanal al día.",
   "Ayuda",
   "Privacidad",
   "Idioma",
@@ -87,7 +87,7 @@ const strings = {
   "Trouvez une recette avec ce que vous avez, ajustez les portions et notez votre repas. Vérifiez les estimations à partir des photos sur votre iPhone avant de les enregistrer.",
   "recettes",
   "langues",
-  "Sans publicité et sans compte. Les nouveaux abonnements sont désactivés.",
+  "Le journal est gratuit. Sofra Plus offre aux adultes des menus hebdomadaires illimités, des portions personnalisées et la lecture des tickets de caisse. L’abonnement mensuel ou annuel se renouvelle automatiquement jusqu’à résiliation. Sans Plus, les adultes peuvent regarder une publicité pour débloquer un menu hebdomadaire par jour.",
   "Assistance",
   "Confidentialité",
   "Langue",
@@ -101,7 +101,7 @@ const strings = {
   "Encontre receitas com o que você tem em casa, ajuste as porções e registre a refeição. Confira as estimativas das fotos no iPhone antes de salvar.",
   "receitas",
   "idiomas",
-  "Sem anúncios e sem conta. Novas assinaturas estão desativadas.",
+  "O diário é gratuito. O Sofra Plus oferece aos adultos planos semanais ilimitados, porções personalizadas e leitura de recibos. A assinatura mensal ou anual é renovada automaticamente até o cancelamento. Sem o Plus, adultos podem optar por assistir a um anúncio para liberar um plano semanal por dia.",
   "Suporte",
   "Privacidade",
   "Idioma",
@@ -115,7 +115,7 @@ const strings = {
   "Trova una ricetta con quello che hai, regola le porzioni e registra il pasto. Controlla le stime dalle foto sul tuo iPhone prima di salvarle.",
   "ricette",
   "lingue",
-  "Niente pubblicità, nessun account. I nuovi abbonamenti sono disattivati.",
+  "Il diario è gratuito. Sofra Plus offre agli adulti piani settimanali illimitati, porzioni personalizzate e scansione degli scontrini. L’abbonamento mensile o annuale si rinnova automaticamente fino alla disdetta. Senza Plus gli adulti possono scegliere di guardare una pubblicità per sbloccare un piano settimanale al giorno.",
   "Assistenza",
   "Privacy",
   "Lingua",
@@ -129,7 +129,7 @@ const strings = {
   "Zoek een recept met wat je in huis hebt, pas de porties aan en noteer je maaltijd. Controleer de schattingen op basis van foto’s op je iPhone voordat je ze opslaat.",
   "recepten",
   "talen",
-  "Geen advertenties of account nodig. Nieuwe abonnementen zijn uitgeschakeld.",
+  "Het dagboek is gratis. Met Sofra Plus krijgen volwassenen onbeperkt weekmenu’s, eigen porties en een bonnenscanner. Het maand- of jaarabonnement wordt automatisch verlengd tot je opzegt. Zonder Plus kunnen volwassenen vrijwillig een advertentie bekijken voor één weekmenu per dag.",
   "Hulp",
   "Privacy",
   "Taal",
@@ -143,7 +143,7 @@ const strings = {
   "Znajdź przepis z dostępnych składników, dopasuj porcje i zapisz posiłek. Przed zapisem sprawdź na iPhonie szacunkowe wartości ze zdjęć.",
   "przepisów",
   "języków",
-  "Bez reklam i zakładania konta. Nowe subskrypcje są wyłączone.",
+  "Dziennik jest bezpłatny. Sofra Plus oferuje dorosłym dowolną liczbę planów tygodniowych, własne porcje i skanowanie paragonów. Subskrypcja miesięczna lub roczna odnawia się automatycznie do chwili anulowania. Bez Plus dorośli mogą obejrzeć reklamę, aby uzyskać jeden plan tygodniowy dziennie.",
   "Pomoc",
   "Prywatność",
   "Język",
@@ -157,7 +157,7 @@ const strings = {
   "اختر وصفة بالمكونات المتوفرة لديك، وعدّل الحصص وسجّل وجبتك. راجع تقديرات الصور على جهاز iPhone قبل حفظها.",
   "وصفة",
   "لغة",
-  "بلا إعلانات ولا حاجة إلى حساب. الاشتراكات الجديدة متوقفة حاليًا.",
+  "اليوميات مجانية. يتيح اشتراك Sofra Plus للبالغين إعداد خطط أسبوعية بلا حدود وتخصيص الحصص ومسح الإيصالات. يتجدد الاشتراك الشهري أو السنوي تلقائيًا حتى إلغائه. يمكن للبالغين من غير المشتركين اختيار مشاهدة إعلان للحصول على خطة أسبوعية واحدة في اليوم.",
   "الدعم",
   "الخصوصية",
   "اللغة",
@@ -171,7 +171,7 @@ const strings = {
   "家にある食材でレシピを探し、分量を調整して食事を記録。写真からの推定値は保存前にiPhoneで確認できます。",
   "品のレシピ",
   "言語",
-  "広告なし。アカウントは不要です。新規のサブスクリプション販売は停止中です。",
+  "食事日記は無料です。成人向けのSofra Plusでは、週間献立を何度でも作成でき、分量のカスタマイズやレシートの読み取りも使えます。月額または年額のサブスクリプションは解約するまで自動更新されます。未登録の成人は、希望すれば広告を視聴して1日1回、週間献立を作成できます。",
   "サポート",
   "プライバシー",
   "言語",
@@ -185,7 +185,7 @@ const strings = {
   "집에 있는 재료로 레시피를 찾고 분량을 조절해 식사를 기록하세요. 사진으로 추정한 수치는 저장하기 전에 iPhone에서 확인할 수 있어요.",
   "가지 레시피",
   "개 언어",
-  "광고나 회원 가입이 없습니다. 신규 구독 판매는 중단된 상태입니다.",
+  "식사 일지는 무료입니다. 성인은 Sofra Plus로 주간 식단을 무제한으로 만들고 맞춤 분량 설정과 영수증 스캔을 이용할 수 있습니다. 월간 또는 연간 구독은 해지할 때까지 자동 갱신됩니다. 구독하지 않은 성인은 원하는 경우 광고를 시청하고 하루에 한 번 주간 식단을 만들 수 있습니다.",
   "지원",
   "개인정보 보호",
   "언어",

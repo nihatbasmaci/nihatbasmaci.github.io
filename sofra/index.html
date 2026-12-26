@@ -1,19 +1,221 @@
-<!DOCTYPE html>
-<html lang="tr">
+<!doctype html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sofra: Kalori ve Tarif</title>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore 738 recipes, plan meals from your pantry and track nutrition with Sofra for iPhone. 12 languages. No ads or account required.">
+<title>Sofra · Calorie &amp; Meal Tracker</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#133a30;background:#f7f7ef;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header,main,footer{max-width:1180px;margin:auto;padding:24px clamp(18px,4vw,54px)}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}header{font:bold 36px Georgia,serif}select{font:500 16px system-ui;color:inherit;border-radius:30px;border:1px solid #b7c7ba;padding:10px 14px;background:white;max-width:58vw}main{display:grid;grid-template-columns:1fr 1.06fr;gap:clamp(25px,5vw,74px);align-items:center;padding-block:clamp(24px,6vw,90px)}h1{font:700 clamp(42px,5.6vw,72px)/1.05 Georgia,serif;letter-spacing:-.035em;text-wrap:balance;margin:.34em 0;overflow-wrap:anywhere}p{margin:1em 0}.sub{font-weight:650;color:#08654a}.details{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.details span{background:#d9f3c2;border-radius:24px;padding:7px 15px;font-weight:650}.details span+span{background:#fce4cb}small,footer{font-size:15px;color:#435d55}img{display:block;width:100%;height:auto;border-radius:26px}a{color:#075b48;text-underline-offset:4px}footer{border-top:1px solid #d5e0d8}html[dir=rtl] h1{letter-spacing:normal;line-height:1.32}@media(max-width:790px){main{grid-template-columns:1fr;padding-top:8px}img{max-width:600px;justify-self:center}header{font-size:31px}.details{margin:16px 0}}
+</style>
 </head>
 <body>
-<header><a href="./">Sofra</a></header>
-<nav><a href="support/">Destek · Support</a><a href="privacy/">Gizlilik · Privacy</a></nav>
+<header>Sofra<select id="language" aria-label="Language"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="pt">Português (Brasil)</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ar">العربية</option><option value="ja">日本語</option><option value="ko">한국어</option></select></header>
 <main>
-<h1>Sofra</h1>
-<p>Türk mutfağını bilen kalori günlüğü ve evdeki malzemeyle tarif bulucu. iPhone için, Türkçe.</p>
-<p lang="en">A calorie diary that knows Turkish cooking, with recipes for what you have at home. For iPhone, in Turkish.</p>
+<section>
+<div class="sub" id="sub">Calorie &amp; Meal Tracker</div>
+<h1 id="title">What can you cook tonight?</h1>
+<p id="copy">Find a recipe using what you have, adjust portions and save your meal. Review photo estimates on your iPhone before you log them.</p>
+<div class="details"><span id="recipes">738 recipes</span><span id="languages">12 languages</span></div>
+<small id="note">No ads or account required. New subscription sales are disabled.</small>
+</section>
+<img id="image" width="600" height="435" alt="Sofra on iPhone" src="preview/en.png">
 </main>
-<footer>© 2026 Nihat Basmacı</footer>
+<footer><nav><a id="support" href="support/#en">Support</a><a id="privacy" href="privacy/#en">Privacy</a></nav><span>© 2026 Nihat Basmacı · iPhone · iOS 27+</span></footer>
+<script>
+const strings = {
+ "en": [
+  "en-US",
+  "English",
+  "What can you cook tonight?",
+  "Find a recipe using what you have, adjust portions and save your meal. Review photo estimates on your iPhone before you log them.",
+  "recipes",
+  "languages",
+  "No ads or account required. New subscription sales are disabled.",
+  "Support",
+  "Privacy",
+  "Language",
+  "Sofra: Calorie & Meal Tracker",
+  "Recipes, macros & daily plans"
+ ],
+ "tr": [
+  "tr",
+  "Türkçe",
+  "Bu akşam ne pişirsem?",
+  "Evdeki malzemelerle tarif bul, porsiyonu ayarla ve öğününü kaydet. Fotoğraftan yapılan tahminleri kaydetmeden önce iPhone’unda kontrol et.",
+  "tarif",
+  "dil",
+  "Reklam yok. Hesap gerekmez. Yeni abonelik satışları kapalı.",
+  "Destek",
+  "Gizlilik",
+  "Dil",
+  "Sofra: Kalori ve Tarif",
+  "Fotoğraf, barkod, öğün takibi"
+ ],
+ "de": [
+  "de-DE",
+  "Deutsch",
+  "Was koche ich heute Abend?",
+  "Finde Rezepte für deine Vorräte, passe die Portionen an und trage dein Essen ein. Prüfe die Schätzungen aus Fotos vor dem Speichern auf deinem iPhone.",
+  "Rezepte",
+  "Sprachen",
+  "Ohne Werbung und ohne Konto. Neue Abos sind derzeit deaktiviert.",
+  "Hilfe",
+  "Datenschutz",
+  "Sprache",
+  "Sofra: Kalorienzähler",
+  "Rezepte, Makros & Wochenplan"
+ ],
+ "es": [
+  "es-ES",
+  "Español",
+  "¿Qué preparo esta noche?",
+  "Busca recetas con lo que tienes en casa, ajusta las raciones y registra la comida. Revisa las estimaciones de las fotos en tu iPhone antes de guardarlas.",
+  "recetas",
+  "idiomas",
+  "Sin anuncios ni cuenta. Las nuevas suscripciones están desactivadas.",
+  "Ayuda",
+  "Privacidad",
+  "Idioma",
+  "Sofra: Contador de calorías",
+  "Recetas, macros y menú semanal"
+ ],
+ "fr": [
+  "fr-FR",
+  "Français",
+  "Qu’est-ce qu’on cuisine ce soir ?",
+  "Trouvez une recette avec ce que vous avez, ajustez les portions et notez votre repas. Vérifiez les estimations à partir des photos sur votre iPhone avant de les enregistrer.",
+  "recettes",
+  "langues",
+  "Sans publicité et sans compte. Les nouveaux abonnements sont désactivés.",
+  "Assistance",
+  "Confidentialité",
+  "Langue",
+  "Sofra : Compteur de calories",
+  "Recettes, menus et macros"
+ ],
+ "pt": [
+  "pt-BR",
+  "Português (Brasil)",
+  "O que fazer para o jantar?",
+  "Encontre receitas com o que você tem em casa, ajuste as porções e registre a refeição. Confira as estimativas das fotos no iPhone antes de salvar.",
+  "receitas",
+  "idiomas",
+  "Sem anúncios e sem conta. Novas assinaturas estão desativadas.",
+  "Suporte",
+  "Privacidade",
+  "Idioma",
+  "Sofra: Contador de calorias",
+  "Receitas, macros e cardápio"
+ ],
+ "it": [
+  "it",
+  "Italiano",
+  "Cosa cucino stasera?",
+  "Trova una ricetta con quello che hai, regola le porzioni e registra il pasto. Controlla le stime dalle foto sul tuo iPhone prima di salvarle.",
+  "ricette",
+  "lingue",
+  "Niente pubblicità, nessun account. I nuovi abbonamenti sono disattivati.",
+  "Assistenza",
+  "Privacy",
+  "Lingua",
+  "Sofra: Contacalorie e ricette",
+  "Diario alimentare e menu"
+ ],
+ "nl": [
+  "nl-NL",
+  "Nederlands",
+  "Wat eten we vanavond?",
+  "Zoek een recept met wat je in huis hebt, pas de porties aan en noteer je maaltijd. Controleer de schattingen op basis van foto’s op je iPhone voordat je ze opslaat.",
+  "recepten",
+  "talen",
+  "Geen advertenties of account nodig. Nieuwe abonnementen zijn uitgeschakeld.",
+  "Hulp",
+  "Privacy",
+  "Taal",
+  "Sofra: Calorieënteller",
+  "Recepten, macro’s en weekmenu"
+ ],
+ "pl": [
+  "pl",
+  "Polski",
+  "Co dziś na kolację?",
+  "Znajdź przepis z dostępnych składników, dopasuj porcje i zapisz posiłek. Przed zapisem sprawdź na iPhonie szacunkowe wartości ze zdjęć.",
+  "przepisów",
+  "języków",
+  "Bez reklam i zakładania konta. Nowe subskrypcje są wyłączone.",
+  "Pomoc",
+  "Prywatność",
+  "Język",
+  "Sofra: Licznik kalorii",
+  "Przepisy, makro i jadłospis"
+ ],
+ "ar": [
+  "ar-SA",
+  "العربية",
+  "ماذا نطبخ الليلة؟",
+  "اختر وصفة بالمكونات المتوفرة لديك، وعدّل الحصص وسجّل وجبتك. راجع تقديرات الصور على جهاز iPhone قبل حفظها.",
+  "وصفة",
+  "لغة",
+  "بلا إعلانات ولا حاجة إلى حساب. الاشتراكات الجديدة متوقفة حاليًا.",
+  "الدعم",
+  "الخصوصية",
+  "اللغة",
+  "Sofra حساب السعرات الحرارية",
+  "وصفات ووجبات ومتابعة الوزن"
+ ],
+ "ja": [
+  "ja",
+  "日本語",
+  "今夜は何を作ろう？",
+  "家にある食材でレシピを探し、分量を調整して食事を記録。写真からの推定値は保存前にiPhoneで確認できます。",
+  "品のレシピ",
+  "言語",
+  "広告なし。アカウントは不要です。新規のサブスクリプション販売は停止中です。",
+  "サポート",
+  "プライバシー",
+  "言語",
+  "Sofra カロリー計算と食事記録",
+  "献立づくりに役立つ738品のレシピと体重管理"
+ ],
+ "ko": [
+  "ko",
+  "한국어",
+  "오늘 저녁엔 뭘 만들까요?",
+  "집에 있는 재료로 레시피를 찾고 분량을 조절해 식사를 기록하세요. 사진으로 추정한 수치는 저장하기 전에 iPhone에서 확인할 수 있어요.",
+  "가지 레시피",
+  "개 언어",
+  "광고나 회원 가입이 없습니다. 신규 구독 판매는 중단된 상태입니다.",
+  "지원",
+  "개인정보 보호",
+  "언어",
+  "Sofra 칼로리 계산기와 식단 기록",
+  "레시피 738개로 시작하는 체중 관리"
+ ]
+}
+const el = id => document.getElementById(id)
+function show(code) {
+ const [locale,language,title,copy,recipes,languages,note,support,privacy,label,name,subtitle] = strings[code]
+ document.documentElement.lang=locale
+ document.documentElement.dir=code==='ar'?'rtl':'ltr'
+ document.title=name
+ el('language').value=code
+ el('language').setAttribute('aria-label',label)
+ const gap=['ko','ja'].includes(code)?'':' '
+ for (const [id,value] of Object.entries({title,copy,note,support,privacy,sub:name,recipes:'738'+gap+recipes,languages:'12'+gap+languages})) el(id).textContent=value
+ for (const section of ['support','privacy']) el(section).href=section+'/'+(code==='tr'?'':'#en')
+ el('image').src='preview/'+code+'.png'
+ el('image').alt=subtitle
+}
+const valid=key=>Object.hasOwn(strings,key)
+const preferred=navigator.languages.map(tag=>tag.split('-')[0]).find(valid)
+const chosen=new URLSearchParams(location.search).get('lang')
+show(valid(chosen)?chosen:preferred||'en')
+el('language').addEventListener('change',event=>{
+ const code=event.target.value
+ show(code)
+ history.replaceState(null,'','?lang='+code)
+})
+</script>
 </body>
 </html>

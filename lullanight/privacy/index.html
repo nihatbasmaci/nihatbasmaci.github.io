@@ -5,15 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lullanight Privacy Policy</title>
 <link rel="stylesheet" href="../style.css">
+<style>
+body { margin:0; line-height:1.65; overflow-wrap:anywhere }
+main { margin-inline:auto; box-sizing:border-box; width:min(94%, 48rem); padding:clamp(1rem,4vw,2rem) }
+h1, h2 { line-height:1.22; scroll-margin-top:1rem }
+nav a { display:inline-block; padding-block:.65rem }
+a { text-underline-offset:.18em }
+a:focus-visible { outline:3px solid white; outline-offset:4px }
+aside { padding:.25rem 1rem; border-radius:12px; background:#ffffff0c; border-inline-start:3px solid var(--yellow) }
+.muted { opacity:.9 }
+</style>
 </head>
 <body>
 <header><a href="../">Lullanight</a></header>
-<nav><a href="../support/">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav>
+<nav aria-label="Lullanight"><a href="../support/">Support</a><a aria-current="page" href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav>
 <main>
 <h1>Privacy Policy</h1>
-<p class="muted">Effective 24 December 2026</p>
+<p class="muted">Effective 27 December 2026</p>
 <p>This policy explains how Lullanight for iPhone handles information when you use the baby monitor, log care records,
-share a Family Journal or buy Premium.</p>
+save a report, share a handoff, buy Premium or choose to watch a rewarded ad.</p>
 
 <h2>Microphone and camera</h2>
 <p><strong>Cry detection.</strong> When you turn on cry detection, the app listens with the microphone and analyses the sound
@@ -22,17 +32,74 @@ on your iPhone, using Apple's on-device sound recognition, to notice crying. The
 over your own Wi-Fi network, encrypted end to end. It does not pass through our servers or the internet, and nothing is
 recorded or saved. The camera is also used once to scan the pairing code.</p>
 
+<p><strong>Care assistant.</strong> Tapping Speak requests access to the microphone and speech recognition.
+Lullanight uses on-device recognition only. The app does not upload the audio or save a recording of the command.
+The draft and your questions are processed locally. You can type instead. The app saves only the entries you approve.</p>
+<p><strong>Siri and Shortcuts.</strong> On-device recognition applies to the in-app care assistant.
+If you use Siri or Shortcuts, Apple processes requests according to your settings. Your device may display or
+read feeding or diaper details aloud.</p>
+<p><strong>Personal recordings.</strong> If you deliberately record a voice or import a sound, Lullanight saves a local
+copy for playback. You can delete it from your recording library.</p>
+
 <h2>Information stored on your device</h2>
 <p>Your settings, favourite sound mixes, baby profile, growth and health records, and the monitor pairing key are stored on your
-device. The pairing key is kept in the iOS Keychain. Sleep, feeding and diaper records, and your progress in the sleep plan, are
-stored on your device by default.</p>
-<p>When you export your records or save a backup, the app writes a file and hands it to the place you choose. We do not receive it.</p>
-<p>If you use the Apple Watch app, records you log there are sent to your own iPhone.</p>
+device. The pairing key is kept in the iOS Keychain. Sleep, feeding and diaper records are stored on your device by default.</p>
 
+<p>You decide what to enter. Each child can have a separate profile with a name, date of birth and sex. The app uses
+the information you provide to display your records, calculate age, estimate sleep times and prepare reports on your device.
+The records you choose to keep can include the following.</p>
+<ul>
+  <li>Sleep and wake times, sleep plan progress, feeds, bottles and diaper changes.</li>
+  <li>Height, weight, head circumference, milestones, temperatures, medicine names and doses.</li>
+  <li>Vaccinations, first teeth, doctor visits, questions, symptoms, recovery dates and stool observations.</li>
+  <li>Milk type, pumping, milk inventory, foods, preferences and reactions you note.</li>
+  <li>Caregiver names, shift times and handoff notes. The shift history keeps up to 12 shifts per child.</li>
+  <li>Journal entries, photos and optional pregnancy records such as due dates, movements, contractions and weight.</li>
+</ul>
+<p>The app keeps the health book on this device, protected by iOS file protection and excluded from device backups.
+Other local files may be included in your device backup according to your settings. We do not receive these records,
+use them for advertising or include them in usage statistics. You can remove individual entries where the app offers
+Delete. Deleting the app removes its local records from that device. Copies you exported or saved elsewhere must be
+removed separately.</p>
+<p>If you use Apple Watch, care entries you record there are transferred to your paired iPhone. If you enable widgets,
+Live Activities or notifications, details may be visible on your Lock Screen. You can change their visibility in iOS Settings.</p>
+
+<p>If you select a photo for the Home Screen widget, a reduced copy and the date of birth are stored in the
+app’s local shared container so the widget can show the photo and calculate age. Use Remove widget photo in
+the album to delete that copy. Changing the active profile also clears it.</p>
+<h2 id="backups">Reports, handoffs and backups</h2>
+<p>You can export album cards, a PDF journal or a silent slideshow that may contain photos, dates and captions.
+The nutrition share sheet includes only the selected categories for the date range you preview.</p>
+<p>When you choose to share or export, you choose the recipient or destination. A doctor report can contain profile details,
+growth measurements and milestones. Daily care, medicine and temperature require a separate selection. Health book
+entries are included only if you check them individually. Those rows can include vaccine names, dates, symptoms and
+observations as shown in the preview. Health book notes, questions, clinic names and addresses are excluded.</p>
+<p>A caregiver handoff includes the child's name, a random source identifier to help match profiles and completed care entries
+from the last 24 hours. You can also include the latest caregiver shift and its note. A manual backup is a separate file
+that can include the child's profile, sleep, feeding, diaper, growth, medicine and temperature records and settings.
+Review the backup summary before saving. Neither file includes the health book.</p>
+<p>Reports, handoffs and manual JSON backups have no password protection from Lullanight. Only share them with people you trust.
+Recipients and storage services may retain their own copies. We cannot retrieve or erase copies you send them.
+If you open a vaccination reference, the linked site can receive the country code in its address. The app does not include
+your child's birthday, name or vaccination history in the link.</p>
+
+<p>Version 2.4 saves manual backups one child at a time. See <a href="../support/#backup">backup coverage and recovery</a> before deleting the app.</p>
+<h2>Optional reinstall protection</h2>
+<p>This section applies only to versions that offer <strong>Reinstall protection</strong>. Version 2.4 does not offer this feature.
+If you enable it, Lullanight writes an encrypted backup of your local profiles and their records to a folder you choose
+on your iPhone. It can include health and nutrition records, photos, recordings, journal entries, pregnancy records and settings.
+The folder can also contain the previous encrypted backup. We do not receive the files or your recovery code.</p>
+<p>The app keeps the recovery key and a reference to the folder in the local iOS Keychain. They may remain on the
+phone after removal. Keep the code separately in case iOS removes access. Disconnect protection in the app to
+remove the saved key and folder reference. Delete both backup files in Files to remove the copies. Deleting an entry
+in the app does not immediately erase it from earlier backups.</p>
 <h2>Family Journal and iCloud</h2>
+<p>Version 2.4 has Family Journal sync turned off. The following describes earlier versions with sharing enabled.</p>
 <p>If you choose to create a Family Journal, Lullanight uses Apple iCloud (CloudKit) to sync existing and new sleep, feeding
 and diaper records. These records can include timestamps, sleep and feeding durations, recorded or detected wake-up times,
-feeding type and bottle amount, and diaper type.</p>
+feeding type and bottle amount, and diaper type. Where supported, shared shifts include caregiver names, times and notes.
+Development entries you choose to share can include milestones, dates, photos and observations.
+Keep medical information out of shared notes.</p>
 <p>The shared journal is stored in the owner's private iCloud database. Apple uses each participant's iCloud account to manage
 access to the invitation. The owner and the family members they invite can view, add and edit records, and these changes sync
 between their devices. Each participant's app keeps a copy of the journal on their device.</p>
@@ -43,52 +110,51 @@ someone's access, the participant's app removes the shared copy when it detects 
 journal before deleting the app, use <strong>Stop sharing</strong> first.</p>
 
 <h2>Purchases (RevenueCat and Apple)</h2>
-<p>If you buy Lullanight Premium, Apple processes the payment; we never see your payment details. RevenueCat, our purchase
+<p>If you buy Lullanight Premium, Apple processes the payment. We never see your payment details. RevenueCat, our purchase
 service, receives your App Store purchase information and an anonymous app user identifier so it can confirm that Premium
 is active and restore it on your devices. This information is not linked to your name or e-mail address.</p>
 
-<h2>Anonymous usage statistics (TelemetryDeck)</h2>
-<p>To learn which screens help and which do not, the app sends a small set of events to TelemetryDeck: for example that a first
-sound was played, that an onboarding step or the Premium screen was shown, or which plan was chosen. An event carries its name,
-a few fixed values, and technical details such as the app version, the device model, the iOS version and the language setting.
-TelemetryDeck works with an anonymised identifier that cannot be traced back to you. Events never contain your baby's name, age,
-records, photos, sound or video. They are not used for advertising or for tracking across apps.</p>
+<h2>Usage statistics (TelemetryDeck)</h2>
+<p>TelemetryDeck helps us understand how people use the app. We send events about onboarding, first use, Premium screens,
+plan selection, purchase outcomes and optional ad interactions. Events may include fixed screen names or plan labels.
+TelemetryDeck uses a hashed identifier and technical information such as device model, app version, operating system and
+language. We do not include names, dates of birth, care or health records, notes, photos, video or audio in these events.
+We do not use this information to track people across apps or target advertising.</p>
 
 <h2>Optional rewarded ads (Google AdMob)</h2>
-<p>If you do not have Premium, you can choose to watch one ad to create a doctor report. An ad is shown only after you tap the
-button that offers it. Nothing else in the app shows ads, and Premium never shows them.</p>
-<p>The ads come from Google AdMob. We ask only for ads that are not personalised, and we do not use them to track you across
-other apps or websites. Google may still receive your IP address (and the approximate location it implies), device identifiers,
-how you interact with the ad, and crash and performance data, to show the ad, count it and prevent fraud. Your baby's name, age,
-records, photos, sound and video are never sent to Google.</p>
-<p>In the European Economic Area, the United Kingdom and Switzerland, Google's consent form asks for your choice before the first ad.
-You can change it later in <em>Settings › Ad privacy choices</em>. To tell us about an ad, use <em>Settings › Report an ad</em>.
-To check which consent form applies, the app contacts Google when it starts without Premium.
+<p>If you do not have Premium and an ad is available, you can choose to watch one ad to unlock one doctor report.
+The app checks Google's consent requirements at launch for accounts without Premium. The ad SDK starts only if you
+request an ad and your privacy choices permit the request. Where available, use <strong>Settings › Ad privacy choices</strong>
+to review your choice, or <strong>Settings › Report an ad</strong> to report a problem.</p>
+<p>Lullanight requests ads with Google ad personalization turned off and does not include your baby's profile, care records,
+audio or video in ad requests. Google may receive your IP address and derive an approximate region from it. Its ad SDK may
+also process app or device identifiers, ad views and interactions, and crash and performance information to serve, measure,
+protect and improve ads. The app does not request access to your device's location or permission for cross-app tracking.
 See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
 <h2>Notifications</h2>
 <p>Alerts such as "Baby is crying" or "Monitor disconnected" are local notifications created on your phone. They are not
-sent through any server.</p>
+sent through any server. If you opt in to an appointment or vaccination reminder, the alert uses a generic message and
+does not contain a child's name, a clinic or a vaccine name.</p>
 
 <h2>Accounts and support</h2>
-<p>Lullanight has no separate sign-in or account system. If you e-mail support, we use your message
+<p>Lullanight has no separate sign-in or account system. If you e-mail support or report an ad, we use your message
 and address to respond and resolve the issue.</p>
 
 <h2>Service providers</h2>
 <ul>
-  <li>RevenueCat: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
-  <li>Apple (App Store and iCloud): <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
-  <li>TelemetryDeck (anonymous usage statistics): <a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></li>
-  <li>Google AdMob (optional rewarded ads): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+  <li>RevenueCat · <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
+  <li>Apple (App Store and iCloud) · <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+  <li>TelemetryDeck (usage statistics) · <a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></li>
+  <li>Google (optional rewarded ads and privacy choices) · <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
 </ul>
 
 <h2>Children</h2>
-<p>Lullanight is made for parents and caregivers, not for children to use. We do not knowingly collect personal information
+<p>Lullanight is designed for adult parents and caregivers. We do not knowingly collect personal information
 from children. The baby monitor's picture and sound stay on your own devices.</p>
 
 <h2>Your rights</h2>
-<p>You can ask us about, or ask us to delete, any information connected to you by writing to the address below. Because purchase
-records are anonymous, include the approximate purchase date so we can find them.</p>
+<p>You can ask us about, or ask us to delete, any information connected to you by writing to the address below. For a purchase enquiry, include the approximate purchase date. Please leave medical records out of support emails.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes we will update this page and its effective date.</p>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Asistan · Gizlilik politikası / Privacy policy</title>
+<meta name="description" content="Asistan’ın veri kullanımı ve gizlilik seçenekleri. How Asistan handles your data and privacy controls.">
+<link rel="canonical" href="https://nihatbasmaci.github.io/asistan/privacy/">
+<style>
+:root{color-scheme:light dark;--paper:#fbfaf6;--ink:#192f31;--muted:#465d60;--accent:#04645c;--line:#c5d4cd;--tint:#e6f1ec}
+@media(prefers-color-scheme:dark){:root{--paper:#101c1d;--ink:#f4f5ed;--muted:#c2d3cd;--accent:#86ded1;--line:#385152;--tint:#1b3131}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+article{width:min(100% - 2.5rem,46rem);margin:auto}
+@supports selector(:has(:target)){
+  #en{display:none}
+  #en:target,#en:has(:target){display:block}
+  main:has(#en:target,#en :target) #tr{display:none}
+}
+a{color:var(--accent);text-underline-offset:.21em;text-decoration-thickness:.07em}
+a:hover{text-decoration-thickness:.14em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:.2rem}
+nav,footer,footer p,address,.index,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem 1rem}
+nav{padding:1rem 0;border-bottom:1px solid var(--line);font-size:.94rem;font-weight:600}
+nav a,.index a,footer a{display:inline-flex;align-items:center;min-height:2.75rem}
+.brand{margin-right:auto;gap:.58rem;font-size:1.27rem;letter-spacing:-.04em;color:var(--ink);text-decoration:none}
+.brand span{display:grid;place-items:center;border-radius:34% 34% 34% 9%;width:2.1rem;height:2.1rem;background:var(--accent);color:var(--paper);font:italic bold 1.6rem/1 Georgia,serif}
+.lang{background:var(--tint);padding:0 .85rem;border-radius:2rem;text-decoration:none}
+header{padding:clamp(2rem,6vw,4.5rem) 0 1.75rem}
+h1,h2,h3,summary{line-height:1.2;text-wrap:balance}
+h1{font:normal clamp(2.4rem,7.2vw,4.25rem)/1.07 Georgia,serif;letter-spacing:-.045em;margin:.75rem 0 1rem}
+h2{font-size:clamp(1.35rem,4vw,1.7rem);letter-spacing:-.025em;margin:0 0 1rem}
+p,ul,ol{margin:.72rem 0 0}ul,ol{padding-left:1.4rem}
+li+li{margin-top:.47rem}li::marker,summary::marker{color:var(--accent)}
+.overline{color:var(--accent);font-size:.86rem;font-weight:700;letter-spacing:.025em;margin:0}
+.lead{color:var(--muted);font-size:1.18rem;line-height:1.55}
+address{font-style:normal;margin:1rem 0 0;font-weight:600}
+section,footer{border-top:1px solid var(--line);padding:1.95rem 0}
+aside{background:var(--tint);border-radius:1.15rem;padding:clamp(1rem,4vw,1.55rem);margin:0 0 1.9rem}
+aside p:first-child{margin:0}
+.index{gap:0 1.25rem;font-size:.97rem;font-weight:600}
+details+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:.95rem 0;font-weight:600;line-height:1.45}
+details[open]{padding-bottom:1.3rem}
+details[open] summary{color:var(--accent);padding-bottom:0}
+footer{font-size:.9rem;color:var(--muted);justify-content:space-between;padding:1.5rem 0 3rem}
+footer p{margin:0}
+@media(max-width:25rem){nav{gap:.25rem .6rem}.lang{padding:0 .65rem}.brand{gap:.37rem}body{font-size:1rem}}
+@media print{nav,.index,footer{display:none}body{font-size:11pt}aside{background:none;border:1px solid}section{padding:1rem 0}h2,summary{break-after:avoid}}
+</style>
+</head>
+<body>
+<main>
+<article lang="tr" id="tr">
+  <nav aria-label="Sayfa bağlantıları">
+    <a class="brand" href="https://nihatbasmaci.github.io/asistan/support/"><span aria-hidden="true">A</span>Asistan</a>
+    <a href="https://nihatbasmaci.github.io/asistan/support/">Destek</a>
+    <a class="lang" href="#en" lang="en">English</a>
+  </nav>
+  <header>
+    <p class="overline">29 Aralık 2026’da güncellendi</p>
+    <h1>Gizlilik politikası</h1>
+    <p class="lead">Asistan, Nihat Basmacı tarafından geliştirilen bir iş asistanıdır. Bu metin hangi verilerin cihazında işlendiğini, ne zaman paylaşıldığını ve nasıl silebileceğini açıklar.</p>
+    
+  </header>
+  <aside>
+    <p><strong>Karar senin.</strong> Örnek günü veya Asistan Pro’nun üç özelliğini Claude anahtarı olmadan kullanabilirsin. Claude’u bağlamak ve verileri Anthropic’e göndermek için ayrı izin gerekir.</p>
+    <div class="index"><a href="#yapay-zeka">Claude</a><a href="#ses">Ses kayıtları</a><a href="#sunucu">Kendi sunucun</a><a href="#silme">İzinler ve silme</a></div>
+  </aside>
+
+  <section>
+    <h2>Cihazında hangi bilgiler işlenir?</h2>
+    <p>Asistan hesabı açman gerekmez. Yazdığın, paylaştığın, içe aktardığın ve bağladığın kaynaklardan gelen veriler cihazındaki uygulama alanında tutulur. Nihat Basmacı bu içerikleri kendi sunucusunda toplamaz. Asistan veri satmaz, reklam göstermez ve uygulamalar arasında takip yapmaz.</p>
+    <ul>
+      <li>Adın, görevin, dilin, tercihlerin, konuşmaların, işlerin ve iş ilişkilerin özetleri ve taslakları kişiselleştirmek için kullanılır. Öğrenmeyi açarsan düzeltmelerinden ve konuşmalarından hafıza notları ve kurallar oluşturulabilir.</li>
+      <li>İzin verdiğin kişiler, takvim, hatırlatmalar, dosyalar ve uygulamaya gönderdiğin mesajlar, bağlantılar, fotoğraflar veya diğer ekler arama, günlük plan ve iş takibi için kullanılır.</li>
+      <li>Ödeme tarihleri, faturalar, bakiyeler, tutarlar ve şirket bilgileri nakit senaryoları ve uyarılar için işlenir. Asistan para transferi yapmaz.</li>
+      <li>Parolalar, erişim belirteçleri ve API anahtarları cihazın Anahtar Zinciri’nde saklanır. Uygulama kilidi için kimliğini cihazın doğrular. Asistan biyometrik verilerine erişmez.</li>
+    </ul>
+  </section>
+
+  <section id="yapay-zeka">
+    <h2>Claude ve Anthropic</h2>
+    <p>Önce veri paylaşımını onaylar, sonra kendi Claude API anahtarını girersin. Asistan seçilen modelleri kısa bir istekle doğrular. İzin ve geçerli anahtar varken sohbet, belge inceleme, toplantı özeti, talimat, mail sıralama ve otomatik yenileme gibi işlemler Anthropic’e istek gönderebilir. Her istek için yeniden onay sorulmaz.</p>
+    <p>İstek, API anahtarını ve varsa çalışma alanı kimliğini doğrulama için kullanır. İşe göre soruların, sohbet geçmişin, isimler, adresler, mail metinleri, belge veya PDF içerikleri, toplantı metinleri, takvim, iş, ödeme, hafıza kayıtları ve izin verdiğin araçlardan gelen sonuçlar paylaşılabilir. Metinde tespit edilen T.C. kimlik ve kart numaraları maskelenir. PDF ve görsellerde aynı korumaya güvenme.</p>
+    <p>Veriler ABD’de veya diğer ülkelerde işlenebilir. Anthropic, genel API politikası kapsamında girdi ve çıktıları 30 gün içinde siler. Farklı sözleşmeler, hizmetler, kullanım ihlali incelemeleri veya yasal yükümlülükler süreyi değiştirebilir. <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic saklama sürelerini</a> ve <a href="https://www.anthropic.com/legal/privacy">gizlilik politikasını</a> inceleyebilirsin.</p>
+    <p>Başkasına ait bilgiler için gerekli izinleri al. Kurumunun gizli bilgi paylaşımı ve yurt dışına aktarım kurallarını kontrol et. Asistan ile veri paylaşılan üçüncü tarafların en az bu politikadaki ve App Store kurallarındaki düzeyde koruma sağlaması gerekir.</p>
+  </section>
+
+  <section>
+    <h2>Bağladığın hesaplar ve servisler</h2>
+    <ul>
+      <li><strong>Mail.</strong> Seçtiğin sağlayıcıyla doğrudan bağlantı kurulur. Örneğin Gmail, iCloud Mail, Microsoft Exchange veya kendi posta sunucun giriş bilgilerini ve posta isteklerini işler. Asistan gönderenleri, alıcıları, konu, metin ve ekleri okuyabilir. Onayladığın ya da açıkça verdiğin yetkinin kapsadığı yazışmalar, hatırlatmalar ve ekler sağlayıcın üzerinden alıcılara gider.</li>
+      <li><strong>KolayBi.</strong> Bu bağlantı müşteri ve tedarikçi adları, fatura, ödeme, gider, stok ve bakiyeleri okumak içindir. Kaydedilmiş veriler ve özetleri dahil olmak üzere bunların Anthropic’e gönderilmesi ayrı izin ister. KolayBi anahtarın Anthropic’e gönderilmez. Bu izin gerektiğinde vermemeyi seçersen Claude durur, muhasebe bağlantın kullanılabilir.</li>
+      <li><strong>Diğer servisler.</strong> Bağladığın Notion, Todoist, Linear, ClickUp, monday.com, Airtable, Trello, Jira, Confluence, Cal.com, Fireflies, Granola veya GitHub, yetki kapsamına göre arama terimleri ve kayıt kimliklerini alabilir. Proje, dosya, görev ve toplantı bilgilerini döndürebilir. Bu kaynakların Claude ile kullanımı ilgili paylaşım iznine bağlıdır.</li>
+      <li><strong>İsteğe bağlı işlemler.</strong> Onayladığın web aramaları için sorgu sözcükleri Anthropic ve arama sağlayıcılarına iletilebilir. Higgsfield ile üretim başlatırsan seçtiğin metin, ayarlar ve girdiler Higgsfield’a gider. İlgili sağlayıcının hesabından ücret veya kredi düşebilir.</li>
+    </ul>
+    <p>Bağlandığın hizmetler, girişini ve isteklerini kendi hesaplarınla ilişkilendirebilir, bağlantı bilgilerini ve IP adresini işleyebilir. Erişimi uygulamadan ve sağlayıcının hesap ayarlarından kaldırabilirsin.</p>
+  </section>
+
+  <section id="ses">
+    <h2>Ses, toplantılar ve Apple özellikleri</h2>
+    <p>Mikrofon yalnızca başlattığın sesli işlemlerde kullanılır. Konuşarak yazarken cihazda kullanılamayan diller için ses Apple’ın konuşma tanıma sunucularına gidebilir. Toplantı kaydını başlatmadan veya içe aktarmadan önce herkesin iznini al. Asistan toplantıyı cihazda yazıya çevirir. Claude’a ses gönderilmez. İzin verirsen çözümleme için metin paylaşılabilir.</p>
+    <p>Toplantı sesi varsayılan olarak 7 gün sonra, yazıya çevrilmesi tamamlanınca silinir. <strong>Ayarlar → Gizlilik → Toplantı seslerini sil</strong> bölümünde yazıya çevrilince silmeyi, 7 ya da 30 günü veya saklamayı seçebilirsin. Bu ayar eski sesler için de geçerlidir. Metin, özet ve uygulama dışındaki asıl dosya ayrıca silinmelidir.</p>
+    <p>Yol süresini açarsan başlangıç konumu, varış ve saat Apple Haritalar’a iletilebilir. Siri, Kestirmeler, bildirimler ve bileşenler seçtiğin içerikleri gösterebilir. Sunucu bildirimlerinde cihaz belirteci ve bildirim verisi Apple’ın bildirim hizmetinden geçer. Sistem izinlerini cihaz ayarlarından yönetebilirsin.</p>
+  </section>
+
+  <section id="sunucu">
+    <h2>Kendi sunucun ve masa paylaşımı</h2>
+    <p>Bu seçenek kapalı başlar. Bağlarsan yönettiğin veya güvendiğin sunucu, uygulama kapalıyken de posta kutularına bakmak ve özet hazırlamak için seçtiğin mail hesaplarının giriş bilgilerini, profilini, takvimini, açık işleri, belge ve mail özetlerini ve onay başlıklarını saklayabilir. Bazı parolalar posta kutusunun tamamına erişim sağlar. Sunucu yöneticisi saklanan bilgilere erişebilir.</p>
+    <p>Claude anahtarı için ayrıca izin gerekir. Paylaşımı açarsan sunucu, mail ve izin verilen hafıza içeriğini Anthropic’e gönderebilir. 7/24 ofisi açtığında seçili kaynaklar, ekip adları, görevler ve yazışmalar da sunucuda işlenir. Masa paylaşımında davet ettiğin kişiler seçtiğin bilgileri görür. Sunucu şifreli panoyu iletir.</p>
+    <p>Asistan’ın sunucu yazılımında özetler ve günlük bağlam 3 gün, tamamlanmış ofis işleri en çok 30 gün, bazı içeriksiz işlem kayıtları 90 gün saklanır. Giriş bilgileri bağlantı süresince tutulur. 30 gün bağlantı olmazsa arka planda mail kontrolü ve Claude kullanımı durur. 90 gün sonra etkin olmayan bağlantının verileri silinir. Sunucu yedeklerini yöneticin ayrıca silmelidir.</p>
+  </section>
+
+  <section>
+    <h2>Asistan Pro ve destek</h2>
+    <p>Asistan Pro, App Store üzerinden aylık yenilenen bir aboneliktir. Kullanılabilir para için 8 haftalık senaryo, belge sürümlerini karşılaştırma ve Haftalık bakış cihazda çalışır. Apple ödemeyi işler. Asistan, erişimi doğrulamak için StoreKit’in verdiği ürün ve satın alma durumunu kontrol eder. Kart bilgilerin geliştiriciye ulaşmaz. Claude API ücretleri aboneliğe dahil değildir.</p>
+    <p>Destek için e-posta gönderirsen adresin, yazdıkların ve eklerin Nihat Basmacı’ya ve iletiyi taşıyan posta hizmetlerine ulaşır. Bunlar talebini çözmek ve gerekli yazışmaları sürdürmek için ihtiyaç duyulan süre boyunca saklanır. Yasal bir saklama yükümlülüğü varsa o süre uygulanır. Şifre veya anahtar gönderme.</p>
+    <p>Bu sayfa izleme betiği kullanmaz. Sayfayı barındıran GitHub Pages güvenlik için ziyaretçilerin IP adresini kaydeder. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages veri kullanımı</a> hakkında bilgi alabilirsin.</p>
+  </section>
+
+  <section id="silme">
+    <h2>İzinleri geri alma ve silme</h2>
+    <p>Özel bir saklama süresi belirtilmedikçe uygulama içeriği sen silene kadar cihazında kalır. Bir hizmetin iznini kaldırmak daha önce iletilen kopyaları geri çekmez.</p>
+    <ol>
+      <li><strong>Ayarlar → Gizlilik → Claude’a neler gönderiliyor → İznimi geri al</strong> yeni Claude isteklerini bu cihazda durdurur. Anahtarı da kaldırmak için <strong>Claude ve maliyet → Claude bağlantısı → Anahtarı sil</strong> yolunu izle. Kendi sunucuna bu değişiklik ilk başarılı eşitlemede ulaşır. Anahtarın her yerde geçersiz olması için Anthropic hesabından iptal et.</li>
+      <li>Gizlilik bölümünden öğrenmeyi kapatabilir, <strong>Seni nasıl tanıyorum</strong> ekranında hafıza notlarını düzenleyebilir veya silebilirsin. Mail hesabını kaldırırken bağlı kayıtlar için gösterilen seçenekleri gözden geçir.</li>
+      <li>Kullandıysan <strong>Ayarlar → Yedek ve gelişmiş → Kendi sunucun → Bağlantıyı kes</strong> ile sunucudaki kopyayı sildir. Sunucuya ulaşılamazsa yöneticinden silmesini iste.</li>
+      <li><strong>Ayarlar → Gizlilik → Her şeyi sil</strong> seçeneği yerel kayıtları, hesap bağlantılarını, sesleri ve anahtarları siler. Kaynak posta kutusu, üçüncü taraf hesapları, App Store aboneliği ve dışarı aktarılan yedekler ayrı yönetilir. Şifreli Asistan yedeklerinde belgeler, mailler, sohbetler ve toplantı metinleri olabilir. Parolalar, API anahtarları ve toplantı sesleri bu yedeklere girmez.</li>
+    </ol>
+    <p>Geliştiricinin elindeki bilgiler hakkında erişim, düzeltme, silme, itiraz veya izin taleplerini <a href="mailto:nihatbasmaci@hotmail.com">Nihat Basmacı’ya yazabilirsin</a>. Cihazındaki içeriklere uzaktan erişemem. <a href="https://nihatbasmaci.github.io/asistan/support/">Destek sayfasında</a> ayrıntılı adımları bulabilirsin.</p>
+  </section>
+  <footer>
+    <p>Nihat Basmacı <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a></p>
+    <p><a href="https://nihatbasmaci.github.io/asistan/support/">Destek</a><a href="#tr">Başa dön ↑</a></p>
+  </footer>
+</article>
+<article lang="en" id="en">
+  <nav aria-label="Site navigation">
+    <a class="brand" href="https://nihatbasmaci.github.io/asistan/support/#en"><span aria-hidden="true">A</span>Asistan</a>
+    <a href="https://nihatbasmaci.github.io/asistan/support/#en">Support</a>
+    <a class="lang" href="#tr" lang="tr">Türkçe</a>
+  </nav>
+  <header>
+    <p class="overline">Updated 29 December 2026</p>
+    <h1>Privacy policy</h1>
+    <p class="lead">Asistan is a work assistant by Nihat Basmacı. This policy explains what the app processes on your device, when it shares data and how you can remove it.</p>
+    
+  </header>
+  <aside>
+    <p><strong>You decide what to connect.</strong> Try the sample day or use all three Asistan Pro features without a Claude key. Connecting Claude requires separate permission to send information to Anthropic.</p>
+    <div class="index"><a href="#ai">Claude</a><a href="#audio">Audio</a><a href="#server">Your server</a><a href="#deletion">Permissions and deletion</a></div>
+  </aside>
+
+  <section>
+    <h2>What stays on your device?</h2>
+    <p>You do not need an Asistan account. Information you enter, share, import or access through connected sources is kept in app storage on your device. Nihat Basmacı does not collect this content on a developer server. Asistan does not sell data, display ads or track you across apps.</p>
+    <ul>
+      <li>Your name, role, language, preferences, conversations, tasks and relationships with people and companies help personalise briefings and drafts. If you enable learning, the app can create memory notes and rules from corrections and conversations.</li>
+      <li>Contacts, calendars, reminders, files and the messages, links, photos and attachments you share are used for search, daily planning and follow-up.</li>
+      <li>Payment dates, invoices, balances, amounts and company records support cash scenarios and alerts. Asistan cannot transfer money.</li>
+      <li>Passwords, access tokens and API keys are stored in the device Keychain. The system verifies your identity for the app lock. Asistan has no access to your biometric data.</li>
+    </ul>
+  </section>
+
+  <section id="ai">
+    <h2>Claude and Anthropic</h2>
+    <p>You first authorise data sharing and then enter your own Claude API key. Asistan checks the selected models with a short request. With permission and a valid key, chats, document reviews, meeting summaries, errands, email prioritisation and automatic refreshes may send requests to Anthropic. The app does not ask again for every request.</p>
+    <p>Authentication uses your API key and optional workspace ID. A request may include your questions, chat history, names, addresses, email text, documents or PDFs, meeting transcripts, calendar entries, tasks, payments, memory notes and results from tools you authorised. Detected Turkish identity and card numbers are masked in text. Do not rely on masking in PDFs or images.</p>
+    <p>Processing may take place in the United States or other countries. Under its general API policy, Anthropic deletes inputs and outputs within 30 days. Service features, agreements, misuse investigations or legal obligations can change that period. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic’s retention terms</a> and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
+    <p>Get the necessary permissions before sharing anyone else’s information. Check your organisation’s rules on confidential data and international transfers. Third parties receiving user data through Asistan are required to provide protection at least equivalent to this policy and the App Store guidelines.</p>
+  </section>
+
+  <section>
+    <h2>Accounts and services you connect</h2>
+    <ul>
+      <li><strong>Email.</strong> Your device connects directly to your selected provider, such as Gmail, iCloud Mail, Microsoft Exchange or your own mail server. The provider processes sign-in and mail requests. Asistan may read sender and recipient details, subjects, bodies and attachments. Your provider delivers messages, reminders and attachments you approve or explicitly authorise in advance.</li>
+      <li><strong>KolayBi.</strong> This read-only connection accesses customer and supplier names, invoices, payments, expenses, stock and balances. Sharing these with Anthropic, including saved records and summaries, requires separate consent. The KolayBi key is never sent to Anthropic. Declining when this consent is required pauses Claude. You can continue using the accounting connection.</li>
+      <li><strong>Other services.</strong> If connected, Notion, Todoist, Linear, ClickUp, monday.com, Airtable, Trello, Jira, Confluence, Cal.com, Fireflies, Granola or GitHub may receive search terms and record identifiers. They may return project, file, task and meeting details within the permissions you grant. Using this data with Claude requires the relevant sharing permission.</li>
+      <li><strong>Optional actions.</strong> Searches you approve can send query terms to Anthropic and search providers. Starting a generation with Higgsfield sends the prompt, settings and selected inputs to Higgsfield. Provider fees or credits may apply.</li>
+    </ul>
+    <p>Connected services may associate sign-in and requests with your accounts and process connection information such as your IP address. You can disconnect in Asistan and revoke access in the provider’s account settings.</p>
+  </section>
+
+  <section id="audio">
+    <h2>Speech, meetings and Apple features</h2>
+    <p>The microphone is used for actions you start. Dictation may send audio to Apple’s speech recognition servers when a language is unavailable on your device. Get everyone’s permission before recording or importing a meeting. Asistan transcribes meetings on the device. Claude does not receive audio. With your consent, it can receive text for analysis.</p>
+    <p>By default, meeting audio is deleted after 7 days once transcription is complete. Under <strong>Settings → Privacy → Delete meeting audio</strong>, choose deletion after transcription, after 7 or 30 days, or keep audio until you delete it. The change also applies to existing recordings. Transcripts, summaries and original files outside the app require separate deletion.</p>
+    <p>Travel time can send your starting location, destination and time to Apple Maps. Siri, Shortcuts, notifications and widgets may display selected content. Server notifications use a device token and notification data through Apple’s push notification service. Review system permissions in your device settings.</p>
+  </section>
+
+  <section id="server">
+    <h2>Your own server and shared desks</h2>
+    <p>The server option is off by default. A server you run or trust can check mail and prepare briefings when the app is closed. It may store selected mail credentials, your profile, calendar, open tasks, document and email summaries and approval titles. Some passwords grant access to an entire mailbox. The administrator may be able to access stored information.</p>
+    <p>Sharing your Claude key requires separate permission. When enabled, the server may send email and authorised memory content to Anthropic. Enabling the 24/7 office adds selected sources, team names, tasks and conversations. Invited desk members see the information you share. The server relays the encrypted desk.</p>
+    <p>Asistan’s server software keeps daily context and summaries for 3 days, completed office jobs for up to 30 days and some content-free activity records for 90 days. Credentials remain while connected. Background mail checks and Claude use stop after 30 days without contact. The inactive connection’s data is deleted after 90 days. The administrator must remove server backups separately.</p>
+  </section>
+
+  <section>
+    <h2>Asistan Pro and support</h2>
+    <p>Asistan Pro is a monthly auto-renewing App Store subscription. The eight-week Available cash scenario, document version comparison and Weekly review run on the device. Apple handles payment. Asistan checks the product and purchase status supplied by StoreKit to determine access. The developer does not receive your payment card details. Claude API fees are separate.</p>
+    <p>If you email support, your address, message and attachments reach Nihat Basmacı and the email services that deliver them. They are retained as needed to handle your request and the related correspondence, or longer if legally required. Do not send passwords or keys.</p>
+    <p>This page uses no tracking scripts. Its host, GitHub Pages, logs visitor IP addresses for security. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a>.</p>
+  </section>
+
+  <section id="deletion">
+    <h2>Withdrawal and deletion</h2>
+    <p>Unless a specific retention period is stated, app content stays on your device until you delete it. Revoking access does not recall copies that were already sent.</p>
+    <ol>
+      <li><strong>Settings → Privacy → What’s sent to Claude → Withdraw my permission</strong> stops new Claude requests on this device. To remove the key, use <strong>Claude and cost → Claude connection → Delete key</strong>. Your server receives the change on its next successful sync. Revoke the key in your Anthropic account to invalidate it everywhere.</li>
+      <li>Turn off learning under Privacy. Use <strong>How I know you</strong> to edit or delete memory notes. When removing a mail account, review the choices for records derived from that account.</li>
+      <li>If connected, use <strong>Settings → Backup and advanced → Your own server → Disconnect</strong> to remove the server copy. Ask the administrator to delete it if the server cannot be reached.</li>
+      <li><strong>Settings → Privacy → Erase everything</strong> removes local records, account connections, audio and keys. Manage the original mailbox, third-party accounts, App Store subscription and exported backups separately. Encrypted Asistan backups can contain documents, emails, chats and meeting transcripts. They exclude passwords, API keys and meeting audio.</li>
+    </ol>
+    <p>For access, correction, deletion, objections or consent requests concerning data held by the developer, <a href="mailto:nihatbasmaci@hotmail.com">email Nihat Basmacı</a>. I cannot access the contents of your device remotely. Visit <a href="https://nihatbasmaci.github.io/asistan/support/#en">Support</a> for more guidance.</p>
+  </section>
+  <footer>
+    <p>Nihat Basmacı <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a></p>
+    <p><a href="https://nihatbasmaci.github.io/asistan/support/#en">Support</a><a href="#en">Back to top ↑</a></p>
+  </footer>
+</article>
+</main>
+</body>
+</html>
+

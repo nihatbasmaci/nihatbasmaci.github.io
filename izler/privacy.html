@@ -3,174 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#103638">
-  <title>Gizlilik politikası · İzler: Tarih ve Strateji Oyunu</title>
-  <meta name="description" content="İzler: Tarih ve Strateji Oyunu uygulamasında cihazdaki kayıtlarını, Apple aboneliklerini, dış kaynakları ve veri silme seçeneklerini öğren.">
-  <style>
-    :root {
-      --paper: #fbf6ea;
-      --ink: #153938;
-      --body: #374c48;
-      --line: #d6d3be;
-      --link: #12645c;
-      --teal: #103638;
-      --sun: #ffca84;
-      --cream: #fff5de;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --paper: #0d2426;
-        --ink: #fff5de;
-        --body: #d7e3da;
-        --line: #375150;
-        --link: #ffc985;
-      }
-    }
-    * { box-sizing: border-box }
-    body {
-      margin: 0;
-      font: 1.055rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: var(--body);
-      background: var(--paper);
-      overflow-wrap: anywhere;
-    }
-    a { color: var(--link); text-decoration-thickness: .08em; text-underline-offset: .2em }
-    a:hover { text-decoration-thickness: .15em }
-    :focus-visible { outline: 3px solid currentColor; outline-offset: 5px; border-radius: .2rem }
-    .wrap { width: min(42rem, 89%); margin-inline: auto }
-    header { color: var(--cream); background: var(--teal) }
-    nav, .brand, .links, .mail, footer { display: flex; align-items: center }
-    nav, footer { justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem }
-    nav { padding-block: 1rem; border-bottom: 1px solid #ffffff2e }
-    nav a { color: var(--cream); text-decoration: none }
-    .brand { gap: .65rem; font: 600 1.12rem/1.25 Georgia, serif; min-height: 44px }
-    .brand svg { flex-shrink: 0; color: var(--sun) }
-    .links { gap: 1.1rem; flex-wrap: wrap }
-    .links a { display: inline-flex; align-items: center; min-height: 44px; font-size: .95rem }
-    .links [aria-current], nav a:hover { color: var(--sun); text-decoration: underline; text-underline-offset: .4rem }
-    .cover { padding-top: clamp(1.7rem, 5vw, 3.2rem) }
-    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.14; text-wrap: balance }
-    h1 { margin: 0; font-size: clamp(2.15rem, 7vw, 3.6rem); letter-spacing: -.035em }
-    h2 { margin: 0 0 .6rem; font-size: 1.58rem; color: var(--ink) }
-    p { margin: .55rem 0 0 }
-    .cover p { max-width: 37rem; color: #e0ebe2; line-height: 1.55; margin: .95rem 0 }
-    .mail {
-      display: inline-flex;
-      background: var(--sun);
-      color: var(--teal);
-      min-height: 48px;
-      max-width: 100%;
-      padding: .65rem 1.1rem;
-      gap: .6rem;
-      border-radius: .85rem;
-      font-size: 1rem;
-      font-weight: 650;
-      text-decoration: none;
-    }
-    .mail:focus-visible { outline-color: var(--cream) }
-    .mail:hover { background: #ffdaaa }
-    .mail svg { flex: 0 0 auto }
-    .hills { display: block; margin-top: .65rem; width: 100%; height: auto }
-    main { padding: clamp(1.7rem, 5vw, 2.6rem) 0 }
-    main section + section { margin-top: 1.65rem; padding-top: 1.65rem; border-top: 1px solid var(--line) }
-    strong { color: var(--ink) }
-    details { border-bottom: 1px solid var(--line) }
-    details p { margin: 0 0 1.15rem }
-    summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between;
-              align-items: center; gap: 1rem; min-height: 48px; padding-block: 1rem;
-              color: var(--ink); font-size: 1.1rem; font-weight: 600; line-height: 1.4 }
-    summary::-webkit-details-marker { display: none }
-    summary::after { content: "+"; color: var(--link); font-size: 1.5rem; font-weight: 400 }
-    details[open] summary::after { content: "−" }
-    footer { padding: 1.25rem 0 2.5rem; border-top: 1px solid var(--line); font-size: .92rem }
-    footer a { min-height: 44px; display: inline-flex; align-items: center }
-    @media (max-width: 29rem) {
-      nav { gap: 0; padding-block: .7rem .35rem }
-      .brand { width: 100% }
-      .mail { font-size: .95rem; padding-inline: .8rem }
-    }
-    @media print {
-      body, header, .mail { background: white; color: black }
-      .cover p, .links a, .brand, a, strong, h2, summary { color: black }
-      .hills, .links, summary::after { display: none }
-      .wrap { width: 100% }
-      details::details-content { content-visibility: visible }
-    }
-  </style>
+  <meta name="theme-color" content="#b2c0b8">
+  <title>Gizlilik politikası · Karar Anı: Kurtuluş Savaşı</title>
+  <meta name="description" content="Karar Anı uygulamasında cihazda kalan kayıtlar, satın alma, isteğe bağlı reklam ve veri silme.">
+  <link rel="icon" href="./img/simge.png">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
   <header>
-    <nav class="wrap" aria-label="İzler">
-      <a class="brand" href="./index.html">
-        <svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor">
-          <circle cx="20" cy="20" r="18.5" stroke-width="1.2"/>
-          <circle cx="20" cy="20" r="15.5" stroke-dasharray="1 4" stroke-width="1.8" />
-          <path d="M11 11h18v6h-5v13h-8V17h-5Z" fill="currentColor" stroke="none"/>
-          <path d="M20 14v13M17 15h6" stroke="#103638" stroke-width="1.4"/>
-        </svg>
-        İzler: Tarih ve Strateji Oyunu
-      </a>
-      <div class="links">
-        <a href="./index.html">Destek</a>
-        <a href="./privacy.html" aria-current="page">Gizlilik</a>
-      </div>
+    <nav class="wrap">
+      <a class="brand" href="./"><img src="./img/simge.png" alt="" width="38" height="38">Karar Anı</a>
+      <div class="links"><a href="./#destek">Destek</a><a href="./privacy.html" aria-current="page">Gizlilik</a><a href="#english">English</a></div>
     </nav>
-    <div class="wrap cover">
+    <div class="text cover">
       <h1>Gizlilik politikası</h1>
-      <p>İzler: Tarih ve Strateji Oyunu reklamsız çalışır. Oyun hesabı açman gerekmez. İlerlemen iPhone’unda kalır. Gizlilik soruların ve silme taleplerin için geliştirici Nihat Basmacı’ya yazabilirsin.</p>
-      <a class="mail" href="mailto:nihatbasmaci@hotmail.com?subject=%C4%B0zler%20-%20Gizlilik">
-        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-          <rect x="2" y="5" width="20" height="14" rx="3"/>
-          <path d="m3 7 9 7 9-7"/>
-        </svg>
-        <span>nihatbasmaci@hotmail.com</span>
-      </a>
-      <svg class="hills" aria-hidden="true" width="720" height="88" viewBox="0 0 720 88" fill="none">
-        <circle cx="550" cy="46" r="30" fill="#ffca84"/>
-        <path d="M0 78Q115 24 226 61T423 58L505 32 632 62 720 39V88H0Z" fill="#315654"/>
-        <path d="M0 61Q131 34 256 69T508 59Q634 22 720 76V88H0Z" fill="#557269"/>
-        <path d="M443 67V28H428V17H469V28H456V67M488 66V39H477V30H509V39H498V66M384 73V50H376V42H402V50H394V73" fill="#efb777"/>
-        <path d="M456 67V28H469V17L474 21V31H461V67M498 66V39H509V30L513 34V42H502V66" fill="#b6794a"/>
-        <path d="M0 78Q91 58 197 74T365 66Q508 32 588 68Q631 80 720 58V88H0Z" fill="#8e7354"/>
-        <path d="M0 65Q87 87 171 77T322 80Q471 57 595 73Q653 78 720 70V88H0Z" fill="#c69a68"/>
-        <path d="M0 87Q162 73 280 85T525 79Q640 90 720 82V88H0Z" fill="var(--paper)"/>
-      </svg>
+      <p>Karar Anı için hesap açman gerekmez. İlerlemen iPhone’unda kalır. Satın almayı RevenueCat doğrular, isteğe bağlı reklamı Google AdMob gösterir. Bu sayfa hangi bilginin nereye gittiğini anlatır.</p>
+      <p><a href="mailto:nihatbasmaci@hotmail.com?subject=Karar%20An%C4%B1%20-%20Gizlilik">nihatbasmaci@hotmail.com</a></p>
     </div>
   </header>
-  <main class="wrap">
+  <main class="text plain">
     <section>
-      <h2>Cihazında tutulan kayıtlar</h2>
-      <p>İzler oyun içindeki kararlarını, hane ve dükkân kayıtlarını, keşiflerini, yerleşimlerini ve bölümleri tamamladığın tarihleri iPhone’unda saklar. Bu tarihleri daha önce oynadığın bölümleri tekrar önermek için kullanır. Ses, müzik ve titreşim tercihlerin de burada saklanır. İzler bu kayıtları geliştiricinin sunucusuna göndermez.</p>
-      <p>Ayarlar’da isteğe bağlı oyun günlüğünü açarsan bölüm, ipucu ve tekrar sayıları ile abonelik ekranındaki işlem sayıları yalnızca cihazında tutulur. Günlüğü kapattığında bu sayaçlar silinir. Uygulamada reklam, harici analiz hizmeti veya başka uygulama ve sitelerdeki etkinliğini izleyen bir araç bulunmaz. Oyun kayıtlarını satmayız veya reklam amacıyla paylaşmayız.</p>
+      <h2>Cihazında kalan kayıtlar</h2>
+      <p>Bitirdiğin olaylar, hatırlatma tarihlerin, reklamla açtığın olaylar ve ses tercihin iPhone’unda saklanır. Geliştiricinin sunucusuna gönderilmez.</p>
+      <p><strong>Ayarlar → İlerlemeyi sıfırla</strong> ile ilerlemeni silebilirsin. Uygulamayı silersen bu kayıtların tamamı cihazından kalkar. Cihaz yedeklerini iOS ayarlarından yönetirsin.</p>
     </section>
     <section>
-      <h2>Kayıtlarını silme</h2>
-      <p>İlerlemen cihazında sen sıfırlayana veya uygulamayı silene kadar saklanır. Oyun içindeki <strong>Ayarlar → İlerlemeyi sıfırla</strong> seçeneğiyle bölüm ilerlemeni silebilirsin. Tercihler dâhil yerel uygulama verilerini kaldırmak için iPhone’unda <strong>Uygulamayı Sil</strong> seçeneğini kullan.</p>
-      <p>Cihaz yedeklerini iOS ayarlarından yönetebilirsin. <strong>Kayıtlarını silmen App Store aboneliğini iptal etmez.</strong></p>
+      <h2>Satın alma: Apple ve RevenueCat</h2>
+      <p>Ödemeyi Apple işler. Kart bilgilerin geliştiriciye iletilmez.</p>
+      <p>Satın almayı doğrulamak ve geri yüklemek için RevenueCat hizmetini kullanırız. RevenueCat’e uygulamanın ürettiği rastgele bir kullanıcı kimliği, satın alma kaydın, ülken, cihaz modelin ile iOS ve uygulama sürümün gider. Bu bağlantı uygulama açılınca kurulur. Adın veya e-postan gönderilmez. Ayrıntılar: <a href="https://www.revenuecat.com/privacy">RevenueCat gizlilik politikası</a>.</p>
     </section>
     <section>
-      <h2>Apple ve abonelikler</h2>
-      <p>Aylık ve yıllık aboneliklerin ödemelerini ve yenilemelerini Apple işler. İzler, ücretli bölümlere erişimi açmak veya geri yüklemek için Apple’ın StoreKit hizmetinden gelen işlem ve abonelik durumunu cihazda doğrular. Kart bilgilerin geliştiriciye iletilmez.</p>
-      <p>Aboneliğini iPhone’da <strong>Ayarlar → adın → Abonelikler</strong> bölümünden yönetebilirsin. Apple’ın tuttuğu satın alma kayıtları <a href="https://www.apple.com/tr/legal/privacy/">Apple’ın gizlilik politikasına</a> tabidir.</p>
+      <h2>İsteğe bağlı reklam: Google AdMob</h2>
+      <p>Reklam yalnızca <strong>Reklam izle</strong> düğmesine dokunursan yüklenir. Yalnızca kişiselleştirilmemiş reklam isteriz. Uygulama, başka uygulama ve sitelerdeki etkinliğini izlemek için izin istemez ve reklam kimliğini kullanmaz.</p>
+      <p>Reklam yüklenince Google; IP adresini, bundan çıkan yaklaşık konumu, cihaz bilgilerini, reklamla etkileşimini ve hata kayıtlarını alır. Bunları reklamı göstermek, ölçmek ve kötüye kullanımı önlemek için kullanır. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google iş ortağı sitelerdeki verileri nasıl kullanır</a>.</p>
+      <p>Avrupa’da reklamdan önce onayın sorulur. Seçimini <strong>Ayarlar → Reklam gizlilik seçenekleri</strong> bölümünden değiştirebilirsin. Hangi izin durumunda reklam gösterilebileceğini öğrenmek için Google’ın izin hizmetine bağlanırız.</p>
     </section>
     <section>
       <h2>Tarih kaynakları ve dış bağlantılar</h2>
-      <p>Bir kaynak bağlantısına dokunduğunda ilgili kurumun sitesi dış tarayıcıda açılır. Bu ziyaret sırasında site, IP adresin gibi bağlantı bilgilerini alabilir ve çerez kullanabilir. Ziyaret ettiğin sitenin kendi gizlilik kuralları geçerlidir.</p>
+      <p>Bir kaynak bağlantısına dokunduğunda ilgili kurumun sitesi açılır. O sitenin kendi gizlilik kuralları geçerlidir.</p>
     </section>
     <section>
-      <h2>Destek için yazdığında</h2>
-      <p><a href="mailto:nihatbasmaci@hotmail.com?subject=%C4%B0zler%20-%20Gizlilik">nihatbasmaci@hotmail.com</a> adresine e-posta gönderirsen adresini, mesajını ve varsa eklerini talebini yanıtlamak için kullanırız. Mesajına parola veya ödeme bilgisi ekleme.</p>
-      <p>Yazışmalarınla ilgili bilgi veya silme talebini aynı adrese iletebilirsin. Cihazında saklanan oyun kayıtlarına uzaktan erişemeyiz.</p>
+      <h2>Hakların ve silme talebi</h2>
+      <p>Bize yazarsan adresini ve mesajını yalnızca sana yanıt vermek için kullanırız. RevenueCat’teki satın alma kaydının silinmesini <a href="mailto:nihatbasmaci@hotmail.com?subject=Karar%20An%C4%B1%20-%20Gizlilik">nihatbasmaci@hotmail.com</a> adresinden isteyebilirsin. Apple ve Google’ın tuttuğu kayıtlar için bu şirketlerin kendi sayfalarını kullanman gerekir.</p>
+      <p>Verilerini satmayız.</p>
+    </section>
+    <section lang="en" id="english">
+      <h2>English summary</h2>
+      <p>Karar Anı needs no account and keeps your progress on your iPhone. RevenueCat verifies the purchase with a random user ID, your purchase record, country, device model and app version. Google AdMob loads an ad only when you tap the ad button. We request non-personalised ads only and do not track you across apps. When an ad loads, Google receives your IP address, approximate location, device information, ad interactions and diagnostics. We do not sell your data. For questions or deletion, write to <a href="mailto:nihatbasmaci@hotmail.com?subject=Karar%20An%C4%B1%20-%20Privacy">nihatbasmaci@hotmail.com</a>.</p>
     </section>
     <section>
       <h2>Politika güncellemeleri</h2>
       <p>Değişiklikleri bu sayfada yayımlarız. Son güncelleme <time datetime="2026-12-31">31 Aralık 2026</time>.</p>
     </section>
   </main>
-  <footer class="wrap">
+  <footer class="text">
     <span>© 2026 Nihat Basmacı</span>
-    <a href="./index.html">Uygulama desteği</a>
+    <a href="./#destek">Uygulama desteği</a>
     <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standart lisans sözleşmesi</a>
   </footer>
 </body>

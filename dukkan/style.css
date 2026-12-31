@@ -1,0 +1,54 @@
+/* Dükkan pages. Navy and gold come from the app icon, indigo from the app's buttons. */
+:root{--navy:#070c3a;--ink:#14173b;--soft:#565b80;--gold:#f2b632;--indigo:#4f4dc9;--line:#dcdff0;--rule:#c9d3f2;--red:#cf3f38;--paper:#fbfbff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.6 "Avenir Next",Avenir,"Segoe UI",Roboto,sans-serif}
+a{color:var(--indigo)}
+.in{max-width:1080px;margin:0 auto;padding:0 24px}
+.hero{background:var(--navy) radial-gradient(60% 90% at 88% -10%,#1b34b8 0,rgba(27,52,184,0) 70%);color:#fff;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.bar a{color:#fff;text-decoration:none}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}
+.brand img{width:40px;height:40px;border-radius:10px;display:block}
+.lang{font-size:16px;border-bottom:1px solid rgba(255,255,255,.5)}
+.top{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:end;padding-top:36px}
+.top.text{display:block;padding-bottom:56px;max-width:760px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.02em;margin:0 0 22px;font-weight:700;text-wrap:balance}
+.lead{font-size:20px;line-height:1.55;margin:0 0 28px;color:#e4e7ff;max-width:34em}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 56px}
+.top.text .get{margin-bottom:0}
+.btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--gold);color:#1a1300}
+.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.top img{display:block;width:100%;max-width:350px;height:auto;margin:0 auto;border-radius:30px 30px 0 0;align-self:end}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.18;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h3{font-size:20px;line-height:1.35;margin:0 0 6px}
+p{margin:0 0 16px;max-width:38em}
+.job{display:grid;grid-template-columns:1fr 340px;gap:64px;align-items:center;padding:72px 0;border-bottom:1px solid var(--line)}
+.job.flip{grid-template-columns:340px 1fr}
+.job.flip>div{order:2}
+.job.solo{display:block}
+.job img{width:100%;height:auto;display:block;border-radius:24px;box-shadow:0 0 0 1px var(--line),0 22px 50px -28px rgba(7,12,58,.45)}
+section.block{padding:72px 0 0}
+table{border-collapse:collapse;width:100%}
+.facts th,.facts td{text-align:left;vertical-align:top;padding:14px 0;border-top:1px solid var(--line)}
+.facts th{width:210px;padding-right:24px;font-weight:600}
+.sheet{overflow-x:auto;background:var(--paper);border:1px solid var(--rule);border-radius:6px;margin:8px 0 28px}
+.sheet table{font-variant-numeric:tabular-nums}
+.sheet caption{text-align:left;font-weight:600;padding:14px 18px 10px 58px}
+.sheet th,.sheet td{padding:9px 18px;border-top:1px solid var(--rule);text-align:right;font-weight:400}
+.sheet th:first-child,.sheet td:first-child{text-align:left;padding-left:58px;box-shadow:inset 42px 0 0 var(--paper),inset 43px 0 0 #eb9b97}
+.sheet td.l,.sheet th.l{text-align:left}
+.sheet thead th{color:var(--soft);font-size:16px}
+.sheet tr.sum td{font-weight:700}.minus{color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+ul,ol{padding-left:22px;margin:0 0 18px;max-width:38em}li{margin:0 0 8px}
+.qa>div{border-top:1px solid var(--line);padding:22px 0 8px}
+article{max-width:760px;margin:0 auto;padding:56px 24px 0}
+article h2{margin-top:44px}
+article img{display:block;width:100%;max-width:340px;height:auto;border-radius:22px;box-shadow:0 0 0 1px var(--line);margin:20px 0 28px}
+blockquote{margin:0 0 20px;padding:14px 20px;background:#eafaf0;border-radius:4px 16px 16px 16px;max-width:36em}
+footer{margin-top:80px;background:#f4f5fc;padding:40px 0 48px;font-size:16px;color:var(--soft)}
+footer a{margin-right:18px;display:inline-block;padding:4px 0}
+@media(max-width:820px){body{font-size:17px}.top,.job,.job.flip,.two{grid-template-columns:1fr;gap:32px}.job.flip>div{order:0}.job{padding:52px 0}.job img{max-width:320px}.top{padding-top:16px}.top img{max-width:300px}.get{margin-bottom:28px}.lead{font-size:18px}section.block{padding-top:52px}.facts th,.facts td{display:block;width:auto}.facts th{padding-bottom:0}.facts td{border:0;padding-top:2px}.sheet th:first-child,.sheet td:first-child{padding-left:34px;box-shadow:inset 22px 0 0 var(--paper),inset 23px 0 0 #eb9b97}.sheet caption{padding-left:34px}.sheet th,.sheet td{padding:8px 7px}.sheet th:first-child,.sheet td:first-child{padding-left:32px}.sheet th:nth-child(4),.sheet td:nth-child(4){padding-left:2px}.sheet:has(td:nth-child(3)) table{font-size:14px}.sheet thead th{font-size:14px}}
+.sheet td:nth-child(2):last-child,.sheet td:nth-child(n+3){white-space:nowrap}

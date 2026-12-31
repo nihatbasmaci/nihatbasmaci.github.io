@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Şekilli yazıda Türkçe karakterler neden bozulur? | Şekilli Yazı</title>
+<meta name="description" content="Süslü alfabelerde ç, ğ, ı, ö, ş ve ü yoktur. Türkçe harfleri koruyan stilleri dene, bozulan harfi birleşen işaretle nasıl düzelteceğini gör.">
+<link rel="canonical" href="https://nihatbasmaci.github.io/fancy-text-keyboard/tr/turkce-karakter/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Şekilli Yazı - Havalı Fontlar">
+<meta property="og:title" content="Şekilli yazıda Türkçe karakterler neden bozulur? | Şekilli Yazı">
+<meta property="og:description" content="Süslü alfabelerde ç, ğ, ı, ö, ş ve ü yoktur. Türkçe harfleri koruyan stilleri dene, bozulan harfi birleşen işaretle nasıl düzelteceğini gör.">
+<meta property="og:url" content="https://nihatbasmaci.github.io/fancy-text-keyboard/tr/turkce-karakter/">
+<meta property="og:image" content="https://nihatbasmaci.github.io/fancy-text-keyboard/img/og-tr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=1451424880">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/fancy-text-keyboard/img/icon.jpg">
+<link rel="stylesheet" href="/fancy-text-keyboard/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Şekilli yazıda ç, ğ, ı, ö, ş, ü neden bozulur?",
+ "description": "Süslü alfabelerde ç, ğ, ı, ö, ş ve ü yoktur. Türkçe harfleri koruyan stilleri dene, bozulan harfi birleşen işaretle nasıl düzelteceğini gör.",
+ "inLanguage": "tr",
+ "url": "https://nihatbasmaci.github.io/fancy-text-keyboard/tr/turkce-karakter/",
+ "datePublished": "2026-12-31",
+ "dateModified": "2026-12-31",
+ "image": "https://nihatbasmaci.github.io/fancy-text-keyboard/img/og-tr.jpg",
+ "author": {
+  "@type": "Person",
+  "name": "Nihat Basmacı"
+ },
+ "about": {
+  "@type": "MobileApplication",
+  "name": "Şekilli Yazı - Havalı Fontlar",
+  "operatingSystem": "iOS 17.0",
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://nihatbasmaci.github.io/fancy-text-keyboard/tr/"
+ }
+}
+</script>
+</head>
+<body>
+<header class="slim"><div class="in"><div class="bar"><a class="brand" href="/fancy-text-keyboard/tr/"><img src="/fancy-text-keyboard/img/icon.jpg" width="256" height="256" alt="">Şekilli Yazı</a></div></div></header>
+<main><article>
+<h1>Şekilli yazıda ç, ğ, ı, ö, ş, ü neden bozulur?</h1>
+<p class="lead">Çünkü Unicode’daki süslü alfabelerde yalnız A’dan Z’ye 26 İngilizce harf var. Kalın, gotik ya da el yazısı bir “ş” diye bir karakter tanımlanmamış. Çözüm, şekilli “s” harfinin arkasına çengeli ayrı bir işaret olarak eklemektir.</p>
+<h2>Üç çevirici, üç farklı sonuç</h2>
+<p>Aynı söz, kalın stile üç yolla çevrilebilir: “Güneşli çığ”.</p>
+<div class="cmp"><div><p class="big" aria-hidden="true">𝗚ü𝗻𝗲ş𝗹𝗶 çığ</p><p><strong>Türkçe harfi düz bırakır.</strong> Kalın harflerin arasında ince ü, ş, ç, ı ve ğ kalır.</p></div><div><p class="big" aria-hidden="true">𝗚𝘂𝗻𝗲𝘀𝗹𝗶 𝗰𝗶𝗴</p><p><strong>Türkçe harfi sadeleştirir.</strong> Düzgün görünür ama artık “Gunesli cig” yazıyordur.</p></div><div><p class="big" aria-hidden="true">𝗚𝘂̈𝗻𝗲𝘀̧𝗹𝗶 𝗰̧ı𝗴̆</p><p><strong>Harfin işaretini ayrıca ekler.</strong> Hem stil hem anlam korunur. Yalnız ı düz kalır.</p></div></div>
+<h2>Kendi cümleni dene</h2>
+<p>Bu sekiz stil işareti ayrıca eklediği için Türkçe harfleri korur.</p>
+<div class="type"><label for="t">Türkçe bir cümle yaz</label><input id="t" type="text" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false" data-empty="Güneşli çığ" placeholder="Güneşli çığ"><ul><li data-s="sansBold"><span class="n">Kalın Sans</span><span class="s" aria-hidden="true">𝗚𝘂̈𝗻𝗲𝘀̧𝗹𝗶 𝗰̧ı𝗴̆</span><button type="button" data-label="Kopyala" data-done="Kopyalandı" aria-label="Kalın Sans: Kopyala">Kopyala</button></li><li data-s="boldSerif"><span class="n">Kalın Serif</span><span class="s" aria-hidden="true">𝐆𝐮̈𝐧𝐞𝐬̧𝐥𝐢 𝐜̧ı𝐠̆</span><button type="button" data-label="Kopyala" data-done="Kopyalandı" aria-label="Kalın Serif: Kopyala">Kopyala</button></li><li data-s="script"><span class="n">El Yazısı</span><span class="s" aria-hidden="true">𝒢𝓊̈𝓃ℯ𝓈̧𝓁𝒾 𝒸̧ıℊ̆</span><button type="button" data-label="Kopyala" data-done="Kopyalandı" aria-label="El Yazısı: Kopyala">Kopyala</button></li><li data-s="boldScript"><span class="n">Kalın El Yazısı</span><span class="s" aria-hidden="true">𝓖𝓾̈𝓷𝓮𝓼̧𝓵𝓲 𝓬̧ı𝓰̆</span><button type="button" data-label="Kopyala" data-done="Kopyalandı" aria-label="Kalın El Yazısı: Kopyala">Kopyala</button></li><li data-s="doubleStruck"><span class="n">Kontur</span><span class="s" aria-hidden="true">𝔾𝕦̈𝕟𝕖𝕤̧𝕝𝕚 𝕔̧ı𝕘̆</span><button type="button" data-label="Kopyala" data-done="Kopyalandı" aria-label="Kontur: Kopyala">Kopyala</button></li><li data-s="fraktur"><span class="n">Gotik</span><span class="s" aria-hidden="true">𝔊𝔲̈𝔫𝔢𝔰̧𝔩𝔦 𝔠̧ı𝔤̆</span><button type="button" data-label="Kopyala" data-done="Kopyalandı" aria-label="Gotik: Kopyala">Kopyala</button></li><li data-s="monospace"><span class="n">Daktilo</span><span class="s" aria-hidden="true">𝙶𝚞̈𝚗𝚎𝚜̧𝚕𝚒 𝚌̧ı𝚐̆</span><button type="button" data-label="Kopyala" data-done="Kopyalandı" aria-label="Daktilo: Kopyala">Kopyala</button></li><li data-s="italicSerif"><span class="n">İtalik Serif</span><span class="s" aria-hidden="true">𝐺𝑢̈𝑛𝑒𝑠̧𝑙𝑖 𝑐̧𝚤𝑔̆</span><button type="button" data-label="Kopyala" data-done="Kopyalandı" aria-label="İtalik Serif: Kopyala">Kopyala</button></li></ul><p class="note">Yazdığın bu sayfada kalır, hiçbir yere gönderilmez.</p></div>
+<h2>Elle nasıl düzeltilir?</h2>
+<p>Çeviricinin verdiği yazıda Türkçe harf düz kaldıysa şekilli İngilizce harfi al, hemen arkasına birleşen işareti yapıştır. İkisi ekranda tek harf olur.</p>
+<table class="marks"><thead><tr><th scope="col">İşaret</th><th scope="col">Harf</th><th scope="col">Sonuç</th><th scope="col"><span class="vh">Kopyala</span></th></tr></thead><tbody><tr><th scope="row">Çengel <small>U+0327</small></th><td>ç ve ş</td><td class="r">𝗰̧ 𝘀̧</td><td><button type="button" class="cp" data-copy="&#x0327;" data-label="Kopyala" data-done="Kopyalandı" aria-label="Çengel işaretini kopyala">Kopyala</button></td></tr><tr><th scope="row">Kısa işareti <small>U+0306</small></th><td>ğ</td><td class="r">𝗴̆</td><td><button type="button" class="cp" data-copy="&#x0306;" data-label="Kopyala" data-done="Kopyalandı" aria-label="Kısa işareti işaretini kopyala">Kopyala</button></td></tr><tr><th scope="row">İki nokta <small>U+0308</small></th><td>ö ve ü</td><td class="r">𝗼̈ 𝘂̈</td><td><button type="button" class="cp" data-copy="&#x0308;" data-label="Kopyala" data-done="Kopyalandı" aria-label="İki nokta işaretini kopyala">Kopyala</button></td></tr><tr><th scope="row">Nokta <small>U+0307</small></th><td>İ</td><td class="r">𝗜̇</td><td><button type="button" class="cp" data-copy="&#x0307;" data-label="Kopyala" data-done="Kopyalandı" aria-label="Nokta işaretini kopyala">Kopyala</button></td></tr></tbody></table>
+<p>İ’nin noktası bazı yazı tiplerinde biraz kaymış görünür. Rahatsız ederse düz İ bırak.</p>
+<h2>ı ile i ayrı bir sorun</h2>
+<p>Noktasız ı bir işaretle elde edilmez; noktası eksik bir harftir. Unicode’da yalnız italik serif için şekilli bir ı var (𝚤). Diğer stillerde ı’yı düz bırakmak, i yazmaktan iyidir: “kır” ile “kir” aynı söz değildir.</p>
+<h2>Hangi stiller Türkçe harfi düz bırakır?</h2>
+<p>Daire, kare, tam genişlik ve küçük kapitel stillerinde işaret eklemek kötü göründüğü için Türkçe harfler genelde düz kalır:</p>
+<ul class="plain"><li><span aria-hidden="true">Ⓖüⓝⓔşⓛⓘ çığ</span> <small>Daire İçinde</small></li><li><span aria-hidden="true">ɢüɴᴇşʟɪ çığ</span> <small>Küçük Kapitel</small></li><li><span aria-hidden="true">Ｇüｎｅşｌｉ çığ</span> <small>Tam Genişlik</small></li><li><span aria-hidden="true">🅶ü🅽🅴ş🅻🅸 çığ</span> <small>Dolu Kare İçinde</small></li></ul>
+<p>Bu stilleri Türkçe harf içermeyen sözlerde kullan. Nick seçerken de işe yarar.</p>
+<h2>Bilmen gereken iki şey</h2>
+<ul><li><strong>Karakter sınırı daha çabuk dolar.</strong> Birçok uygulama şekilli bir harfi iki, eklenen işareti bir karakter sayar. Sınırı olan bir bio yazarken önce uzunluğu dene.</li><li><strong>Ekran okuyucular zorlanır.</strong> Önemli bilgiyi, adresi ve telefonu düz yaz.</li></ul>
+<h2>Uygulamada nasıl görünür?</h2>
+<div class="end"><div><p>Şekilli Yazı uygulaması Türkçe harfleri koruyan stillerin yanına “TR ✓” yazar. Kalın Serif, El Yazısı, Kalın Sans, Kontur, Gotik ve Daktilo bunlardandır ve ücretsizdir. Klavyesinde Türkçe Q düzeni de var.</p><p><a class="btn" href="https://apps.apple.com/tr/app/id1451424880?l=tr">App Store’dan indir</a></p><p><a href="/fancy-text-keyboard/tr/">Uygulamanın bütün özellikleri</a></p></div><img src="/fancy-text-keyboard/img/styles-tr.jpg" width="640" height="1056" alt="Uygulamada Şekilli Yazı sözcükleri beş stilde; her stilin adının yanında TR etiketi var" loading="lazy"></div>
+</article></main><footer><div class="in"><p><strong>Destek:</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Uygulama ve iOS sürümünü de yazarsan daha hızlı yardımcı oluruz.</p><p>Geliştirici: Nihat Basmacı. 5.4.0 sürümü için 31 Aralık 2026’da güncellendi.</p><nav><a href="/sunger-text/support/">Destek sayfası</a><a href="/sunger-text/privacy-policy/">Gizlilik</a><a href="/sunger-text/terms/">Kullanım koşulları</a><a href="https://apps.apple.com/tr/developer/id1231971218">Diğer uygulamalar</a></nav></div></footer>
+<script src="/fancy-text-keyboard/fancy.js" defer></script>
+</body>
+</html>

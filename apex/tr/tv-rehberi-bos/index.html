@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M3U listesinde TV rehberi boş mu? Bakılacak dört yer | Apex IPTV</title>
+<meta name="description" content="M3U listesinde TV rehberi (EPG) neden boş kalır: rehber adresi yok, kanal kimlikleri eşleşmiyor, veri eski ya da saat dilimi yanlış. Sağlayıcına ne yazacağını da bul.">
+<link rel="canonical" href="https://nihatbasmaci.github.io/apex/tr/tv-rehberi-bos/">
+<link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/apex/tv-guide-empty/">
+<link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/apex/tr/tv-rehberi-bos/">
+<link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/apex/tv-guide-empty/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Apex IPTV">
+<meta property="og:title" content="M3U listesinde TV rehberi boş mu? Bakılacak dört yer | Apex IPTV">
+<meta property="og:description" content="M3U listesinde TV rehberi (EPG) neden boş kalır: rehber adresi yok, kanal kimlikleri eşleşmiyor, veri eski ya da saat dilimi yanlış. Sağlayıcına ne yazacağını da bul.">
+<meta property="og:url" content="https://nihatbasmaci.github.io/apex/tr/tv-rehberi-bos/">
+<meta property="og:image" content="https://nihatbasmaci.github.io/apex/img/tv-guide-tr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6470847376">
+<link rel="icon" href="/apex/img/icon.jpg">
+<link rel="stylesheet" href="/apex/style.css">
+</head>
+<body>
+<header class="in"><div class="bar"><a class="brand" href="/apex/tr/"><img src="/apex/img/icon.jpg" width="256" height="256" alt="">Apex</a><a class="lang" lang="en" hreflang="en" href="/apex/tv-guide-empty/">English</a></div></header>
+<main><article>
+<h1>M3U listesinde TV rehberi neden boş kalır, nereye bakılır?</h1>
+<p class="lead">M3U listesinde kanal adları ve yayın adresleri yazar, programlar yazmaz. Programlar ikinci bir dosyadan, çoğunlukla XMLTV biçimindeki rehberden (EPG) gelir. Oynatıcı bu dosyayı bulamazsa ya da kanallarınla eşleştiremezse rehber boş kalır. Aşağıdaki dört kontrol her oynatıcıda geçerlidir.</p>
+<h2>1. Listede rehber adresi var mı?</h2>
+<p>M3U dosyasını bir metin düzenleyicide aç ve ilk satıra bak. Rehberi olan liste şöyle başlar:</p>
+<pre>#EXTM3U <b>url-tvg</b>="https://example.com/guide.xml"</pre>
+<p>Bazı listeler bunun yerine <code>x-tvg-url</code> yazar. İkisi de yoksa listenin kendi rehberi yoktur. Sağlayıcı hesabında bu satır gerekmez, rehber hesapla birlikte gelir.</p>
+<h2>2. Kanal kimlikleri eşleşiyor mu?</h2>
+<p>Her kanal satırında bir kimlik vardır. Rehber dosyası da programları aynı kimlikle yazar:</p>
+<pre>#EXTINF:-1 <b>tvg-id="ornek.bir"</b>,Örnek Bir
+&lt;programme channel=<b>"ornek.bir"</b> start="20261231200000 +0300"&gt;</pre>
+<p><code>tvg-id</code> boşsa ya da farklı yazılmışsa, rehber yüklense bile o kanalda program görünmez. Bazı kanallarda program var, bazılarında yoksa neden genellikle budur.</p>
+<h2>3. Rehber verisi güncel mi?</h2>
+<p>Rehber dosyası birkaç günü kapsar. Sağlayıcı dosyayı yenilemeyi bırakırsa son program bir akşam biter, sonrası boş görünür. Dosyadaki en yeni <code>start</code> değerine bak: ilk sekiz rakam tarihtir.</p>
+<h2>4. Programlar bir ya da birkaç saat kaymış mı?</h2>
+<p>O zaman rehber vardır ama saat dilimi yanlıştır. Saatin arkasındaki <code>+0300</code> gibi rakamlar, saatin hangi dilime göre yazıldığını söyler. Yanlış ya da eksikse oynatıcılar programları erken veya geç gösterir.</p>
+<h2>Sağlayıcına ne yazmalısın?</h2>
+<div class="ask"><p>“Listemde XMLTV rehberi var mı? İlk satırdaki url-tvg adresinin çalıştığını, kanallarımın tvg-id değerlerinin rehberle eşleştiğini ve saat diliminin doğru yazıldığını kontrol eder misiniz?”</p></div>
+<h2>Apex’te nasıl çalışır?</h2>
+<ol><li>Apex rehber adresini M3U listenin ilk satırından ya da sağlayıcı hesabından alır.</li><li>Kimliği eşleşen her kanal, ana ekrandaki TV Rehberi’nde şimdiki ve sıradaki programıyla görünür.</li><li>Listede rehber yoksa TV Rehberi kutusu gizlenir.</li><li>Rehber altı saatten eskiyse yenilenir. Sağ üstteki ok hemen yeniden yükler.</li></ol>
+<img class="phone" src="/apex/img/phone-guide-tr.jpg" width="600" height="1077" alt="iPhone’da uydurma örnek kanallarla TV Rehberi: yayındaki program işaretli, sağ üstte yenileme oku" loading="lazy">
+<p class="cap">Görseldeki kanal ve programlar uydurmadır.</p>
+<p>Bir sınır: Apex’te ayrı bir rehber adresi yazılacak alan yoktur. Rehberin listenle ya da hesabınla gelmesi gerekir.</p>
+<p><a href="/apex/tr/">Apex hakkında</a>: kendi kanalı olmayan bir canlı TV oynatıcısı.</p>
+</article></main>
+<footer><div class="in"><p><strong>Destek:</strong> Uygulamada Ayarlar, Yardım bölümünü aç ya da <a href="/iptv-support/">destek sayfasını</a> kullan. Uygulama sürümünü ve cihaz modelini yaz. Şifreni ve liste bağlantını e-postayla gönderme.</p>
+<p>Geliştirici: Nihat Basmacı. Güncelleme: 31 Aralık 2026. Görsellerdeki kanal ve programlar uydurmadır. Örnek filmler: Blender Foundation, CC BY, studio.blender.org.</p>
+<nav><a href="/iptv-support/">Destek</a><a href="/privacy-policy/">Gizlilik</a><a href="/terms-and-conditions/">Kullanım koşulları</a><a href="https://apps.apple.com/tr/developer/id1231971218?l=tr">Diğer uygulamalar</a></nav></div></footer></body></html>

@@ -32,7 +32,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 22 December 2026</p>
+<p class="updated">Last updated: 31 December 2026</p>
 
 <p>This Privacy Policy describes what information Nova IPTV and Apex IPTV (the "Application") collect
 on iPhone, iPad and Apple TV and, for Apex IPTV, on Android phones, tablets and Android TV,
@@ -48,8 +48,9 @@ Privacy Policy.</p>
 playlists, credentials, watch history and favourites stay on Your Device (and, if You leave iCloud sync
 on, in Your own iCloud). We collect usage and crash diagnostics, connection-failure diagnostics and the
 purchase records needed to restore Your Premium access. If You open the in-app support chat, what You
-type is stored so that We can answer. If You turn on the optional AI features, channel names from Your
-playlist are sent to an AI provider. Without Premium, the Application shows advertisements from Google
+type is stored so that We can answer. If You accept the notice of an optional AI feature, channel names and,
+for one feature, programme titles and a summary of Your viewing preferences are sent to an AI provider.
+Without Premium, the Application shows advertisements from Google
 AdMob on iPhone, iPad and Android phones and tablets; Premium shows none, and Apple TV and Android TV
 show none. We do not sell Your personal data.</p>
 </div>
@@ -89,9 +90,11 @@ not receive, store or have access to those credentials, and We do not receive th
 <h2>Advertising</h2>
 <p>The free version of the Application shows advertisements served by Google AdMob on iPhone, iPad and
 Android phones and tablets: an optional rewarded video that You can choose to watch for extra free
-watching time, a full-screen ad once after You add Your first playlist, and an occasional ad when You
-open the Application. Ads never interrupt a video while it plays, and none are shown to Devices with Premium, or on
-Apple TV and Android TV.</p>
+watching time, a full-screen ad once after You add Your first playlist, an occasional full-screen ad when
+You open the Application or return to it after a while and, depending on the version of the Application,
+ad cards, labelled as ads, among the content You browse, for example on Home, in category lists and between
+films and series. Ads never interrupt a video while it plays, no ad cards appear between live channels, and
+none are shown to Devices with Premium, or on Apple TV and Android TV.</p>
 <ul>
   <li><strong>Consent.</strong> In the European Economic Area, the United Kingdom and Switzerland, and
       wherever else the law requires it, the Application shows Google's consent form before any ad is
@@ -118,8 +121,8 @@ Each provider processes data under its own privacy policy.</p>
   <li><strong>Google Firebase Analytics and Crashlytics</strong> — receives the model of Your Device, the
       operating system version, the version and language of the Application, a Firebase
       app-instance identifier, which screens and features You use and when, crash and performance
-      diagnostics, whether the Device has Premium, and the host name (never the username or password) of
-      the playlist server You connect to, which We use to understand connection failures. Google may
+      diagnostics, whether the Device has Premium, and whether connecting to Your playlist succeeded or why it
+      failed (never the playlist address, the host name, the username or the password). Google may
       derive an approximate region from Your IP address. You can turn this off (see "Your Choices").</li>
   <li><strong>Google AdMob (free version, not on Apple TV or Android TV)</strong> — to choose, show and
       measure ads and to prevent ad fraud, Google receives Your IP address (from which it can derive an
@@ -127,9 +130,12 @@ Each provider processes data under its own privacy policy.</p>
       ads, and, where You allowed it (see "Advertising"), the advertising identifier. Google processes
       this data under its own privacy policy: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</li>
   <li><strong>Google Firestore (Our own database)</strong> — receives (a) a connection-error record when a
-      playlist fails to load: time, error type, the playlist address with credentials removed, the host
-      name, the HTTP status, the Application version, the network type (Wi-Fi or cellular) and a
-      pseudonymous device hash; at most 20 such records per Device per day; and (b) the support chat
+      playlist fails to load: time, playlist type, error type, a short technical error code (for an
+      Xtream account it can also say that the account has expired, how many of its connections are in use or
+      which list formats it allows), whether the address uses HTTP or HTTPS and its port (never the address
+      itself, the host name, the username or the password), the HTTP status, the Application version, the network type
+      (for example Wi-Fi or cellular) and a pseudonymous device hash; at most 20 such records per Device per
+      day, and none while "Share usage analytics" is off; and (b) the support chat
       described in "In-App Support Chat".</li>
   <li><strong>RevenueCat</strong> — manages in-app purchases. It records the purchase, the selected plan,
       the transaction status and a device-scoped identifier so that Your Premium access can be recognised
@@ -142,18 +148,27 @@ Each provider processes data under its own privacy policy.</p>
   <li><strong>The Movie Database (TMDB)</strong> — to show artwork and descriptions for films and series,
       the Application sends the titles in Your playlist to TMDB as search queries. No identifier is sent.
       This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
+  <li><strong>YouTube (Google), on iPhone and iPad</strong> — when You tap "Watch Trailer" on a film or
+      series, the trailer's YouTube page opens inside the Application. YouTube then receives Your IP address
+      and browser information and may set cookies, as on any visit to its website. This page is not loaded
+      before You tap. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
   <li><strong>ESPN and EuroLeague (sports scores feature)</strong> — the Matches screens request fixtures,
       scores, standings and team or player information from ESPN's and EuroLeague's public endpoints. No
       identifier is sent. Team and league names and logos are the property of their owners; We are not
       affiliated with ESPN, EuroLeague or any league.</li>
-  <li><strong>Anthropic (Claude) through Our Cloudflare Worker (AI features, opt-in)</strong> — nothing is
-      sent until You turn on "AI features" in Settings and accept the notice shown there. After that, to
-      organise Your live channels, the Application sends the channel names and group names from Your
-      playlist (never stream addresses, usernames or passwords) to a small relay service We run on
-      Cloudflare, which forwards the text to Anthropic's Claude model. The relay stores a daily request
-      counter per Device (deleted after 2 days), a salted hash of Your IP address used only to limit abuse
-      (deleted after 10 minutes), and a shared cache of channel classifications that is not linked to any
-      Device. We send no identifier to Anthropic; Anthropic processes the text under its own policy.
+  <li><strong>Anthropic (Claude) through Our Cloudflare Worker (AI features, opt-in)</strong> — there
+      are two AI features, and for each one nothing is sent until You accept the notice shown when You first
+      use it. To organise Your live channels, the Application sends the channel names and group names from
+      Your playlist. For the personalised "On TV now" picks, it sends the channel names, categories,
+      programme titles, times and short descriptions from Your TV guide for what is on around now, Your local
+      time, language and country, and a summary of Your viewing preferences: the kinds of channels You
+      watched recently, as percentages, and the names of Your favourite channels. Stream addresses,
+      usernames, passwords and the watch history itself are never sent. The text goes to a small relay
+      service We run on Cloudflare, which forwards it to Anthropic's Claude model. The relay stores a daily
+      request counter per Device (deleted within about 3 days), a salted hash of Your IP address used only to
+      limit abuse (deleted by a clean-up that runs once a day), and a shared cache of channel classifications
+      that is not linked to any Device; it does not store "On TV now" requests. We send no identifier to
+      Anthropic; Anthropic processes the text under its own policy: <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>.
       Devices without Premium never make this call.</li>
   <li><strong>Firebase App Check (Apple DeviceCheck)</strong> — before the AI call above, the Application
       obtains an attestation from Apple that proves the request comes from a genuine copy of the
@@ -172,8 +187,12 @@ Each provider processes data under its own privacy policy.</p>
 <p>The Application has a built-in support chat (Settings › Help › Support). It exists so that You can ask
 Us for help without an account or an e-mail client. When You send a message, the text You typed is stored
 in Our Firestore database together with a device record: the Application version and build, the
-operating system version, the Device model, the language and region, whether the Device has Premium, the
-type of playlist You use (M3U or Xtream) and the type of the last connection error. Text that looks like
+operating system version, the Device model, the language and region, whether the Device has Premium and how
+the Application recognised it, the type of playlist You use (M3U or Xtream), the screen from which You
+opened the chat, and the type, time and HTTP status of the last connection error and the last playback
+error. On iPhone and iPad, if You allow notifications so that We can tell You about a reply, the push token
+that Apple issues for the Device is stored with the conversation, and We use it to send that notification
+through Apple. Text that looks like
 a link or a credential is masked before it is sent, but please do not type personal data into the
 chat.</p>
 <p>Each Device has one conversation, identified by a random 128-bit identifier stored in the Device
@@ -189,7 +208,9 @@ They are not derived from You or Your Apple Account, but they survive deleting a
 Application. A short hash derived from the purchase identifier (the "device hash") is attached to the
 connection-error diagnostics and to the support device record so that We can match a support request
 with the errors that Device reported. The hash is pseudonymous, not anonymous: it does not name You, but
-it consistently identifies one Device. "Delete my data" in Settings resets all three identifiers.</p>
+it consistently identifies one Device. "Delete my data" in Settings resets the support conversation identifier
+and the AI relay identifier. The purchase identifier is kept, so that Your Premium access can still be
+restored.</p>
 
 <h2>Apex IPTV on Android</h2>
 <p>The Android version has fewer features, so less leaves the Device. It has no support chat, no AI
@@ -203,24 +224,26 @@ DeviceCheck, Keychain and iCloud) do not apply on Android.</p>
 
 <h2>Your Choices</h2>
 <ul>
-  <li><strong>Share usage analytics</strong> (Settings › Privacy) — turn off to stop Firebase Analytics and
-      Crashlytics from collecting anything on this Device.</li>
+  <li><strong>Share usage analytics</strong> (Settings › Privacy; "Share usage data" on Android) — turn off
+      to stop Firebase Analytics and Crashlytics from collecting anything on this Device. On iPhone, iPad and
+      Apple TV this also stops the connection-error records.</li>
   <li><strong>Privacy choices</strong> (Settings, shown where the law requires consent for ads) — change
       or withdraw Your advertising consent.</li>
   <li><strong>Advertising identifier</strong> — on iPhone and iPad, allow or deny tracking for the
       Application in iOS Settings › Privacy &amp; Security › Tracking; on Android, reset or delete it in
       Android Settings › Privacy › Ads. Premium removes all ads.</li>
-  <li><strong>AI features</strong> (Settings) — off by default. Turn on to enable the AI channel organiser;
-      turn off to stop all AI calls.</li>
+  <li><strong>AI features</strong> (Settings) — turn off to hide the AI features and stop all AI calls. While
+      it is on, nothing is sent until You accept the notice of the feature You use.</li>
   <li><strong>Your devices</strong> (Settings) — turn iCloud sync off to keep Your data on this Device
       only.</li>
   <li><strong>Delete my data</strong> (Settings › Privacy) — deletes Your support conversation from Our
-      database, deletes the Application's iCloud sync data from Your iCloud, and resets the identifiers
-      above. Connection-error diagnostics cannot be deleted one by one, because they are not searchable by
+      database, deletes the Application's iCloud sync data from Your iCloud and turns iCloud sync off, and
+      resets the support and AI identifiers. The purchase identifier is kept. Connection-error diagnostics
+      cannot be deleted one by one, because they are not searchable by
       Device; they expire automatically after 90 days.</li>
   <li>Deleting the Application removes everything stored on the Device. Data in Your iCloud remains until
-      You delete it; Keychain identifiers survive reinstallation unless You used "Delete my data"
-      first.</li>
+      You delete it, and the Keychain identifiers survive reinstallation. "Delete my data" resets the support
+      and AI identifiers.</li>
 </ul>
 <p>You may also contact Us at the address below to ask what Our Service Providers hold in connection
 with Your Device identifiers and to request its deletion, subject to any legal obligation We have to
@@ -235,8 +258,8 @@ retain it.</p>
   <tr><td>Support chat and device record</td><td>12 months after the last message, or until You delete it</td></tr>
   <tr><td>Advertising data (Google AdMob)</td><td>Under Google's own retention policy</td></tr>
   <tr><td>Purchase records (RevenueCat, Apple, Google Play)</td><td>As long as needed to honour the purchase, plus any legal retention period</td></tr>
-  <tr><td>AI relay request counters</td><td>2 days</td></tr>
-  <tr><td>AI relay IP hash</td><td>10 minutes</td></tr>
+  <tr><td>AI relay request counters</td><td>Up to about 3 days</td></tr>
+  <tr><td>AI relay IP hash</td><td>Up to about 1 day</td></tr>
   <tr><td>iCloud sync data</td><td>In Your own iCloud, until You delete it</td></tr>
 </table>
 
@@ -248,7 +271,7 @@ retain it.</p>
   <li><strong>Legitimate interests</strong> — crash and connection diagnostics, understanding which
       features are used, keeping the AI relay and Our database safe from abuse, and funding the free
       version with ads where the law does not require consent.</li>
-  <li><strong>Consent</strong> — the AI features (opt-in in Settings), iCloud sync (which You can turn
+  <li><strong>Consent</strong> — the AI features (You accept a notice before the first use), iCloud sync (which You can turn
       off), and usage analytics where Your country requires consent, and advertising where Your country requires
       consent (Google's consent form). You can withdraw consent at any time in Settings.</li>
 </ul>

@@ -21,9 +21,12 @@ aside { padding:.25rem 1rem; border-radius:12px; background:#ffffff0c; border-in
 <nav aria-label="Lullanight"><a href="../support/">Support</a><a aria-current="page" href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav>
 <main>
 <h1>Privacy Policy</h1>
-<p class="muted">Effective 27 December 2026</p>
-<p>This policy explains how Lullanight for iPhone handles information when you use the baby monitor, log care records,
+<p class="muted">Effective 31 December 2026</p>
+<p>This policy explains how Lullanight for iPhone, iPad, Apple Watch and Apple TV handles information when you use the baby monitor, log care records,
 save a report, share a handoff, buy Premium or choose to watch a rewarded ad.</p>
+<p>It covers versions 2.3 and 2.5. The care assistant, the health book, nutrition records, the memory album and its photo widget,
+separate child profiles with caregiver shifts, handoff files and manual backups are in version 2.5.
+The Apple TV app plays sounds, stores your favourite sounds on the Apple TV and checks with Apple whether you have Premium. It keeps no care records.</p>
 
 <h2>Microphone and camera</h2>
 <p><strong>Cry detection.</strong> When you turn on cry detection, the app listens with the microphone and analyses the sound
@@ -83,9 +86,9 @@ Recipients and storage services may retain their own copies. We cannot retrieve 
 If you open a vaccination reference, the linked site can receive the country code in its address. The app does not include
 your child's birthday, name or vaccination history in the link.</p>
 
-<p>Version 2.4 saves manual backups one child at a time. See <a href="../support/#backup">backup coverage and recovery</a> before deleting the app.</p>
+<p>Version 2.5 saves manual backups one child at a time. Version 2.3 has no backup file. See <a href="../support/#backup">backup coverage and recovery</a> before deleting the app.</p>
 <h2>Optional reinstall protection</h2>
-<p>This section applies only to versions that offer <strong>Reinstall protection</strong>. Version 2.4 does not offer this feature.
+<p>This section applies only to versions that offer <strong>Reinstall protection</strong>. Version 2.3 does not offer this feature.
 If you enable it, Lullanight writes an encrypted backup of your local profiles and their records to a folder you choose
 on your iPhone. It can include health and nutrition records, photos, recordings, journal entries, pregnancy records and settings.
 The folder can also contain the previous encrypted backup. We do not receive the files or your recovery code.</p>
@@ -94,7 +97,8 @@ phone after removal. Keep the code separately in case iOS removes access. Discon
 remove the saved key and folder reference. Delete both backup files in Files to remove the copies. Deleting an entry
 in the app does not immediately erase it from earlier backups.</p>
 <h2>Family Journal and iCloud</h2>
-<p>Version 2.4 has Family Journal sync turned off. The following describes earlier versions with sharing enabled.</p>
+<p>Family Journal sync is turned off in versions 2.3 and 2.5. These versions do not send your records to iCloud through a shared journal.
+The following describes how sharing works in a version that offers it.</p>
 <p>If you choose to create a Family Journal, Lullanight uses Apple iCloud (CloudKit) to sync existing and new sleep, feeding
 and diaper records. These records can include timestamps, sleep and feeding durations, recorded or detected wake-up times,
 feeding type and bottle amount, and diaper type. Where supported, shared shifts include caregiver names, times and notes.
@@ -115,15 +119,18 @@ service, receives your App Store purchase information and an anonymous app user 
 is active and restore it on your devices. This information is not linked to your name or e-mail address.</p>
 
 <h2>Usage statistics (TelemetryDeck)</h2>
-<p>TelemetryDeck helps us understand how people use the app. We send events about onboarding, first use, Premium screens,
-plan selection, purchase outcomes and optional ad interactions. Events may include fixed screen names or plan labels.
-TelemetryDeck uses a hashed identifier and technical information such as device model, app version, operating system and
-language. We do not include names, dates of birth, care or health records, notes, photos, video or audio in these events.
-We do not use this information to track people across apps or target advertising.</p>
+<p>Versions 2.3 and 2.5 do not send usage statistics. Version 2.5 contains the TelemetryDeck component, but it is not connected.
+Events about onboarding, first use, Premium screens, plan selection, purchase outcomes and optional ad interactions
+are only written to the system log on your device.</p>
+<p>In a version where TelemetryDeck is connected, it would receive these events to help us understand how people use the app.
+Events may include fixed screen names or plan labels. TelemetryDeck uses a hashed identifier and technical information such as
+device model, app version, operating system and language. We do not include names, dates of birth, care or health records,
+notes, photos, video or audio in these events. We do not use this information to track people across apps or target advertising.</p>
 
 <h2>Optional rewarded ads (Google AdMob)</h2>
-<p>If you do not have Premium and an ad is available, you can choose to watch one ad to unlock one doctor report.
-The app checks Google's consent requirements at launch for accounts without Premium. The ad SDK starts only if you
+<p>If you do not have Premium and an ad is available, you can choose to watch one ad. In version 2.5 it unlocks one doctor report.
+In version 2.3 it unlocks Care History for 24 hours. Version 2.5 checks Google's consent requirements at launch if you do not have
+Premium. Version 2.3 checks them when you first ask for an ad, and at launch after that. The ad SDK starts only if you
 request an ad and your privacy choices permit the request. Where available, use <strong>Settings › Ad privacy choices</strong>
 to review your choice, or <strong>Settings › Report an ad</strong> to report a problem.</p>
 <p>Lullanight requests ads with Google ad personalization turned off and does not include your baby's profile, care records,
@@ -145,7 +152,7 @@ and address to respond and resolve the issue.</p>
 <ul>
   <li>RevenueCat · <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
   <li>Apple (App Store and iCloud) · <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
-  <li>TelemetryDeck (usage statistics) · <a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></li>
+  <li>TelemetryDeck (usage statistics, not connected in versions 2.3 and 2.5) · <a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></li>
   <li>Google (optional rewarded ads and privacy choices) · <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
 </ul>
 

@@ -14,53 +14,67 @@
 
 <h1>Privacy Policy</h1>
 <p><strong>Siege Legion</strong></p>
-<p>Last updated: July 18, 2026</p>
+<p>Last updated: December 31, 2026</p>
 
-<p>This Privacy Policy describes how Siege Legion ("we", "us", or "our") collects, uses, and shares information when you play our mobile game Siege Legion (the "Game") on iOS and Android. By using the Game you agree to the practices described in this policy.</p>
+<p>This Privacy Policy describes how Siege Legion ("we", "us", or "our") collects, uses, and shares information when you play our mobile game Siege Legion (the "Game") on iOS. By using the Game you agree to the practices described in this policy.</p>
 
 <h2>1. Information We Collect</h2>
 
 <h3>1.1 Information You Provide</h3>
 <ul>
-  <li><strong>Game progress</strong> – level, score, and in-game settings, stored locally on your device.</li>
-  <li><strong>Preferences</strong> – such as sound, music, and language settings, stored locally on your device.</li>
+  <li><strong>Game progress</strong> – levels, village, army, gold and gems, stored on your device and backed up automatically to Unity's cloud (see 2.1).</li>
+  <li><strong>Preferences</strong> – such as sound, music, and language settings, stored on your device. The sound and music settings are also part of the progress backup.</li>
+  <li><strong>Player name</strong> – the name you choose, or a generated one such as "Commander #1234". Other players can see it.</li>
+  <li><strong>Sign-in (optional)</strong> – you can play without signing in. If you link an account, you sign in with Apple or with a Unity account. Sign in with Apple gives the Game an identity token that contains an Apple user identifier and your e-mail address (or Apple's private relay address); the Game passes this token to Unity Authentication. A second Apple token is stored on the Game's server so that the sign-in can be cancelled when you delete your account. The Apple screen also asks for your name, but the Game does not read or store it. If you use a Unity account, you sign in on Unity's own page and Unity holds the e-mail address of that account.</li>
 </ul>
 
 <h3>1.2 Information Collected Automatically</h3>
 <ul>
-  <li><strong>Device information</strong> – device type, operating system version, language and locale.</li>
-  <li><strong>Usage data</strong> – game sessions, level progress, and gameplay events used to improve the Game.</li>
+  <li><strong>Player ID</strong> – a random ID that Unity creates when you first start the Game online. Your cloud save, village and ranking are stored under it.</li>
+  <li><strong>Device information</strong> – device model, operating system version, language and locale, screen size, processor, graphics chip and memory, battery level and volume, an installation ID, and Apple's identifier for vendor (IDFV). Servers also receive your IP address, from which an approximate location such as your country can be derived.</li>
+  <li><strong>Usage data</strong> – game sessions, battles, level progress, screens you open, actions in the village and on the map, and which gem pack you bought, used to improve the Game.</li>
+  <li><strong>Crash and error reports</strong> – technical details about a crash or an error, used to find and fix it.</li>
+  <li><strong>Last activity</strong> – when you were last active, used to show other players whether you were online recently.</li>
 </ul>
 
 <h2>2. Third-Party Services</h2>
 
 <p>The Game uses the following third-party services that may collect data independently:</p>
 
-<h3>2.1 Google Firebase</h3>
+<h3>2.1 Unity</h3>
+<p>The online parts of the Game run on services of Unity Technologies:</p>
 <ul>
-  <li><strong>Firebase Analytics</strong> – collects anonymous usage statistics (screen views, gameplay events).</li>
-  <li><strong>Firebase Cloud Messaging</strong> – used to send push notifications, with your permission.</li>
+  <li><strong>Unity Analytics</strong> – receives the usage data and device information above, together with your installation ID and player ID, but not your player name or e-mail address. It starts when you open the Game. You can turn it off at any time in the Game under Settings → Game → "Share anonymous usage data".</li>
+  <li><strong>Unity Cloud Diagnostics</strong> – receives the crash and error reports. The usage data switch does not turn these reports off.</li>
+  <li><strong>Unity Authentication</strong> – creates your player ID and handles the optional sign-in.</li>
+  <li><strong>Unity Cloud Save and Cloud Code</strong> – store your progress, player name, village, ranking and last activity, and record the gem pack you bought.</li>
+  <li><strong>Unity Lobby and Relay</strong> – find an opponent with a similar number of trophies and connect the two of you for an online battle.</li>
 </ul>
-<p>Privacy policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+<p>Other players can see your player name, trophies, battle statistics, village (buildings, defending troops, gold that can be raided), the places you hold on the map, and whether you were active recently. There is no chat in the Game.</p>
+<p>Privacy policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></p>
 
-<h3>2.2 RevenueCat</h3>
-<p>In-app purchases are managed by RevenueCat. RevenueCat collects purchase history and entitlement status to unlock in-game content. No payment card data is processed by us or RevenueCat – all transactions are handled by Apple (App Store) or Google (Google Play).</p>
-<p>Privacy policy: <a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a></p>
+<h3>2.2 Apple</h3>
+<ul>
+  <li><strong>App Store</strong> – handles in-app purchases. The Game learns which gem pack you bought so that it can add the gems. No payment card data is processed by us.</li>
+  <li><strong>Sign in with Apple</strong> – optional, see 1.1.</li>
+  <li><strong>iCloud</strong> – the Game keeps a random recovery sign-in in your own iCloud (iCloud storage and iCloud Keychain), so that your progress comes back after you reinstall the Game or change your iPhone.</li>
+</ul>
+<p>Privacy policy: <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></p>
 
-<h2>3. Push Notifications</h2>
-<p>With your permission the Game may send push notifications (e.g., events, rewards, or reminders). You can disable notifications at any time in your device's Settings.</p>
+<h2>3. Notifications</h2>
+<p>With your permission the Game may show notifications (e.g., a chest that is ready, a finished building, or a daily reminder). Your device creates them itself; the Game does not send push notifications from a server. You can disable notifications at any time in the Game under Settings → Game → Notifications, or in your device's Settings.</p>
 
 <h2>4. In-App Purchases</h2>
-<p>The Game may offer optional in-app purchases. Purchases are processed by Apple or Google, and your payment information is never collected or stored by us.</p>
+<p>The Game may offer optional in-app purchases. Purchases are processed by Apple, and your payment information is never collected or stored by us.</p>
 
 <h2>5. Children's Privacy</h2>
 <p>The Game is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can remove it.</p>
 
 <h2>6. Data Retention</h2>
-<p>Data stored locally on your device (game progress, preferences) is retained until you delete the Game. Analytics data retained by Firebase follows Google's standard retention policies.</p>
+<p>Data stored locally on your device (game progress, preferences) is retained until you delete the Game. Your player account, cloud save and village on Unity's servers, and the recovery sign-in in your iCloud, are retained until you delete your account in the Game; deleting the Game alone does not remove them. According to Unity's documentation, Unity Analytics keeps personal data for 13 months by default, and Unity Cloud Diagnostics for 7 or 90 days depending on the plan.</p>
 
 <h2>7. Your Rights</h2>
-<p>Depending on your jurisdiction you may have the right to access, correct, or delete your data. Because most data is stored locally on your device, you can exercise these rights by uninstalling the Game or clearing app data in device Settings. For data held by third-party services, please refer to their respective privacy policies.</p>
+<p>Depending on your jurisdiction you may have the right to access, correct, or delete your data. You can change your player name in the Game under Settings → Profile → Name, and delete your account under Settings → Account → Delete Account. Deleting the account removes your player account, cloud save, village and ranking entry from Unity's servers, the recovery sign-in from your iCloud, and the progress on the device. It does not remove usage data and crash reports that were already sent, and players you fought may still see your player name in their own battle records. For anything you cannot do in the Game, contact us at the address below. For data held by third-party services, please also refer to their respective privacy policies.</p>
 
 <h2>8. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time. The updated version will be indicated by a new "Last updated" date at the top of this page.</p>

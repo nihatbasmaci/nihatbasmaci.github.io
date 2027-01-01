@@ -75,39 +75,49 @@
     <!-- ============================ TÜRKÇE ============================ -->
     <section id="tr" lang="tr">
         <h1>Gizlilik Politikası</h1>
-        <p class="date">Son güncelleme: 21 Aralık 2026</p>
+        <p class="date">Son güncelleme: 1 Ocak 2027</p>
 
         <p>Bu politika, Namaz &amp; Ezan Vakti uygulamasının ("Uygulama") hangi bilgileri nasıl kullandığını
             açıklar. Uygulama hesap oluşturmanızı istemez; kişisel verilerinizi bizim sunucularımıza göndermez.</p>
 
         <h2>1. Konum</h2>
-        <p>Namaz vakitlerini ve kıble yönünü hesaplamak için, izin verirseniz cihazınızın konumu kullanılır. Konum
-            yalnızca cihazınızda işlenir ve saklanır. Türkiye'de bulunduğunuz il/ilçe, Diyanet İşleri Başkanlığı
-            vakitlerini almak için kullanılır; bu istekte yalnızca ilçe kimliği gönderilir, koordinatlarınız
+        <p>Namaz vakitlerini ve kıble yönünü hesaplamak için, izin verirseniz cihazınızın konumu kullanılır. Konumunuz
+            bizim sunucumuza gönderilmez. Yer adını, yakındaki camileri ve helal mekânları bulmak için Apple Haritalar'a gönderilir. Şehir ararken yazdığınız metin de Apple'a gider. iCloud eşitlemesini açarsanız seçili ve kayıtlı konumlarınız koordinatlarıyla birlikte kendi iCloud hesabınızda da saklanır. Türkiye'de bulunduğunuz il/ilçe, Diyanet İşleri Başkanlığı
+            vakitlerini almak için kullanılır; yalnızca ülke, il ve ilçe numaraları gönderilir, koordinatlarınız
             gönderilmez. Konum izni vermek zorunda değilsiniz; şehrinizi listeden elle seçebilirsiniz.</p>
 
         <h2>2. Cihazda saklanan veriler</h2>
         <p>Namaz takibi, kaza namazı ve oruç sayaçları, zikir sayıları, bildirim tercihleri ve seçtiğiniz konum
-            seçtiğiniz kişisel profil için cihazınızda saklanır. Misafir modu kişisel kayıtları gizler.</p>
-        <p>İsteğe bağlı iCloud eşitlemesini açıkça etkinleştirirseniz ibadet kayıtları, sayaçlar, favoriler, hatim ve zikir ayarları, hac/umre ilerlemesi, seçilen şehir, hesaplama ve tema tercihleri aynı iCloud hesabının Apple özel CloudKit veritabanında şifreli bir kayıt alanında saklanır. Eşitleme kapalıyken ibadet kayıtları CloudKit'e yüklenmez. Eşitlemeyi durdurmak daha önce eşitlenmiş bulut verilerini otomatik olarak silmez. Bağlı profili silmeden önce bağlantısını kaldırabilirsiniz; Apple'ın iCloud veri yönetimi de geçerlidir.</p>
-        <p>İndirilen Kur'an metinleri ve sesleri sistemin temizleyebileceği önbellekte tutulur.</p>
+            cihazınızda saklanır. Kişisel profiller yalnızca Apple TV'de vardır: ibadet kayıtları seçilen profile aittir,
+            konum ve bildirim tercihleri profile göre ayrılmaz. Apple TV'deki misafir modu kişisel kayıtları gizler.</p>
+        <p>İsteğe bağlı iCloud eşitlemesini açıkça etkinleştirirseniz ibadet kayıtları, sayaçlar, favoriler, hatim ve zikir ayarları, hac/umre ilerlemesi, seçili ve kayıtlı konumlar, hesaplama ve tema tercihleri aynı iCloud hesabının Apple özel CloudKit veritabanında şifreli bir kayıt alanında saklanır. Eşitleme kapalıyken ibadet kayıtları CloudKit'e yüklenmez. Eşitlemeyi durdurmak daha önce eşitlenmiş bulut verilerini otomatik olarak silmez. Apple TV'de iCloud'a bağlı profili sildiğinizde TV'deki kayıtları ve bağlantısı silinir, iCloud'daki kayıtlar kalır; Apple'ın iCloud veri yönetimi de geçerlidir.</p>
+        <p>Okuduğunuz Kur'an metni sistemin temizleyebileceği önbellekte tutulur. Çevrimdışı kullanım için indirdiğiniz metin ve sesler cihazda, siz silene veya uygulamayı kaldırana kadar kalır; Apple TV'de sistem bunları da temizleyebilir.</p>
 
         <h2>3. Kullanılan ücretsiz hizmetler</h2>
         <ul>
             <li><strong>ezanvakti.emushaf.net</strong> — Diyanet İşleri Başkanlığı namaz vakitleri (yalnızca ülke,
-                şehir ve ilçe kimliği gönderilir).</li>
-            <li><strong>api.alquran.cloud</strong> — "Günün Âyeti" metni (yalnızca âyet numarası gönderilir).</li>
-            <li><strong>Apple Haritalar</strong> — kıble haritası, yakındaki camiler ve konum adının bulunması.</li>
+                il ve ilçe numaraları gönderilir).</li>
+            <li><strong>api.alquran.cloud</strong> — Kur'an metni, meali, sesli okuma ve "Günün Âyeti" (istenen sûre veya âyet numarası, meal dili ve okuyucu gönderilir; ses dosyaları hizmetin bildirdiği adresten, bugün cdn.islamic.network üzerinden alınır; bu sunucu istenen sûreyi ve okuyucuyu görür).</li>
+            <li><strong>Apple Haritalar</strong> — kıble haritası, yakındaki camiler ve helal mekânlar, konum adının bulunması ve şehir arama.</li>
+            <li><strong>İmsakiye bağlantısı</strong> — Paylaştığınız imsakiye bağlantısı şehrin adını ve vakitleri içerir.
+                Sayfa açılırken bu bilgiler sayfanın sunucusuna gönderilmez. Sayfa GitHub Pages üzerinde açılır; GitHub
+                ziyaretçinin IP adresini görebilir. İlçe sayfasında il merkezi seçtiğinizde dışarıya
+                bir şey gönderilmez. Başka bir ilçe seçtiğinizde, ya da il merkezinin vakitleri yüklenemediğinde, ilçenin
+                numarası tarayıcınızdan ezanvakti.emushaf.net'e gönderilir.</li>
         </ul>
+        <p>Bu hizmetlerin her biri, her internet bağlantısında olduğu gibi isteğin geldiği IP adresini görür.</p>
 
         <h2>4. Reklamlar</h2>
         <p>iPhone ve iPad'deki ücretsiz sürüm Google AdMob reklamları gösterebilir. Apple TV sürümü tamamen reklamsızdır ve reklam SDK'sı içermez. AdMob; reklam göstermek, ölçmek ve
-            dolandırıcılığı önlemek için cihaz tanımlayıcıları, IP adresi, kaba konum ve reklam etkileşimleri gibi
-            verileri toplayabilir. Avrupa Ekonomik Alanı ve Birleşik Krallık'taki kullanıcılardan Google'ın onay
-            formuyla izin istenir. iOS'te reklam kimliğinizin (IDFA) kullanılması için App Tracking
+            dolandırıcılığı önlemek için cihaz tanımlayıcıları, IP adresi, kaba konum, reklam etkileşimleri ve
+            tanılama verileri (çökme ve performans) gibi verileri toplayabilir. Avrupa Ekonomik Alanı ve Birleşik Krallık'taki kullanıcılardan Google'ın onay
+            formuyla izin istenir. Yasanın gerektirdiği yerlerde seçiminizi sonradan Ayarlar'daki
+            "Reklam Gizlilik Tercihleri" ile değiştirebilirsiniz. iOS'te reklam kimliğinizin (IDFA) kullanılması için App Tracking
             Transparency izni sorulur; izin vermezseniz size kişiselleştirilmemiş reklamlar gösterilir.
             Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites">Google'ın gizlilik ilkeleri</a>.
-            Kıble, dua, sûre ve zikirmatik ekranlarında reklam gösterilmez.</p>
+            Kıble, dua, sûre ve zikirmatik ekranlarında kendiliğinden reklam çıkmaz. Sûreleri sesli dinlemek için isterseniz
+            ödüllü bir reklam izleyebilirsiniz. Ödüllü reklamla imsakiye PDF'i, bazı tema, ezan sesi ve kart özellikleri ile
+            ayrıntılı ibadet raporu da açılır; geçiş reklamları 24 saat duraklatılabilir.</p>
 
         <h2>5. Satın alma</h2>
         <p>Premium abonelikleri, uygun kalıcı satın alımlar ve satın alma işlemlerinin geri yüklenmesi Apple StoreKit üzerinden işlenir. Uygulama satın alma yetkisini Apple üzerinden doğrular. Ödeme bilgilerinizi biz görmeyiz.</p>
@@ -127,38 +137,48 @@
     <!-- ============================ ENGLISH ============================ -->
     <section id="en" lang="en">
         <h1>Privacy Policy</h1>
-        <p class="date">Last updated: December 21, 2026</p>
+        <p class="date">Last updated: January 1, 2027</p>
 
         <p>This policy explains how the Namaz &amp; Ezan Vakti app (the "App") uses information. The App does not
             require an account and does not send your personal data to our servers.</p>
 
         <h2>1. Location</h2>
-        <p>If you allow it, your device location is used to calculate prayer times and the qibla direction. Location
-            is processed and stored only on your device. In Türkiye, your province/district is used to download the
-            official prayer times of the Presidency of Religious Affairs (Diyanet); only the district ID is sent, not
+        <p>If you allow it, your device location is used to calculate prayer times and the qibla direction. Your
+            location is never sent to our servers. It is sent to Apple Maps to find the place name, nearby mosques and halal places. Text you type when searching for a city also goes to Apple. If you turn on iCloud sync, your selected and saved locations, including coordinates, are also stored in your own iCloud account. In Türkiye, your province/district is used to download the
+            official prayer times of the Presidency of Religious Affairs (Diyanet); only the country, province and district IDs are sent, not
             your coordinates. Location permission is optional; you can pick your city from a list instead.</p>
 
         <h2>2. Data stored on your device</h2>
         <p>Prayer and fasting logs, missed-prayer (kaza) counters, dhikr counts, notification preferences and your
-            selected location are stored on your device for the selected personal profile. Guest mode hides personal records.</p>
-        <p>If you explicitly enable optional iCloud sync, worship records, counters, favourites, khatm and dhikr settings, Hajj/Umrah progress, the selected city, calculation settings and theme preferences are stored in an encrypted record field in the private Apple CloudKit database for the same iCloud account. Worship records are not uploaded to CloudKit while sync is off. Stopping sync does not automatically erase previously synced cloud data. Disconnect a linked profile before deleting it; Apple's iCloud data controls also apply.</p>
-        <p>Downloaded Quran text and audio are kept in a system-purgeable cache.</p>
+            selected location are stored on your device. Personal profiles exist only on Apple TV: worship records belong to the
+            selected profile, while location and notification preferences are not kept per profile. Guest mode on Apple TV hides personal records.</p>
+        <p>If you explicitly enable optional iCloud sync, worship records, counters, favourites, khatm and dhikr settings, Hajj/Umrah progress, selected and saved locations, calculation settings and theme preferences are stored in an encrypted record field in the private Apple CloudKit database for the same iCloud account. Worship records are not uploaded to CloudKit while sync is off. Stopping sync does not automatically erase previously synced cloud data. When you delete the iCloud-linked profile on Apple TV, its records on the TV and the link are removed, while the records in iCloud remain; Apple's iCloud data controls also apply.</p>
+        <p>Quran text you read is kept in a system-purgeable cache. Text and audio you download for offline use stay on your device until you remove them or delete the app; on Apple TV the system may purge these too.</p>
 
         <h2>3. Free services used</h2>
         <ul>
-            <li><strong>ezanvakti.emushaf.net</strong> — Diyanet prayer times (only country, city and district IDs
+            <li><strong>ezanvakti.emushaf.net</strong> — Diyanet prayer times (only the country, province and district IDs
                 are sent).</li>
-            <li><strong>api.alquran.cloud</strong> — "Verse of the Day" text (only the verse number is sent).</li>
-            <li><strong>Apple Maps</strong> — qibla map, nearby mosques and place names.</li>
+            <li><strong>api.alquran.cloud</strong> — Quran text, translation, recitation and "Verse of the Day" (the requested surah or verse number, translation language and reciter are sent; audio files come from the address this service returns, today cdn.islamic.network, which sees the requested surah and reciter).</li>
+            <li><strong>Apple Maps</strong> — qibla map, nearby mosques and halal places, place names and city search.</li>
+            <li><strong>Timetable link</strong> — The timetable link you share contains the city name and the prayer
+                times. This information is not sent to the page's server when the page is opened. The page is served by
+                GitHub Pages; GitHub can see the visitor's IP address. On the district page, nothing is sent elsewhere when
+                you choose a province centre. If you choose another district, or the centre's times cannot be loaded, the
+                district number is sent from your browser to ezanvakti.emushaf.net.</li>
         </ul>
+        <p>As with any internet connection, each of these services sees the IP address the request comes from.</p>
 
         <h2>4. Advertising</h2>
-        <p>The free iPhone and iPad experience may show Google AdMob ads. The Apple TV version is ad-free and contains no advertising SDK. AdMob may collect device identifiers, IP address, coarse
-            location and ad interactions to serve and measure ads and prevent fraud. Users in the EEA and UK are asked
-            for consent through Google's consent form. On iOS you are asked for App Tracking Transparency permission
+        <p>The free iPhone and iPad experience may show Google AdMob ads. The Apple TV version is ad-free and contains no advertising SDK. AdMob may collect data such as device identifiers, IP address, coarse
+            location, ad interactions and diagnostics (crash and performance data) to serve and measure ads and prevent fraud. Users in the EEA and UK are asked
+            for consent through Google's consent form. Where the law requires it, you can change your choice later with
+            "Ad Privacy Choices" in Settings. On iOS you are asked for App Tracking Transparency permission
             before your advertising identifier (IDFA) is used; if you decline, you see non-personalized ads. See
-            <a href="https://policies.google.com/technologies/partner-sites">Google's privacy policy</a>. No ads are
-            shown on the qibla, prayer, surah and dhikr screens.</p>
+            <a href="https://policies.google.com/technologies/partner-sites">Google's privacy policy</a>. No ad appears
+            on its own on the qibla, dua, surah and dhikr screens. You can choose to watch a rewarded ad to unlock surah audio.
+            Rewarded ads also unlock the timetable PDF, some themes, adhan sounds and card features and the detailed worship
+            report, or pause full-screen ads for 24 hours.</p>
 
         <h2>5. Purchases</h2>
         <p>Premium subscriptions, eligible lifetime purchases and purchase restoration are processed by Apple StoreKit. The app verifies purchase entitlement through Apple. We never see your payment details.</p>

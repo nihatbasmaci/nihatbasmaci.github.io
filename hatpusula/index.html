@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Şüpheli mesaj ve numara inceleme uygulaması | HatPusula</title>
+<title>iPhone SMS filtresi, şüpheli mesaj ve numara kontrolü | HatPusula</title>
 <meta name="description" content="HatPusula, şüpheli mesajı, bağlantıyı ve numarayı iPhone’unda inceler. Kendi listendeki numaraları engeller, bilinmeyen SMS’leri ayırır. Mesajın telefondan çıkmaz.">
 <link rel="canonical" href="https://nihatbasmaci.github.io/hatpusula/">
 <link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/hatpusula/">
+<link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/hatpusula/en/">
+<link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/hatpusula/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HatPusula">
-<meta property="og:title" content="Şüpheli mesaj ve numara inceleme uygulaması | HatPusula">
+<meta property="og:title" content="iPhone SMS filtresi, şüpheli mesaj ve numara kontrolü | HatPusula">
 <meta property="og:description" content="HatPusula, şüpheli mesajı, bağlantıyı ve numarayı iPhone’unda inceler. Kendi listendeki numaraları engeller, bilinmeyen SMS’leri ayırır. Mesajın telefondan çıkmaz.">
 <meta property="og:url" content="https://nihatbasmaci.github.io/hatpusula/">
 <meta property="og:image" content="https://nihatbasmaci.github.io/hatpusula/img/og.jpg">
@@ -23,7 +25,9 @@
  "@context": "https://schema.org",
  "@type": "MobileApplication",
  "name": "HatPusula: Arama Güvenliği",
- "operatingSystem": "iOS 18.2",
+ "operatingSystem": "iOS 18.2+",
+ "softwareVersion": "2.0.0",
+ "featureList": ["SMS filtresi", "Şüpheli bağlantı inceleme", "Kişisel numara engelleme"],
  "applicationCategory": "UtilitiesApplication",
  "url": "https://nihatbasmaci.github.io/hatpusula/",
  "inLanguage": "tr",
@@ -42,11 +46,91 @@
  }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kargo SMS’indeki bağlantıyı açmadan nasıl kontrol ederim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mesajın metnini kopyalayıp HatPusula’ya yapıştır. İncelemede gösterilen adresi kargo şirketinin resmî sitesiyle karşılaştır. Gönderiyi kontrol etmek için şirketin uygulamasını kendin aç. Tek başına bir eşleşme mesajın güvenli olduğunu göstermez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Rehberimi paylaşmadan iPhone’da numara engelleyebilir miyim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet. HatPusula’da numarayı kişisel listene ekle. Spam olduğunu doğruladıysan engellemeyi seç ve Telefon ayarlarında HatPusula’yı etkinleştir. Kişilerine erişim gerekmez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Gelen SMS’in dolandırıcılık olup olmadığını nasıl anlarım?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ödeme, şifre ya da kod isteyen, acele ettiren ve bağlantı veren mesajdan şüphelen. Kurumu mesajdaki numaradan değil, kendi sitesindeki numaradan ara. HatPusula bu işaretleri senin için arar, son kararı sen verirsin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "HatPusula beni kimin aradığını söyler mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır, tanımadığın numaranın sahibini bilmez. Arama ekranında yalnızca listene yazdığın etiketi ve açtıysan kurum adını görürsün."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Spam numaraları kendiliğinden engeller mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır, yalnızca senin seçtiğin numaraları engeller. Uygulamada hazır bir spam listesi yoktur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "iPhone’da istenmeyen SMS’leri ayırır mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet, filtreyi iPhone ayarından açarsan bilinmeyen gönderenden gelen SMS ve MMS’leri ayırır. Yanılabilir, bu yüzden Gereksiz klasörüne ara sıra bak."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mesajlarım internete gider mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır, inceleme telefonunda yapılır. Uygulama yapıştırdığın mesajın metnini geçmişine de yazmaz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bir IBAN’ın kime ait olduğunu gösterir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. IBAN’ın doğru yazılıp yazılmadığını denetler, hesap sahibini göstermez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Para gönderdim, ilk ne yapmalıyım?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hemen bankanı ara ve işlemi bildir. Sonra mesajı ve dekontu sakla. Uygulamadaki “Dolandırılmış olabilirim” ekranı adımları sırayla gösterir."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header class="top"><div class="in">
-<div class="bar"><a href="/hatpusula/"><img src="/hatpusula/img/icon.jpg" width="256" height="256" alt="">HatPusula</a></div>
-<div class="start"><div><h1>Şüpheli mesajı ve numarayı önce incele</h1><p class="lead">HatPusula, iPhone için bir mesaj ve numara inceleme uygulamasıdır. Şüpheli bir metinde ödeme talebi, acele ettirme ve yanıltıcı adres gibi işaretleri gösterir, bağlantıyı açmaz. Kendi numara listeni tutar, seçtiğin numaraları engeller, bilinmeyen gönderenden gelen SMS’leri ayırır. Tanımadığın numaranın sahibini bilmez, dolandırıcılığa karşı güvence vermez.</p><a class="btn" href="https://apps.apple.com/tr/app/id6849760077?l=tr">App Store’da HatPusula</a></div>
+<div class="bar"><a href="/hatpusula/"><img src="/hatpusula/img/icon.jpg" width="256" height="256" alt="">HatPusula</a><a lang="en" hreflang="en" href="/hatpusula/en/" style="margin-left:auto">English</a></div>
+<div class="start"><div><h1>iPhone’da şüpheli SMS’i bağlantıyı açmadan incele</h1><p class="lead">HatPusula, iPhone’da bilinmeyen gönderenlerin SMS’lerini ayıran, şüpheli mesajları inceleyen ve seçtiğin numaraları engelleyen bir uygulamadır. Şüpheli bir metinde ödeme talebi, acele ettirme ve yanıltıcı adres gibi işaretleri gösterir, bağlantıyı açmaz. Tanımadığın numaranın sahibini bilmez, dolandırıcılığa karşı güvence vermez.</p><a class="btn" href="https://apps.apple.com/tr/app/id6849760077?l=tr">App Store’da HatPusula</a></div>
 <div class="sms"><p class="from">Örnek mesaj, bilinmeyen gönderen</p>
 <p class="bubble">Kargonuz bekliyor. <mark>15 dakika içinde</mark><sup>1</sup> <mark>19,90 TL ödeyin</mark><sup>2</sup>: <mark class="url">kargo-ornek.invalid</mark><sup>3</sup></p>
 <ol><li>Kısa süre vererek acele ettiriyor.</li><li>Para istiyor.</li><li>Seni bir bağlantıya yönlendiriyor. Adresin kime ait olduğu belli değil.</li></ol></div></div>
@@ -66,8 +150,8 @@
 <section class="pair"><div><h2>Para gönderdiysen ya da bağlantıya dokunduysan</h2><p>“Dolandırılmış olabilirim” ekranında durumunu seçersin. Uygulama önce yapılacak işi başa koyar, örneğin bankanı aramak. Yaptıklarını işaretlersin.</p><p>Bir yakınına danışmak istersen en fazla beş kişilik bir liste tutabilir, mesajın aslını eklemeden bir özet gönderebilirsin.</p><p>Uygulama banka, polis ya da avukat yerine geçmez.</p></div><img src="/hatpusula/img/adimlar.jpg" width="760" height="1355" alt="HatPusula Acil müdahale ekranı: “Para gönderdim” durumu için bankanı ara, belgeleri sakla ve kurumun yönlendirmesini izle adımları" class="shot" loading="lazy"></section>
 <section><h2>Kısaca</h2><table class="facts"><tr><th scope="row">Fiyat</th><td>Ücretsiz. Mesaj inceleme, numara listesi, temel SMS filtresi ve günde üç derin inceleme ücretsizdir.</td></tr><tr><th scope="row">HatPusula Plus</th><td>İsteğe bağlı abonelik. Kendi SMS kurallarını, ek filtre profillerini, sınırsız derin incelemeyi ve PDF raporunu açar. 31 Aralık 2026’da App Store fiyatı aylık 79,99 TL, yıllık 499,99 TL. Aile planı aylık 149,99 TL, yıllık 899,99 TL.</td></tr><tr><th scope="row">Reklam</th><td>Yok.</td></tr><tr><th scope="row">Hesap</th><td>Gerekmez.</td></tr><tr><th scope="row">Cihaz</th><td>iPhone, iOS 18.2 ve üstü.</td></tr><tr><th scope="row">Dil ve ülke</th><td>Türkçe, Türkiye App Store.</td></tr><tr><th scope="row">İndirme boyutu</th><td>4,3 MB.</td></tr><tr><th scope="row">Anlatılan sürüm</th><td>2.0.0</td></tr></table></section>
 <section class="two"><div><h2>Kimler için uygun</h2><ul><li>Kargo, banka ya da ilan mesajından emin olamayanlar</li><li>Annesine, babasına mesaj kontrolünde yardım edenler. Büyük düğmeli sade bir ana ekran da var.</li><li>Kendi engel listesini tutmak isteyenler</li><li>Mesajının telefondan çıkmasını istemeyenler</li></ul></div><div><h2>Kimler için uygun değil</h2><ul><li>Bilinmeyen numaranın adını görmek isteyenler</li><li>Bütün spam aramaların kendiliğinden kesilmesini bekleyenler</li><li>iPad ya da Android kullananlar</li><li>Bir ödemenin güvenli olduğuna dair kesin yanıt arayanlar</li></ul></div></section>
-<section><h2>Sık sorulanlar</h2><div class="qa"><div><h3>Gelen SMS’in dolandırıcılık olup olmadığını nasıl anlarım?</h3><p>Ödeme, şifre ya da kod isteyen, acele ettiren ve bağlantı veren mesajdan şüphelen. Kurumu mesajdaki numaradan değil, kendi sitesindeki numaradan ara. HatPusula bu işaretleri senin için arar, son kararı sen verirsin.</p></div><div><h3>HatPusula beni kimin aradığını söyler mi?</h3><p>Hayır, tanımadığın numaranın sahibini bilmez. Arama ekranında yalnızca listene yazdığın etiketi ve açtıysan kurum adını görürsün.</p></div><div><h3>Spam numaraları kendiliğinden engeller mi?</h3><p>Hayır, yalnızca senin seçtiğin numaraları engeller. Uygulamada hazır bir spam listesi yoktur.</p></div><div><h3>iPhone’da istenmeyen SMS’leri ayırır mı?</h3><p>Evet, filtreyi iPhone ayarından açarsan bilinmeyen gönderenden gelen SMS ve MMS’leri ayırır. Yanılabilir, bu yüzden Gereksiz klasörüne ara sıra bak.</p></div><div><h3>Mesajlarım internete gider mi?</h3><p>Hayır, inceleme telefonunda yapılır. Uygulama yapıştırdığın mesajın metnini geçmişine de yazmaz.</p></div><div><h3>Bir IBAN’ın kime ait olduğunu gösterir mi?</h3><p>Hayır. IBAN’ın doğru yazılıp yazılmadığını denetler, hesap sahibini göstermez.</p></div><div><h3>Para gönderdim, ilk ne yapmalıyım?</h3><p>Hemen bankanı ara ve işlemi bildir. Sonra mesajı ve dekontu sakla. Uygulamadaki “Dolandırılmış olabilirim” ekranı adımları sırayla gösterir.</p></div></div></section>
+<section><h2>Sık sorulanlar</h2><div class="qa"><div><h3>Kargo SMS’indeki bağlantıyı açmadan nasıl kontrol ederim?</h3><p>Mesajın metnini kopyalayıp HatPusula’ya yapıştır. İncelemede gösterilen adresi kargo şirketinin resmî sitesiyle karşılaştır. Gönderiyi kontrol etmek için şirketin uygulamasını kendin aç. Tek başına bir eşleşme mesajın güvenli olduğunu göstermez.</p></div><div><h3>Rehberimi paylaşmadan iPhone’da numara engelleyebilir miyim?</h3><p>Evet. HatPusula’da numarayı kişisel listene ekle. Spam olduğunu doğruladıysan engellemeyi seç ve Telefon ayarlarında HatPusula’yı etkinleştir. Kişilerine erişim gerekmez.</p></div><div><h3>Gelen SMS’in dolandırıcılık olup olmadığını nasıl anlarım?</h3><p>Ödeme, şifre ya da kod isteyen, acele ettiren ve bağlantı veren mesajdan şüphelen. Kurumu mesajdaki numaradan değil, kendi sitesindeki numaradan ara. HatPusula bu işaretleri senin için arar, son kararı sen verirsin.</p></div><div><h3>HatPusula beni kimin aradığını söyler mi?</h3><p>Hayır, tanımadığın numaranın sahibini bilmez. Arama ekranında yalnızca listene yazdığın etiketi ve açtıysan kurum adını görürsün.</p></div><div><h3>Spam numaraları kendiliğinden engeller mi?</h3><p>Hayır, yalnızca senin seçtiğin numaraları engeller. Uygulamada hazır bir spam listesi yoktur.</p></div><div><h3>iPhone’da istenmeyen SMS’leri ayırır mı?</h3><p>Evet, filtreyi iPhone ayarından açarsan bilinmeyen gönderenden gelen SMS ve MMS’leri ayırır. Yanılabilir, bu yüzden Gereksiz klasörüne ara sıra bak.</p></div><div><h3>Mesajlarım internete gider mi?</h3><p>Hayır, inceleme telefonunda yapılır. Uygulama yapıştırdığın mesajın metnini geçmişine de yazmaz.</p></div><div><h3>Bir IBAN’ın kime ait olduğunu gösterir mi?</h3><p>Hayır. IBAN’ın doğru yazılıp yazılmadığını denetler, hesap sahibini göstermez.</p></div><div><h3>Para gönderdim, ilk ne yapmalıyım?</h3><p>Hemen bankanı ara ve işlemi bildir. Sonra mesajı ve dekontu sakla. Uygulamadaki “Dolandırılmış olabilirim” ekranı adımları sırayla gösterir.</p></div></div></section>
 </div></main>
-<footer><div class="in"><p><strong>Destek:</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Uygulama ve iOS sürümünü yaz. Şifre, kod ya da başkasının numarasını gönderme.</p><p>Geliştirici: Nihat Basmacı. Bu sayfa 31 Aralık 2026’da 2.0.0 sürümüne göre güncellendi.</p><nav><a href="/hatpusula/support/">Destek</a><a href="/hatpusula/privacy/">Gizlilik politikası</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Kullanım koşulları (Apple)</a><a href="/">Diğer uygulamalar</a></nav></div></footer>
+<footer><div class="in"><p><strong>Destek:</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Uygulama ve iOS sürümünü yaz. Şifre, kod ya da başkasının numarasını gönderme.</p><p>Geliştirici: Nihat Basmacı. Bu sayfa 1 Ocak 2027’de 2.0.0 sürümüne göre güncellendi.</p><nav><a href="/hatpusula/support/">Destek</a><a href="/hatpusula/privacy/">Gizlilik politikası</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Kullanım koşulları (Apple)</a><a href="/">Diğer uygulamalar</a></nav></div></footer>
 </body>
 </html>

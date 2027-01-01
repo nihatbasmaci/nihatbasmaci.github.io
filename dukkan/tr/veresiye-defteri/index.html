@@ -3,14 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bakkalda veresiye nasıl takip edilir? | Dükkan</title>
-<meta name="description" content="Veresiye defterine ne yazılır, kısmi ödeme nasıl işlenir, borç nasıl hatırlatılır? Örnek sayfa ve telefonda veresiye takibinin adımları.">
+<title>Veresiye defteri uygulaması ve örnek CSV şablonu | Dükkan</title>
+<meta name="description" content="Veresiye defteri örneğiyle kısmi ödemeyi ve kalan borcu hesapla. Ücretsiz CSV şablonunu indirip Excel’deki açık alacaklarını Dükkan’a aktar.">
 <link rel="canonical" href="https://nihatbasmaci.github.io/dukkan/tr/veresiye-defteri/">
+<link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/dukkan/customer-ledger/">
 <link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/dukkan/tr/veresiye-defteri/">
+<link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/dukkan/customer-ledger/">
+<meta property="og:locale" content="tr_TR">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Dükkan">
-<meta property="og:title" content="Bakkalda veresiye nasıl takip edilir? | Dükkan">
-<meta property="og:description" content="Veresiye defterine ne yazılır, kısmi ödeme nasıl işlenir, borç nasıl hatırlatılır? Örnek sayfa ve telefonda veresiye takibinin adımları.">
+<meta property="og:title" content="Veresiye defteri uygulaması ve örnek CSV şablonu | Dükkan">
+<meta property="og:description" content="Veresiye defteri örneğiyle kısmi ödemeyi ve kalan borcu hesapla. Ücretsiz CSV şablonunu indirip Excel’deki açık alacaklarını Dükkan’a aktar.">
 <meta property="og:url" content="https://nihatbasmaci.github.io/dukkan/tr/veresiye-defteri/">
 <meta property="og:image" content="https://nihatbasmaci.github.io/dukkan/img/og-tr.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,35 +22,87 @@
 <link rel="stylesheet" href="/dukkan/style.css">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@type": "Article",
- "headline": "Bakkalda veresiye nasıl takip edilir?",
- "inLanguage": "tr",
- "mainEntityOfPage": "https://nihatbasmaci.github.io/dukkan/tr/veresiye-defteri/",
- "image": "https://nihatbasmaci.github.io/dukkan/img/og-tr.jpg",
- "datePublished": "2026-12-31",
- "dateModified": "2026-12-31",
- "author": {
-  "@type": "Person",
-  "name": "Nihat Basmacı"
- }
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://nihatbasmaci.github.io/dukkan/tr/veresiye-defteri/#guide",
+  "url": "https://nihatbasmaci.github.io/dukkan/tr/veresiye-defteri/",
+  "author": {
+    "@type": "Person",
+    "name": "Nihat Basmacı",
+    "url": "https://apps.apple.com/tr/developer/id1231971218"
+  },
+  "description": "Veresiye defteri örneğiyle kısmi ödemeyi ve kalan borcu hesapla. Ücretsiz CSV şablonunu indirip Excel’deki açık alacaklarını Dükkan’a aktar.",
+  "headline": "Bakkalda veresiye nasıl takip edilir?",
+  "mainEntityOfPage": "https://nihatbasmaci.github.io/dukkan/tr/veresiye-defteri/",
+  "inLanguage": "tr",
+  "image": "https://nihatbasmaci.github.io/dukkan/img/og-tr.jpg",
+  "datePublished": "2026-12-31",
+  "dateModified": "2027-01-01",
+  "about": {
+    "@type": "MobileApplication",
+    "@id": "https://nihatbasmaci.github.io/dukkan/#app",
+    "name": "Dükkan",
+    "url": "https://nihatbasmaci.github.io/dukkan/tr/"
+  }
 }
 </script>
 </head>
 <body>
 <header class="hero"><div class="in">
-<div class="bar"><a class="brand" href="/dukkan/tr/"><img src="/dukkan/img/icon.jpg" width="256" height="256" alt="">Dükkan</a></div>
+<div class="bar"><a class="brand" href="/dukkan/tr/"><img src="/dukkan/img/icon.jpg" width="256" height="256" alt="">Dükkan</a><a class="lang" lang="en" hreflang="en" href="/dukkan/customer-ledger/">English</a></div>
 <div class="top text"><div>
 <h1>Bakkalda veresiye nasıl takip edilir?</h1>
-<p class="lead">Her veresiyede dört şeyi yaz: müşterinin adı, tarih, ne aldığı ve tutar. Her ödemeyi ayrı satıra işle ve kalan borcu o anda hesapla. Haftada bir gün açık hesapları gözden geçir.</p>
-<div class="get"><a class="btn" href="https://apps.apple.com/tr/app/id6761294618?l=tr">App Store’dan indir</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.expensetracker.dukkan&amp;hl=tr">Google Play’den indir</a></div>
+<p class="lead">Müşteri veresiye alışveriş yaptığında adını, tarihi, ne aldığını ve tutarı yaz. Her ödemeyi ayrı işle. Dükkan’ın veresiye defteri kalan borcu gösterir ve müşterine WhatsApp’tan gönderebileceğin bir hatırlatma hazırlar. Ücretsiz planda beş müşteriyi takip edebilirsin.</p>
+<div class="get"><a class="btn" href="https://apps.apple.com/tr/app/id6761294618?l=tr">App Store’dan indir</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.expensetracker.dukkan&amp;hl=tr&amp;gl=TR">Google Play’den indir</a></div>
 </div></div>
 </div></header>
 <main>
-<article><h2>Deftere ne yazılır?</h2><p>Her müşteriye ayrı sayfa aç. Aynı sayfaya hem alışverişi hem ödemeyi yaz, son sütunda hep kalan borç dursun. Müşteri sorduğunda toplama yapmadan cevap verirsin.</p><div class="sheet"><table><caption>Deniz K. (örnek sayfa, tutarlar TL)</caption><thead><tr><th scope="col">Tarih</th><th scope="col" class="l">Açıklama</th><th scope="col">Borç</th><th scope="col">Ödeme</th><th scope="col">Kalan</th></tr></thead><tbody><tr><td>18 Aralık</td><td class="l">Haftalık alışveriş</td><td>2.450</td><td></td><td>2.450</td></tr><tr class=sum><td>19 Aralık</td><td class="l">Kısmi ödeme</td><td></td><td>600</td><td>1.850</td></tr></tbody></table></div><h2>En çok nerede hata yapılır?</h2><ul><li><strong>Ödemeyi eski borcun üstünü çizerek göstermek.</strong> Ne kadarının ne zaman ödendiği kaybolur. Ödeme ayrı satır olmalı.</li><li><strong>“Sonra yazarım” demek.</strong> Müşteri dükkândan çıkmadan yaz.</li><li><strong>Tahsilatı kasaya yazmamak.</strong> Nakit alınan borç kasaya girer. Yazılmazsa akşam kasa fazla çıkar.</li><li><strong>Tek kopya defter.</strong> Defter kaybolursa alacak da kaybolur. Haftada bir fotoğrafını çek.</li></ul><h2>Borcu nasıl istersin?</h2><p>Kısa, tutarı belli ve saygılı bir mesaj yeter. Tarihi geçen borcu beklemek yerine ayın aynı gününde hatırlatmak müşteriyi de şaşırtmaz. Örnek:</p><blockquote>Sayın Deniz K., 1.850 TL tutarında veresiye bakiyeniz bulunmaktadır. Uygun olduğunuzda ödemenizi rica ederiz. İyi günler dileriz.</blockquote><h2>Defter mi, telefon mu?</h2><p>Üç beş müşterin varsa ve hepsi düzenli ödüyorsa kâğıt defter yeter. Müşteri sayısı arttıkça toplam alacağı bilmek, eski ödemeyi bulmak ve hatırlatma yazmak zaman alır. Telefonun faydası burada başlar.</p><h2>Dükkan uygulamasında adım adım</h2><ol><li>Veresiye Defteri ekranında artı düğmesine dokun.</li><li>Müşteri adını ve tutarı yaz. Telefon ve açıklama isteğe bağlı, ama hatırlatma için telefon gerekir.</li><li>Müşteri ödeme yaptığında Ödeme Kaydet’e dokun, tutarı gir. Kasaya Kaydet açıksa para kasaya da işlenir.</li><li>Borcu istemek için müşterinin sayfasında Hatırlat’a dokun. WhatsApp hazır mesajla açılır, sen gönderirsin.</li><li>Müşteri döküm isterse ekstresini PDF olarak paylaş.</li></ol><img src="/dukkan/img/whatsapp-hatirlatma.jpg" width="640" height="1009" alt="Dükkan’da müşteri sayfası: kalan borç, Ödeme Kaydet ve Hatırlat düğmeleri" loading="lazy"><p>Ücretsiz planda beş müşteriye veresiye yazabilirsin. Daha fazlası Premium aboneliktedir. Uygulama internet bağlantısıyla çalışır.</p><h2>Eski defterini aktarmak</h2><p>Açık borçları Excel’de iki sütuna yaz: Müşteri ve Kalan Borç. Dosyayı uygulamada Excel/CSV’den Aktar ekranında seçersin, kaydetmeden önce satırları görürsün. Bir dosyada en fazla 200 satır olabilir.</p><p><a href="/dukkan/tr/gun-sonu-kasa/">Gün sonu kasa sayımı nasıl yapılır?</a> · <a href="/dukkan/tr/">Dükkan hakkında her şey</a></p></article>
+<article>
+<p>Eski defterini telefona taşımak için <a href="#aktar">örnek veresiye şablonunu</a> kullanabilirsin.</p>
+<h2>Deftere ne yazılır?</h2><p>Her müşteriye ayrı bir sayfa aç. Aynı sayfaya hem alışverişi hem ödemeyi yaz, son sütunda hep kalan borç dursun. Müşteri sorduğunda toplama yapmadan cevap verirsin.</p>
+<div class="sheet compact"><table><caption>Deniz K. (örnek sayfa, tutarlar TL)</caption><thead><tr><th scope="col">Tarih</th><th scope="col" class="l">Açıklama</th><th scope="col">Borç</th><th scope="col">Ödeme</th><th scope="col">Kalan</th></tr>
+</thead><tbody><tr><td>18 Ara</td><td class="l">Haftalık alışveriş</td><td>2.450</td><td></td><td>2.450</td></tr>
+<tr class=sum><td>19 Ara</td><td class="l">Kısmi ödeme</td><td></td><td>600</td><td>1.850</td></tr>
+</tbody></table></div>
+<h2>En çok nerede hata yapılır?</h2><ul><li><strong>Ödemeyi eski borcun üstünü çizerek göstermek.</strong> Ne kadarının ne zaman ödendiği kaybolur. Ödeme ayrı satır olmalı.</li>
+<li><strong>“Sonra yazarım” demek.</strong> Müşteri dükkândan çıkmadan yaz.</li>
+<li><strong>Tahsilatı kasaya yazmamak.</strong> Nakit tahsilat kasaya girer. Yazılmazsa akşam kasa fazla çıkar.</li>
+<li><strong>Tek kopya defter.</strong> Defter kaybolursa kimden ne kadar alacağın olduğunu bulmak zorlaşır. Defterin bir kopyasını düzenli olarak al ve yalnızca senin erişebileceğin bir yerde sakla.</li></ul>
+<h2>Borcu nasıl istersin?</h2><p>Kısa, tutarı belli ve saygılı bir mesaj yeter. Mesajı göndermeden önce son ödemeleri kontrol et. Şöyle bir mesaj yazabilirsin.</p>
+<blockquote>Sayın Deniz K., 1.850 TL tutarında veresiye bakiyeniz bulunmaktadır. Uygun olduğunuzda ödemenizi rica ederiz. İyi günler dileriz.</blockquote><h2>Defter mi, telefon mu?</h2><p>Üç beş müşterin varsa ve hepsi düzenli ödüyorsa kâğıt defter yeter. Müşteri sayısı arttıkça toplam alacağı bilmek, eski ödemeyi bulmak ve hatırlatma yazmak zaman alır. Telefonun faydası burada başlar.</p>
+<h2>Dükkan uygulamasında adım adım</h2><ol><li>Veresiye Defteri ekranında artı düğmesine dokun.</li>
+<li>Müşteri adını ve tutarı yaz. Telefon ve açıklama isteğe bağlı, ama hatırlatma için telefon gerekir.</li>
+<li>Müşteri ödeme yaptığında Ödeme Kaydet’e dokun, tutarı gir. Kasaya Kaydet açıksa ödeme kasaya da işlenir. Aynı tahsilatı ikinci kez gelir olarak girme.</li>
+<li>Borcu istemek için müşterinin sayfasında Hatırlat’a dokun. WhatsApp’ta alıcıyı ve tutarı kontrol edip mesajı kendin gönder.</li>
+<li>Müşteri döküm isterse ekstresini PDF olarak paylaş.</li></ol>
+<img src="/dukkan/img/whatsapp-hatirlatma.jpg" width="640" height="1009" alt="Dükkan’da kalan borcu, Ödeme Kaydet ve Hatırlat düğmelerini gösteren müşteri sayfası" loading="lazy"><p>Ücretsiz planda beş müşteriye veresiye yazabilirsin. Daha fazla müşteri için Premium gerekir. Uygulama internet bağlantısıyla çalışır.</p>
+<h2 id="aktar">Excel’deki açık alacaklar Dükkan’a nasıl aktarılır?</h2>
+<p>Bir devir günü seç. O günün sonunda elindeki defterde her müşteri için yalnızca kalan borcu hesapla. Deniz K. 2.450 TL’nin 600 TL’sini ödediği için dosyaya <strong>1.850 TL</strong> yaz. Önceki 600 TL’yi aktarımdan sonra tekrar düşersen alacağın 1.250 TL görünür.</p>
+<p><a class="btn" href="/dukkan/tr/veresiye-defteri/veresiye-sablonu.csv" download>Veresiye şablonunu indir (CSV)</a></p>
+<p>Dosyada iki örnek müşteri var. Deniz K.’nin 1.850 TL ve Ece T.’nin 150,50 TL borcu var. Bu iki satırın toplamı 2.000,50 TL. <strong>Örnekleri dükkânına kaydetme.</strong></p>
+<ol>
+<li>Dosyayı Excel’de aç. Veriler tek sütunda görünürse ayırıcı olarak noktalı virgülü seç. İlk satırdaki başlıkları koru. Örnek adları, tutarları ve tarihleri kendi bilgilerinle değiştir. Kullanmadığın satırları sil.</li>
+<li>Her açık hesap için <strong>Müşteri</strong> ve <strong>Kalan Borç</strong> alanlarını doldur. Tutarı sıfırdan büyük, en fazla iki ondalık basamakla yaz. Örneğin 150,50 yazabilirsin. Anlaştığınız bir <strong>Vade</strong> varsa 2027-01-15 biçiminde gir. Yoksa o hücreyi boş bırak.</li>
+<li>Şablonda <strong>Açılış Bakiyesi</strong> boş. Bu sütuna yazdığın para ana kasaya eklenir. Sadece veresiye taşıyorsan boş bırak. Ana kasanı da ilk kez devrediyorsan kasadaki tutarı tek bir hücreye yaz. Müşteri alacaklarını bu tutara ekleme.</li>
+<li>UTF-8 CSV veya Excel (.xlsx) olarak kaydet. Dosya en fazla 5 MB ve başlık dışında en fazla 200 veri satırı olabilir. Excel dosyasında ilk sayfa okunur. Ücretsiz plandaki beş müşteri sınırına önceden eklediğin müşteriler de dahildir.</li>
+<li>Dükkân sahibi hesabınla <strong>Excel/CSV’den Aktar</strong> ekranını aç. Doğru dükkânı ve dosyayı seç. Önizlemedeki adları, tutarları, vadeleri ve varsa kasa açılışını defterinle karşılaştır. Hataları dosyada düzeltip yeniden seç. Her şey doğruysa <strong>Kaydet</strong>’e dokun.</li>
+</ol>
+<h2>Aynı borcu iki kez yazmamak için</h2>
+<p>Daha önce elle yazdığın borçları dosyadan çıkar. Dosyanın içinde yinelenen iki satır ayrı borç olarak kaydedilebilir. Aynı dosyayı yeniden aktarırsan Dükkan önceden kaydettiği satırları atlar. Adı, tutarı veya vadeyi değiştirip dosyayı yeniden yüklemek yeni bir borç oluşturabilir. Sonraki tahsilatları müşterinin mevcut kaydından işle.</p>
+<p><a href="/dukkan/tr/gun-sonu-kasa/">Gün sonu kasa sayımı nasıl yapılır?</a> · <a href="/dukkan/tr/">Dükkan hakkında her şey</a></p>
+<nav class="guides" aria-labelledby="guides">
+<h2 id="guides">Diğer rehberler</h2>
+<div><a href="/dukkan/tr/gelir-gider-defteri/"><span>Gelir gider defteri</span><small>Excel şablonu</small></a>
+<a href="/dukkan/tr/gun-sonu-kasa/"><span>Gün sonu kasa sayımı</span><small>Hesaplayıcı</small></a>
+<a href="/dukkan/tr/satis-fiyati-hesaplama/"><span>Satış fiyatı hesaplama</span><small>Hesaplayıcı</small></a>
+<a href="/dukkan/tr/kuafor-berber-randevu/"><span>Berber ve kuaför randevuları</span><small>Örnek takvim</small></a>
+</div>
+</nav>
+</article>
 </main>
 <footer><div class="in">
-<p><strong>Destek:</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Uygulama sürümünü ve cihaz modelini yaz, parola veya kart bilgisi gönderme. Uygulamanın içinde Ayarlar, Yardım, Destek yolundan da yazabilirsin.</p><p>Geliştirici: Nihat Basmacı. Bu sayfa 31 Aralık 2026’da 3.3.0 sürümüne göre güncellendi.</p>
+<p><strong>Destek</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Uygulama sürümünü ve cihaz modelini yaz, parola veya kart bilgisi gönderme. Uygulamanın içinde Ayarlar, Yardım, Destek yolundan da yazabilirsin.</p>
+<p>Dükkan’ı Nihat Basmacı geliştiriyor. Bu sayfa 1 Ocak 2027’de güncellendi.</p>
 <nav><a href="/expenseTracker/support/">Destek sayfası</a><a href="/expenseTracker/privacy/">Gizlilik</a><a href="/expenseTracker/terms/">Kullanım koşulları</a><a href="/expenseTracker/delete-account/">Hesap silme</a><a href="https://apps.apple.com/tr/developer/id1231971218">Diğer uygulamalar</a></nav>
 </div></footer>
 </body>

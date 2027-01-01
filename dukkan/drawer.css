@@ -1,0 +1,60 @@
+#calculator {
+  padding: clamp(18px, 4vw, 32px);
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  background: var(--paper);
+  font-size: 16px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+  scroll-margin-top: 20px;
+}
+#calculator h2 { margin-top: 0 }
+.drawer-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px }
+.drawer-fields label { display: flex; flex-direction: column; justify-content: space-between; gap: 5px; font-weight: 600 }
+#calculator :is(input,select) {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 8px 12px;
+  color: var(--ink);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 500;
+  border: 1px solid #868bad;
+  border-radius: 9px;
+  background: white;
+}
+#calculator input { text-align: right }
+#calculator [aria-invalid="true"] { border: 2px solid var(--red) }
+#calculator :focus-visible { outline: 3px solid var(--indigo); outline-offset: 2px }
+#calculator .drawer-note { color: var(--soft); font-size: 15px; margin: 14px 0 0; max-width: none }
+#drawer-error, #price-error { color: #a52923; margin: 14px 0 0 }
+#calculator dl { margin: 20px 0; padding: 14px 18px; border-radius: 12px; color: white; background: var(--navy) }
+#calculator dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; align-items: baseline; padding: 4px 0 }
+#calculator dd { margin-left: auto; font-size: 18px; font-weight: 600; text-align: right; overflow-wrap: anywhere }
+#calculator dl div:last-child { border-top: 1px dashed #898dae; margin-top: 8px; padding-top: 12px; font-weight: 600 }
+#drawer-delta, #price-result { font-size: 22px; color: var(--gold) }
+.drawer-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
+.drawer-actions button { padding: 12px 16px; font: inherit; font-weight: 600; border: none; cursor: pointer }
+.drawer-actions button[type=reset] { color: var(--indigo); background: transparent; text-decoration: underline; text-underline-offset: 4px }
+.drawer-actions button:disabled { opacity: .5; cursor: default }
+@media (max-width: 560px) {
+  .drawer-fields { grid-template-columns: minmax(0, 1fr); gap: 10px }
+  .drawer-fields label { flex-direction: row; align-items: center; gap: 8px; line-height: 1.25 }
+  #calculator :is(input,select) { flex: 0 0 47%; padding-inline: 7px; font-size: 16px }
+  #calculator dl { padding: 10px 12px }
+  #drawer-delta, #price-result { font-size: 19px }
+  .drawer-actions { justify-content: center }
+}
+@media (max-width: 359px) {
+  .drawer-fields label { flex-direction: column; align-items: stretch }
+  #calculator :is(input,select) { flex-basis: 44px }
+}
+@media print {
+  body:has(#calculator:not([hidden])) :is(header, footer, nav, article > :not(#calculator), .drawer-actions, #drawer-hint, .drawer-note) { display: none }
+  article { padding: 0; max-width: none }
+  #calculator { padding: 0; border: none; background: white }
+  #calculator h2::before { content: "Dükkan · " }
+  #calculator dl, #drawer-delta, #price-result { background: white; color: black }
+  #calculator dl { border: 1px solid }
+}

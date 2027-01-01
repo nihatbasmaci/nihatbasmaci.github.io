@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selling price calculator · Shipping, fees and margin | Dükkan</title>
+<meta name="description" content="Find the selling price per item from purchase cost, shipping, packaging, sales fees and your target margin. Compare margin with markup using a small shop example.">
+<link rel="canonical" href="https://nihatbasmaci.github.io/dukkan/product-margin/">
+<link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/dukkan/product-margin/">
+<link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/dukkan/tr/satis-fiyati-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/dukkan/product-margin/">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dükkan">
+<meta property="og:title" content="Selling price calculator · Shipping, fees and margin | Dükkan">
+<meta property="og:description" content="Find the selling price per item from purchase cost, shipping, packaging, sales fees and your target margin. Compare margin with markup using a small shop example.">
+<meta property="og:url" content="https://nihatbasmaci.github.io/dukkan/product-margin/">
+<meta property="og:image" content="https://nihatbasmaci.github.io/dukkan/img/og-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6761294618">
+<link rel="icon" href="/dukkan/img/icon.jpg">
+<link rel="stylesheet" href="/dukkan/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://nihatbasmaci.github.io/dukkan/product-margin/#guide",
+  "url": "https://nihatbasmaci.github.io/dukkan/product-margin/",
+  "author": {
+    "@type": "Person",
+    "name": "Nihat Basmacı",
+    "url": "https://apps.apple.com/us/developer/id1231971218"
+  },
+  "description": "Find the selling price per item from purchase cost, shipping, packaging, sales fees and your target margin. Compare margin with markup using a small shop example.",
+  "headline": "What should I charge per item?",
+  "mainEntityOfPage": "https://nihatbasmaci.github.io/dukkan/product-margin/",
+  "inLanguage": "en",
+  "image": "https://nihatbasmaci.github.io/dukkan/img/og-en.jpg",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "about": {
+    "@type": "MobileApplication",
+    "@id": "https://nihatbasmaci.github.io/dukkan/#app",
+    "name": "Dükkan",
+    "url": "https://nihatbasmaci.github.io/dukkan/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/dukkan/drawer.css">
+<script defer src="/dukkan/price.js"></script>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="bar"><a class="brand" href="/dukkan/"><img src="/dukkan/img/icon.jpg" width="256" height="256" alt="">Dükkan</a><a class="lang" lang="tr" hreflang="tr" href="/dukkan/tr/satis-fiyati-hesaplama/">Türkçe</a></div>
+<div class="top text"><div>
+<h1>What should I charge per item?</h1>
+<p class="lead">Add the item’s share of shipping and packaging to its purchase cost. Divide that total by the share of the selling price left after fees and your target margin. At $7.80 per item, a 5% fee and a 30% margin give a price of $12.</p>
+<div class="get"><a class="btn" href="#example">Calculate a price ↓</a><a class="btn alt" href="#app">Get Dükkan</a></div>
+</div></div></div></header>
+<main>
+<article>
+<div id="example"></div><form id="calculator" hidden aria-labelledby="price-title">
+<h2 id="price-title">Selling price calculator</h2>
+<p>Enter all amounts in dollars. Use a decimal point for cents.</p>
+<div class="drawer-fields"><label>Cost per item<input id="price-cost" inputmode="decimal" autocomplete="off" required value="6.50" aria-errormessage="price-error"></label>
+<label>Units in shipment<input id="price-qty" inputmode="numeric" autocomplete="off" required value="10" aria-errormessage="price-error"></label>
+<label>Total shipping<input id="price-ship" inputmode="decimal" autocomplete="off" required value="10" aria-errormessage="price-error"></label>
+<label>Packaging per item<input id="price-pack" inputmode="decimal" autocomplete="off" required value="0.30" aria-errormessage="price-error"></label>
+<label>Sales fee (%)<input id="price-fee" inputmode="decimal" autocomplete="off" required value="5" aria-errormessage="price-error"></label>
+<label>Target margin (%)<input id="price-margin" inputmode="decimal" autocomplete="off" required value="30" aria-errormessage="price-error"></label></div>
+<p id="price-error" role="alert" hidden>Use 1 to 99,999 whole units. Use amounts from 0 to 9999999.99 without thousands separators. Fee and margin must add up to less than 100%.</p>
+<dl aria-live="polite" aria-atomic="true">
+<div><dt>Unit cost</dt><dd id="price-unit">—</dd></div>
+<div><dt>Selling price</dt><dd id="price-result">—</dd></div>
+</dl>
+<div class="drawer-actions">
+<button class="btn" id="price-print" type="button">Print or save PDF</button>
+<button type="reset">Reset example</button>
+</div>
+<p class="drawer-note">The calculation runs on your device. Your figures stay in this page.</p>
+</form>
+<h2>Split shipping across a batch of ten mugs</h2>
+<p>You paid $6.50 per mug, $10 to ship all ten and $0.30 to pack each one. Each mug costs $6.50 + $10 ÷ 10 + $0.30 = <strong>$7.80</strong>.</p>
+<p>A 5% selling fee and a 30% target margin leave 65% of each sale to cover the item. Divide $7.80 by 0.65 to get <strong>$12</strong>. After a $0.60 fee and the $7.80 cost, you keep $3.60 per mug before overhead and taxes.</p>
+<div class="sheet"><table><caption>Same costs and 5% selling fee</caption>
+<thead><tr><th scope="col">Target margin</th><th scope="col">Minimum price per mug</th></tr>
+</thead>
+<tbody><tr><td>20%</td><td>$10.40</td></tr>
+<tr class="sum"><td>30%</td><td>$12.00</td></tr>
+<tr><td>35%</td><td>$13.00</td></tr>
+</tbody></table></div>
+<p>The calculator rounds the final selling price up to the next cent when needed. It leaves out overhead, taxes and returns.</p>
+<h2>Why a 30% markup misses a 30% margin</h2>
+<p>Adding 30% to the $7.80 cost gives a price of $10.14. After the fee you keep about $1.83, or 18.1% of the sale. Markup uses cost as the starting point. Margin measures what you keep as a share of the selling price.</p>
+<h2>Check the shelf against your sales log</h2>
+<p>If you sold eight of the ten mugs and nothing else changed, you should have two left. If you count only one, check returns, breakages and missing sales before changing the count.</p>
+<p>In Dükkan you can scan barcodes during a stock count, review differences before saving and compare gross profit on products with a recorded cost. The free plan covers ten active products. This separate practice shop uses different costs and prices.</p>
+<img src="/dukkan/img/item-profit.jpg" loading="lazy" width="640" height="858" alt="Dükkan practice shop showing $40 gross profit on eight mugs and $54 on three notebooks">
+<section class="install" id="app">
+<h2>Download Dükkan for free</h2>
+<p>You need an account and internet access to save your own records. Check the app for current Premium pricing.</p>
+<div class="get"><a class="btn" href="https://apps.apple.com/us/app/id6761294618">Get it on the App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.expensetracker.dukkan&amp;hl=en&amp;gl=US">Get it on Google Play</a></div>
+</section>
+
+<nav class="guides" aria-labelledby="guides">
+<h2 id="guides">More shop guides</h2>
+<div><a href="/dukkan/daily-sales-log/"><span>Daily sales & expenses</span><small>Excel template</small></a>
+<a href="/dukkan/cash-drawer/"><span>Cash drawer count</span><small>Calculator</small></a>
+<a href="/dukkan/customer-ledger/"><span>Customer ledger</span><small>CSV template</small></a>
+</div>
+</nav>
+</article>
+</main>
+<footer><div class="in">
+<p><strong>Support</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Include the app version and device model, and never send passwords or card details. In the app you can also write to us under Settings, Help, Support.</p>
+<p>Dükkan is developed by Nihat Basmacı. Updated January 1, 2027.</p>
+<nav><a href="/expenseTracker/support/">Support page</a><a href="/expenseTracker/privacy/">Privacy</a><a href="/expenseTracker/terms/">Terms</a><a href="/expenseTracker/delete-account/">Delete account</a><a href="https://apps.apple.com/us/developer/id1231971218">Other apps</a></nav>
+</div></footer>
+</body>
+</html>

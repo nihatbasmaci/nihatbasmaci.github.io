@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Satış fiyatı hesaplama · Kargo, komisyon ve kâr marjı | Dükkan</title>
+<meta name="description" content="Ürün maliyetine kargo ve ambalajı ekle. Satış komisyonu ve hedef kâr marjına göre birim satış fiyatını ücretsiz hesapla. Stok ve ürün kârını örnekle karşılaştır.">
+<link rel="canonical" href="https://nihatbasmaci.github.io/dukkan/tr/satis-fiyati-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/dukkan/product-margin/">
+<link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/dukkan/tr/satis-fiyati-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/dukkan/product-margin/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dükkan">
+<meta property="og:title" content="Satış fiyatı hesaplama · Kargo, komisyon ve kâr marjı | Dükkan">
+<meta property="og:description" content="Ürün maliyetine kargo ve ambalajı ekle. Satış komisyonu ve hedef kâr marjına göre birim satış fiyatını ücretsiz hesapla. Stok ve ürün kârını örnekle karşılaştır.">
+<meta property="og:url" content="https://nihatbasmaci.github.io/dukkan/tr/satis-fiyati-hesaplama/">
+<meta property="og:image" content="https://nihatbasmaci.github.io/dukkan/img/og-tr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6761294618">
+<link rel="icon" href="/dukkan/img/icon.jpg">
+<link rel="stylesheet" href="/dukkan/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://nihatbasmaci.github.io/dukkan/tr/satis-fiyati-hesaplama/#guide",
+  "url": "https://nihatbasmaci.github.io/dukkan/tr/satis-fiyati-hesaplama/",
+  "author": {
+    "@type": "Person",
+    "name": "Nihat Basmacı",
+    "url": "https://apps.apple.com/tr/developer/id1231971218"
+  },
+  "description": "Ürün maliyetine kargo ve ambalajı ekle. Satış komisyonu ve hedef kâr marjına göre birim satış fiyatını ücretsiz hesapla. Stok ve ürün kârını örnekle karşılaştır.",
+  "headline": "Kargo ve komisyonla satış fiyatı nasıl hesaplanır?",
+  "mainEntityOfPage": "https://nihatbasmaci.github.io/dukkan/tr/satis-fiyati-hesaplama/",
+  "inLanguage": "tr",
+  "image": "https://nihatbasmaci.github.io/dukkan/img/og-tr.jpg",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "about": {
+    "@type": "MobileApplication",
+    "@id": "https://nihatbasmaci.github.io/dukkan/#app",
+    "name": "Dükkan",
+    "url": "https://nihatbasmaci.github.io/dukkan/tr/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/dukkan/drawer.css">
+<script defer src="/dukkan/price.js"></script>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="bar"><a class="brand" href="/dukkan/tr/"><img src="/dukkan/img/icon.jpg" width="256" height="256" alt="">Dükkan</a><a class="lang" lang="en" hreflang="en" href="/dukkan/product-margin/">English</a></div>
+<div class="top text"><div>
+<h1>Kargo ve komisyonla satış fiyatı nasıl hesaplanır?</h1>
+<p class="lead">Bir ürün için ödediğin tutara kargo payını ve ambalajı ekle. Bu maliyeti, satış fiyatından komisyon ve hedef marjı ayırdıktan sonra kalan orana böl. Örneğin 78 TL maliyet, %5 komisyon ve %30 hedef marjla satış fiyatı 120 TL olur.</p>
+<div class="get"><a class="btn" href="#hesap">Fiyatı hesapla ↓</a><a class="btn alt" href="#app">Dükkan’ı indir</a></div>
+</div></div></div></header>
+<main>
+<article>
+<div id="hesap"></div><form id="calculator" hidden aria-labelledby="price-title">
+<h2 id="price-title">Satış fiyatı hesaplama aracı</h2>
+<p>Tutarları TL cinsinden gir. Kuruş için virgül kullan.</p>
+<div class="drawer-fields"><label>Birim alış fiyatı<input id="price-cost" inputmode="decimal" autocomplete="off" required value="65" aria-errormessage="price-error"></label>
+<label>Partideki adet<input id="price-qty" inputmode="numeric" autocomplete="off" required value="10" aria-errormessage="price-error"></label>
+<label>Toplam kargo<input id="price-ship" inputmode="decimal" autocomplete="off" required value="100" aria-errormessage="price-error"></label>
+<label>Birim ambalaj<input id="price-pack" inputmode="decimal" autocomplete="off" required value="3" aria-errormessage="price-error"></label>
+<label>Komisyon (%)<input id="price-fee" inputmode="decimal" autocomplete="off" required value="5" aria-errormessage="price-error"></label>
+<label>Hedef marj (%)<input id="price-margin" inputmode="decimal" autocomplete="off" required value="30" aria-errormessage="price-error"></label></div>
+<p id="price-error" role="alert" hidden>Adet 1 ile 99.999 arasında tam sayı olmalı. Tutarları 0 ile 9999999,99 arasında, binlik ayırıcı kullanmadan yaz. Komisyon ve marj toplamı %100’den az olmalı.</p>
+<dl aria-live="polite" aria-atomic="true">
+<div><dt>Birim maliyet</dt><dd id="price-unit">—</dd></div>
+<div><dt>Satış fiyatı</dt><dd id="price-result">—</dd></div>
+</dl>
+<div class="drawer-actions">
+<button class="btn" id="price-print" type="button">Yazdır veya PDF kaydet</button>
+<button type="reset">Örneğe dön</button>
+</div>
+<p class="drawer-note">Hesap telefonunda veya bilgisayarında yapılır. Girdiğin tutarlar sunucuya gönderilmez.</p>
+</form>
+<h2>10 kupanın birim maliyeti</h2>
+<p>Tanesi 65 TL’den 10 kupa aldın. Partinin tamamı için 100 TL kargo ödedin. Her kutuya da 3 TL harcadın. Bir kupanın maliyeti 65 + 100 ÷ 10 + 3 = <strong>78 TL</strong>.</p>
+<p>Komisyon ve marj satış fiyatı üzerinden hesaplanır. Her 100 TL’nin 5 TL’si komisyona, 30 TL’si hedeflediğin kazanca ayrılırsa maliyeti karşılamak için 65 TL kalır. Satış fiyatı 78 ÷ 0,65 = <strong>120 TL</strong>. Bu fiyatta 6 TL komisyon ve 78 TL maliyet çıktıktan sonra 36 TL kalır.</p>
+<div class="sheet"><table><caption>Komisyon aynı kalırsa</caption>
+<thead><tr><th scope="col">Hedef marj</th><th scope="col">En düşük birim fiyat</th></tr>
+</thead>
+<tbody><tr><td>%20</td><td>104 TL</td></tr>
+<tr class="sum"><td>%30</td><td>120 TL</td></tr>
+<tr><td>%35</td><td>130 TL</td></tr>
+</tbody></table></div>
+<p>Hesaplayıcı küsuratlı sonucu bir üst kuruşa yuvarlar. Sabit giderler, vergiler ve iadeler bu örneğin dışında kalır.</p>
+<h2>Maliyete %30 eklemek neden yetmiyor?</h2>
+<p>78 TL’ye %30 eklediğinde 101,40 TL bulursun. 5,07 TL komisyon kesilince 18,33 TL kalır. Bunu satış fiyatına böldüğünde marj yaklaşık %18,1 çıkar. İki hesabın farklı çıkmasının nedeni yüzdeyi birinde maliyet, diğerinde satış fiyatı üzerinden almandır.</p>
+<h2>Stok sayımı ile ürün kârını birlikte izle</h2>
+<p>On kupanın sekizini sattıysan ve başka hareket yoksa rafta iki kupa olmalı. Sayımda tek kupa bulursan önce iadeleri, kırıkları ve kayda girmemiş satışları kontrol et. Sayım farkını doğrudan satış geliri olarak yazma.</p>
+<p>Dükkan uygulamasında ürünleri barkodla sayabilir, farkları kaydetmeden inceleyebilir ve maliyetini girdiğin ürünlerin brüt kârını karşılaştırabilirsin. Ücretsiz planda 10 aktif ürün tutabilirsin. Aşağıdaki uygulama ekranı farklı alış ve satış fiyatları kullanılan örnek bir dükkânı gösterir.</p>
+<img src="/dukkan/img/urun-kari.jpg" loading="lazy" width="640" height="858" alt="Dükkan örneğinde 8 kupadan 40 TL, 3 defterden 54 TL brüt kâr">
+<section class="install" id="app">
+<h2>Dükkan’ı ücretsiz indir</h2>
+<p>Kendi kayıtlarını tutmak için hesap ve internet bağlantısı gerekir. Güncel Premium ücretini uygulamada görebilirsin.</p>
+<div class="get"><a class="btn" href="https://apps.apple.com/tr/app/id6761294618?l=tr">App Store’dan indir</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.expensetracker.dukkan&amp;hl=tr&amp;gl=TR">Google Play’den indir</a></div>
+</section>
+
+<nav class="guides" aria-labelledby="guides">
+<h2 id="guides">Diğer rehberler</h2>
+<div><a href="/dukkan/tr/gelir-gider-defteri/"><span>Gelir gider defteri</span><small>Excel şablonu</small></a>
+<a href="/dukkan/tr/gun-sonu-kasa/"><span>Gün sonu kasa sayımı</span><small>Hesaplayıcı</small></a>
+<a href="/dukkan/tr/veresiye-defteri/"><span>Veresiye defteri</span><small>CSV şablonu</small></a>
+<a href="/dukkan/tr/kuafor-berber-randevu/"><span>Berber ve kuaför randevuları</span><small>Örnek takvim</small></a>
+</div>
+</nav>
+</article>
+</main>
+<footer><div class="in">
+<p><strong>Destek</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Uygulama sürümünü ve cihaz modelini yaz, parola veya kart bilgisi gönderme. Uygulamanın içinde Ayarlar, Yardım, Destek yolundan da yazabilirsin.</p>
+<p>Dükkan’ı Nihat Basmacı geliştiriyor. Bu sayfa 1 Ocak 2027’de güncellendi.</p>
+<nav><a href="/expenseTracker/support/">Destek sayfası</a><a href="/expenseTracker/privacy/">Gizlilik</a><a href="/expenseTracker/terms/">Kullanım koşulları</a><a href="/expenseTracker/delete-account/">Hesap silme</a><a href="https://apps.apple.com/tr/developer/id1231971218">Diğer uygulamalar</a></nav>
+</div></footer>
+</body>
+</html>

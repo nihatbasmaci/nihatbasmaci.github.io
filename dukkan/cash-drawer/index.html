@@ -3,36 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>How to count a cash drawer at closing time | Dükkan</title>
-<meta name="description" content="Work out how much cash your drawer should hold: opening cash plus cash sales minus cash expenses. A worked example and the usual reasons it is off.">
+<title>Cash drawer calculator and closing count guide | Dükkan</title>
+<meta name="description" content="Count your till with a free cash drawer calculator. Separate card sales from cash, check shortages or overages and print the closing report.">
 <link rel="canonical" href="https://nihatbasmaci.github.io/dukkan/cash-drawer/">
 <link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/dukkan/cash-drawer/">
 <link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/dukkan/tr/gun-sonu-kasa/">
 <link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/dukkan/cash-drawer/">
+<meta property="og:locale" content="en_US">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Dükkan">
-<meta property="og:title" content="How to count a cash drawer at closing time | Dükkan">
-<meta property="og:description" content="Work out how much cash your drawer should hold: opening cash plus cash sales minus cash expenses. A worked example and the usual reasons it is off.">
+<meta property="og:title" content="Cash drawer calculator and closing count guide | Dükkan">
+<meta property="og:description" content="Count your till with a free cash drawer calculator. Separate card sales from cash, check shortages or overages and print the closing report.">
 <meta property="og:url" content="https://nihatbasmaci.github.io/dukkan/cash-drawer/">
 <meta property="og:image" content="https://nihatbasmaci.github.io/dukkan/img/og-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6761294618">
 <link rel="icon" href="/dukkan/img/icon.jpg">
 <link rel="stylesheet" href="/dukkan/style.css">
+<link rel="stylesheet" href="/dukkan/drawer.css">
+<script defer src="/dukkan/drawer.js"></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@type": "Article",
- "headline": "How to count a cash drawer at closing time",
- "inLanguage": "en",
- "mainEntityOfPage": "https://nihatbasmaci.github.io/dukkan/cash-drawer/",
- "image": "https://nihatbasmaci.github.io/dukkan/img/og-en.jpg",
- "datePublished": "2026-12-31",
- "dateModified": "2026-12-31",
- "author": {
-  "@type": "Person",
-  "name": "Nihat Basmacı"
- }
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://nihatbasmaci.github.io/dukkan/cash-drawer/#guide",
+  "url": "https://nihatbasmaci.github.io/dukkan/cash-drawer/",
+  "author": {
+    "@type": "Person",
+    "name": "Nihat Basmacı",
+    "url": "https://apps.apple.com/us/developer/id1231971218"
+  },
+  "description": "Count your till with a free cash drawer calculator. Separate card sales from cash, check shortages or overages and print the closing report.",
+  "headline": "How to count a cash drawer at closing time",
+  "mainEntityOfPage": "https://nihatbasmaci.github.io/dukkan/cash-drawer/",
+  "inLanguage": "en",
+  "image": "https://nihatbasmaci.github.io/dukkan/img/og-en.jpg",
+  "datePublished": "2026-12-31",
+  "dateModified": "2027-01-01",
+  "about": {
+    "@type": "MobileApplication",
+    "@id": "https://nihatbasmaci.github.io/dukkan/#app",
+    "name": "Dükkan",
+    "url": "https://nihatbasmaci.github.io/dukkan/"
+  }
 }
 </script>
 </head>
@@ -41,15 +54,69 @@
 <div class="bar"><a class="brand" href="/dukkan/"><img src="/dukkan/img/icon.jpg" width="256" height="256" alt="">Dükkan</a><a class="lang" lang="tr" hreflang="tr" href="/dukkan/tr/gun-sonu-kasa/">Türkçe</a></div>
 <div class="top text"><div>
 <h1>How to count a cash drawer at closing time</h1>
-<p class="lead">Take your opening cash, add the day’s cash sales and subtract expenses paid from the drawer. That is what the drawer should hold. Subtract it from what you counted to get the difference. Card sales stay out of this sum.</p>
-<div class="get"><a class="btn" href="https://apps.apple.com/us/app/id6761294618">Get it on the App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.expensetracker.dukkan&amp;hl=en">Get it on Google Play</a></div>
+<p class="lead">Start with your opening cash. Add cash sales and cash collected on older balances, then subtract expenses and any other cash taken out. Subtract that expected amount from what you counted to see the difference. Card sales stay out of the drawer. Use this free calculator or check your recorded sales in Dükkan.</p>
+<div class="get"><a class="btn" href="#check">Check your drawer ↓</a><a class="btn alt" href="https://apps.apple.com/us/app/id6761294618">Get it on the App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.expensetracker.dukkan&amp;hl=en&amp;gl=US">Get it on Google Play</a></div>
 </div></div>
 </div></header>
 <main>
-<article><h2>A worked example</h2><p>Card sales are listed because they are part of the day’s sales. They never enter the drawer.</p><div class="sheet"><table><caption>One day at the shop</caption><thead><tr><th scope="col">Item</th><th scope="col">Amount</th></tr></thead><tbody><tr><td>Opening cash</td><td>$100</td></tr><tr><td>Cash sales</td><td>$120</td></tr><tr><td>Card sales (not in the drawer)</td><td>$90</td></tr><tr><td>Courier, paid in cash</td><td>$20</td></tr><tr class=sum><td>Expected cash: 100 + 120 − 20</td><td>$200</td></tr><tr><td>Counted cash</td><td>$188</td></tr><tr class=sum><td>Difference</td><td><span class="minus">−$12</span></td></tr></tbody></table></div><h2>In which order</h2><ol><li>Lock the door first. Do not count while you are still selling.</li><li>Count from the largest bills to the coins and write the total down.</li><li>Include the change you will leave for tomorrow. Take it out after the count.</li><li>Work out the expected cash and the difference.</li><li>Write the difference and any reason you know on the same line.</li></ol><h2>Why the drawer does not match</h2><ul><li><strong>Short:</strong> an expense nobody wrote down, too much change given back, or a card sale logged as cash.</li><li><strong>Over:</strong> a cash sale that was not logged, or a customer who paid an old balance.</li><li><strong>Off in the same direction every day:</strong> count the opening cash again. The mistake often comes from the evening before.</li></ul><p>One small difference proves nothing about a person. Write the differences down for a week and look for the day or shift where they repeat.</p><h2>With Dükkan</h2><p>If you logged sales and expenses with their payment method during the day, the expected cash is already there. On the End of Day screen, type in the cash you counted and the difference appears. Close the day, choose how much stays in the register for tomorrow and share the report.</p><img src="/dukkan/img/cash-drawer-count.jpg" width="640" height="979" alt="The practice shop in Dükkan: expected cash 200 dollars, counted 188, difference minus 12" loading="lazy"><p>You can try this count in the practice shop before you create an account. The free plan covers three sales or expense entries per shop per day. More than that needs a Premium subscription.</p><p><a href="/dukkan/">Everything about Dükkan</a></p></article>
+<article id="check">
+<form id="calculator" hidden aria-labelledby="drawer-title">
+  <h2 id="drawer-title">Cash drawer calculator</h2>
+  <p id="drawer-hint">Replace the example with your amounts. Use a decimal point and count each cash movement once. Changing the currency only changes the symbol.</p>
+  <div class="drawer-fields">
+    <label>Opening cash<input id="drawer-opening" inputmode="decimal" autocomplete="off" aria-errormessage="drawer-error" required value="100"></label>
+    <label>Cash counted at closing<input id="drawer-counted" inputmode="decimal" autocomplete="off" aria-errormessage="drawer-error" required value="188"></label>
+    <label>Cash sales<input id="drawer-cash" inputmode="decimal" autocomplete="off" aria-errormessage="drawer-error" required value="120"></label>
+    <label>Card sales<input id="drawer-card" inputmode="decimal" autocomplete="off" aria-errormessage="drawer-error" required value="90"></label>
+    <label>Expenses paid in cash<input id="drawer-expense" inputmode="decimal" autocomplete="off" aria-errormessage="drawer-error" required value="20"></label>
+    <label>Cash collected on old balances<input id="drawer-collection" inputmode="decimal" autocomplete="off" aria-errormessage="drawer-error" placeholder="0" value=""></label>
+    <label>Other cash taken out<input id="drawer-out" inputmode="decimal" autocomplete="off" aria-errormessage="drawer-error" placeholder="0" value=""></label>
+    <label>Display currency<select id="drawer-currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="TRY">TRY (₺)</option></select></label>
+  </div>
+  <p class="drawer-note">Include cash removed for a bank deposit under other cash taken out. Leave collections and other withdrawals blank if there were none.</p>
+  <p id="drawer-error" role="alert" hidden>Enter amounts from 0 to 999,999,999.99. Use a decimal point for cents or pence.</p>
+  <dl aria-live="polite" aria-atomic="true">
+    <div><dt>Cash and card sales</dt><dd id="drawer-sales">—</dd></div>
+    <div><dt>Expected cash</dt><dd id="drawer-expected">—</dd></div>
+    <div><dt>Difference</dt><dd id="drawer-delta">—</dd></div>
+  </dl>
+  <div class="drawer-actions">
+    <button type="button" class="btn" id="drawer-print">Print or save as PDF</button>
+    <button type="reset">Reset example</button>
+  </div>
+  <p class="drawer-note">The calculator is free. Amounts stay on this page and are never sent to your Dükkan account.</p>
+</form>
+<h2>A worked example</h2><p>Card sales are listed because they are part of the day’s sales. They never enter the drawer.</p>
+<div class="sheet"><table><caption>One day at the shop</caption><thead><tr><th scope="col">Item</th><th scope="col">Amount</th></tr>
+</thead><tbody><tr><td>Opening cash</td><td>$100</td></tr>
+<tr><td>Cash sales</td><td>$120</td></tr>
+<tr><td>Card sales (not in the drawer)</td><td>$90</td></tr>
+<tr><td>Courier, paid in cash</td><td>$20</td></tr>
+<tr class=sum><td>Expected cash (100 + 120 − 20)</td><td>$200</td></tr>
+<tr><td>Counted cash</td><td>$188</td></tr>
+<tr class=sum><td>Difference</td><td><span class="minus">−$12</span></td></tr>
+</tbody></table></div><h2>In which order</h2><ol><li>Lock the door first. Do not count while you are still selling.</li>
+<li>Count from the largest bills to the coins and write the total down.</li>
+<li>Include the change you will leave for tomorrow. Take it out after the count.</li>
+<li>Work out the expected cash and the difference.</li>
+<li>Write the difference and any reason you know on the same line.</li></ol><h2>Why the drawer does not match</h2><ul><li><strong>Short:</strong> an expense nobody wrote down, too much change given back, or a card sale logged as cash.</li>
+<li><strong>Over:</strong> a cash sale that was not logged, or a customer who paid an old balance.</li>
+<li><strong>Off in the same direction every day:</strong> count the opening cash again. The mistake often comes from the evening before.</li></ul><p>One small difference proves nothing about a person. Write the differences down for a week and look for the day or shift where they repeat.</p>
+<h2>With Dükkan</h2><p>If you logged sales and expenses with their payment method during the day, the expected cash is already there. On the End of Day screen, type in the cash you counted and the difference appears. Close the day, choose how much stays in the register for tomorrow and share the report.</p>
+<img src="/dukkan/img/cash-drawer-count.jpg" width="640" height="979" alt="The practice shop in Dükkan: expected cash 200 dollars, counted 188, difference minus 12" loading="lazy"><p>You can try this count in the practice shop before you create an account. The free plan covers three sales or expense entries per shop per day. More than that needs a Premium subscription.</p>
+<p><a href="/dukkan/">Everything about Dükkan</a></p>
+<nav class="guides" aria-labelledby="guides">
+<h2 id="guides">More shop guides</h2>
+<div><a href="/dukkan/daily-sales-log/"><span>Daily sales & expenses</span><small>Excel template</small></a>
+<a href="/dukkan/customer-ledger/"><span>Customer ledger</span><small>CSV template</small></a>
+<a href="/dukkan/product-margin/"><span>Product pricing</span><small>Calculator</small></a>
+</div>
+</nav>
+</article>
 </main>
 <footer><div class="in">
-<p><strong>Support:</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Include the app version and device model, and never send passwords or card details. In the app you can also write to us under Settings, Help, Support.</p><p>Developer: Nihat Basmacı. This page was updated on December 31, 2026 for version 3.3.0.</p>
+<p><strong>Support</strong> <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Include the app version and device model, and never send passwords or card details. In the app you can also write to us under Settings, Help, Support.</p>
+<p>Dükkan is developed by Nihat Basmacı. Updated January 1, 2027.</p>
 <nav><a href="/expenseTracker/support/">Support page</a><a href="/expenseTracker/privacy/">Privacy</a><a href="/expenseTracker/terms/">Terms</a><a href="/expenseTracker/delete-account/">Delete account</a><a href="https://apps.apple.com/us/developer/id1231971218">Other apps</a></nav>
 </div></footer>
 </body>

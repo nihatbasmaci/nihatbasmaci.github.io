@@ -22,28 +22,59 @@
 <link rel="stylesheet" href="/hatpusula/home.css">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@type": "MobileApplication",
- "name": "HatPusula: Arama Güvenliği",
- "operatingSystem": "iOS 18.2+",
- "softwareVersion": "2.0.0",
- "featureList": ["SMS filtering", "Suspicious link checks", "Personal call blocking"],
- "applicationCategory": "UtilitiesApplication",
- "url": "https://nihatbasmaci.github.io/hatpusula/en/",
- "inLanguage": "tr",
- "installUrl": "https://apps.apple.com/tr/app/id6849760077?l=tr",
- "image": "https://nihatbasmaci.github.io/hatpusula/img/icon.jpg",
- "screenshot": "https://nihatbasmaci.github.io/hatpusula/img/mesaj.jpg",
- "description": "Check a suspicious delivery text without opening its link, filter unknown SMS and block numbers you choose on iPhone. Learn how HatPusula works in Türkiye.",
- "offers": {
-  "@type": "Offer",
-  "price": "0",
-  "priceCurrency": "TRY"
- },
- "author": {
-  "@type": "Person",
-  "name": "Nihat Basmacı"
- }
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "HatPusula: Arama Güvenliği",
+  "operatingSystem": "iOS 18.2+",
+  "softwareVersion": "2.0.0",
+  "featureList": [
+    "SMS filtering",
+    "Suspicious link checks",
+    "Personal call blocking"
+  ],
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://nihatbasmaci.github.io/hatpusula/en/",
+  "inLanguage": "tr",
+  "installUrl": "https://apps.apple.com/tr/app/id6849760077?l=tr",
+  "image": "https://nihatbasmaci.github.io/hatpusula/img/icon.jpg",
+  "screenshot": "https://nihatbasmaci.github.io/hatpusula/img/mesaj.jpg",
+  "description": "Check a suspicious delivery text without opening its link, filter unknown SMS and block numbers you choose on iPhone. Learn how HatPusula works in Türkiye.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TRY"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Nihat Basmacı"
+  },
+  "@id": "https://nihatbasmaci.github.io/hatpusula/#app",
+  "alternateName": "HatPusula",
+  "identifier": "6849760077",
+  "sameAs": "https://apps.apple.com/tr/app/id6849760077",
+  "subjectOf": [
+    {
+      "@id": "https://nihatbasmaci.github.io/hatpusula/en/delivery-text/#article"
+    },
+    {
+      "@id": "https://nihatbasmaci.github.io/hatpusula/en/iphone-sms-filter/#article"
+    },
+    {
+      "@id": "https://nihatbasmaci.github.io/hatpusula/en/block-a-number/#article"
+    },
+    {
+      "@id": "https://nihatbasmaci.github.io/hatpusula/en/check-a-qr-code/#article"
+    },
+    {
+      "@id": "https://nihatbasmaci.github.io/hatpusula/en/after-a-suspicious-link/#article"
+    },
+    {
+      "@id": "https://nihatbasmaci.github.io/hatpusula/en/help-a-family-member/#article"
+    },
+    {
+      "@id": "https://nihatbasmaci.github.io/hatpusula/en/spam-report-and-appeal/#article"
+    }
+  ]
 }
 </script>
 
@@ -103,6 +134,9 @@
   ]
 }
 </script>
+<!-- hp-styles -->
+<link rel="stylesheet" href="/hatpusula/guides.css">
+<!-- /hp-styles -->
 </head>
 <body>
 <header class="top"><div class="in">
@@ -110,7 +144,7 @@
 <div class="start"><div><h1>Check a suspicious text without opening the link</h1>
 <p class="lead">HatPusula is an iPhone SMS filter for people who want to check a message on their phone, sort texts from unknown senders and block calls from numbers they choose.</p>
 <p class="lead">This guide covers version 2.0.0, available in Turkish on the Türkiye App Store for iOS 18.2 or later.</p>
-<a class="btn" href="https://apps.apple.com/tr/app/id6849760077?l=en">View on the Türkiye App Store</a></div>
+<a class="btn" href="https://apps.apple.com/tr/app/id6849760077?l=en">View on the Türkiye App Store</a><a class="guide-link" href="#guides">Browse the guides ↓</a></div>
 <div class="sms"><p class="from">Example delivery text</p>
 <p class="bubble">Delivery failed. <mark>Confirm your address</mark><sup>1</sup> at <mark class="url">parcel-test.invalid</mark><sup>2</sup></p>
 <ol><li>Were you expecting a delivery from this sender?</li><li>Compare the address with the carrier’s own site before acting. This example uses a fictional domain.</li></ol></div></div>
@@ -126,6 +160,18 @@
 <div><h3>Can it check a QR code?</h3><p>Yes. Scan a code or select a screenshot to inspect the address before visiting it.</p></div>
 <div><h3>Is HatPusula free?</h3><p>The basic message check, SMS filter and personal number list are free. Optional Plus subscriptions include custom filtering rules and PDF reports.</p></div>
 <div><h3>Where is the app available?</h3><p>This English guide describes the Turkish version. Check the App Store link above for availability in your region.</p></div>
-</div></section></div></main>
+</div></section></div><!-- hp-guides -->
+<section id="guides" class="in"><h2>Step-by-step iPhone guides</h2>
+<div class="guide-grid">
+<a href="/hatpusula/en/delivery-text/"><b>Suspicious delivery texts</b><span>Check a delivery fee or missed parcel text on iPhone using your order history and a screenshot. Learn what a matching tracking number can tell you.</span></a>
+<a href="/hatpusula/en/iphone-sms-filter/"><b>SMS filters and missing codes</b><span>Choose HatPusula in Messages, test it with a sample and check the folders where an expected verification code might have landed.</span></a>
+<a href="/hatpusula/en/block-a-number/"><b>Blocking calls and caller labels</b><span>Use a personal list to label or block calls on iPhone. Learn what a caller label means and why a familiar name cannot authenticate a call.</span></a>
+<a href="/hatpusula/en/check-a-qr-code/"><b>QR codes and link checks</b><span>Read a QR code from a photo or screenshot on iPhone. Use an example address to see how a familiar name can hide in the wrong part of a link.</span></a>
+<a href="/hatpusula/en/after-a-suspicious-link/"><b>After tapping a suspicious link</b><span>Use the steps that fit what happened, from visiting a page to sharing a password or sending a payment. Find out when to call your bank.</span></a>
+<a href="/hatpusula/en/help-a-family-member/"><b>Helping a family member</b><span>Practise with a sample, set up large buttons and share a summary of warning signs without forwarding a private text or verification code.</span></a>
+<a href="/hatpusula/en/spam-report-and-appeal/"><b>Spam reports and appeals</b><span>See what happens when you update the optional directory, report spam or dispute a caller label. Understand receipt tracking and retention.</span></a>
+</div></section>
+<!-- /hp-guides -->
+</main>
 <footer><div class="in"><p>Developed by Nihat Basmacı. Updated January 1, 2027.</p><nav><a href="/hatpusula/support/#english">Support</a><a href="/hatpusula/privacy/#english">Privacy</a><a href="/hatpusula/">Türkçe</a></nav></div></footer>
 </body></html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How long can a video be for 10, 16 or 25 MB? Calculator | Video Compressor</title>
+<meta name="description" content="Enter the length of your video and the size limit in MB, and see which resolution fits. With the formula, a table for 10, 16 and 25 MB, and the order that costs the least quality.">
+<link rel="canonical" href="https://nihatbasmaci.github.io/compressor/video-size-calculator/">
+<link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/compressor/video-size-calculator/">
+<link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/compressor/tr/video-boyutu-kucultme/">
+<link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/compressor/video-size-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Video Compressor – MB Target">
+<meta property="og:title" content="How long can a video be for 10, 16 or 25 MB? Calculator | Video Compressor">
+<meta property="og:description" content="Enter the length of your video and the size limit in MB, and see which resolution fits. With the formula, a table for 10, 16 and 25 MB, and the order that costs the least quality.">
+<meta property="og:url" content="https://nihatbasmaci.github.io/compressor/video-size-calculator/">
+<meta property="og:image" content="https://nihatbasmaci.github.io/compressor/img/og-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=1620501736">
+<meta name="theme-color" content="#93f0d4">
+<link rel="icon" href="/compressor/img/icon.jpg">
+<link rel="stylesheet" href="/compressor/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "How long can a video be to fit into 10, 16 or 25 MB?",
+ "description": "Enter the length of your video and the size limit in MB, and see which resolution fits. With the formula, a table for 10, 16 and 25 MB, and the order that costs the least quality.",
+ "inLanguage": "en",
+ "url": "https://nihatbasmaci.github.io/compressor/video-size-calculator/",
+ "datePublished": "2027-01-01",
+ "dateModified": "2027-01-01",
+ "image": "https://nihatbasmaci.github.io/compressor/img/og-en.jpg",
+ "author": {
+  "@type": "Person",
+  "name": "Nihat Basmacı"
+ },
+ "about": {
+  "@type": "MobileApplication",
+  "name": "Video Compressor – MB Target",
+  "operatingSystem": "iOS 17.0",
+  "applicationCategory": "MultimediaApplication",
+  "url": "https://nihatbasmaci.github.io/compressor/"
+ }
+}
+</script>
+</head>
+<body>
+<header class="slim"><div class="in"><div class="bar"><a class="brand" href="/compressor/"><img src="/compressor/img/icon.jpg" width="256" height="256" alt="">Compressor</a><span class="links"><a href="/compressor/#support">Support</a><a lang="tr" hreflang="tr" href="/compressor/tr/video-boyutu-kucultme/">Türkçe</a></span></div></div></header>
+<main><article><h1>How long can a video be to fit into 10, 16 or 25 MB?</h1>
+<p class="lead">At a small but clean picture size (480p), about 2 minutes fit into 10 MB, about 3½ minutes into 16 MB and a little over 5 minutes into 25 MB. At 720p it is about one minute, one minute 40 and two minutes 40. The length and the data per second decide the size, not the resolution alone.</p>
+<h2>Does your video fit?</h2>
+<form class="calc" onsubmit="return false"><label>Minutes <input id="m" type="number" inputmode="numeric" min="0" max="180" value="1"></label><label>Seconds <input id="s" type="number" inputmode="numeric" min="0" max="59" value="30"></label><label>Limit (MB) <input id="b" type="number" inputmode="numeric" min="1" max="4000" value="25"></label><p id="out" aria-live="polite">A video of 1 min 30 s fits into 25 MB at 720p. That leaves about 2,015 kbit per second for the picture.</p></form>
+<h2>How is it calculated?</h2>
+<p>One megabyte is 8,000 kilobits. Multiply the limit by 8,000 and divide it by the seconds of the video. The result is the data for one second, the bit rate.</p>
+<p class="sum">25 MB × 8,000 ÷ 90 seconds = 2,222 kbit/s</p>
+<p>A small share goes to the file structure and about 96 kbit to the sound. The rest is for the picture. 1080p needs about 2,500 kbit per second to look clean, 720p about 1,100 and 480p about 500.</p>
+<table class="fit"><thead><tr><th scope="col">Length</th><th scope="col">10 MB</th><th scope="col">16 MB</th><th scope="col">25 MB</th></tr></thead><tbody><tr><th scope="row">30 seconds</th><td class="q720">720p</td><td class="q1080">1080p</td><td class="q1080">1080p</td></tr><tr><th scope="row">1 minute</th><td class="q720">720p</td><td class="q720">720p</td><td class="q1080">1080p</td></tr><tr><th scope="row">2 minutes</th><td class="q480">480p</td><td class="q540">540p</td><td class="q720">720p</td></tr><tr><th scope="row">3 minutes</th><td class="no">trim or split</td><td class="q480">480p</td><td class="q540">540p</td></tr><tr><th scope="row">5 minutes</th><td class="no">trim or split</td><td class="no">trim or split</td><td class="q480">480p</td></tr></tbody></table>
+<p class="note">Estimates for 30 frames per second in H.264. At 60 frames the picture needs twice the data. HEVC stores the same picture in less space, but some older devices cannot play it.</p>
+<h2>What to reduce first</h2>
+<ol><li><strong>Cut the start and the end.</strong> Half the length is half the size, and the picture stays as it is. You can do this in Photos with Edit.</li><li><strong>Go from 60 to 30 frames per second.</strong> Except for sports, few people notice.</li><li><strong>Make the picture smaller.</strong> 1080p instead of 4K, 720p for longer videos. On a phone screen 720p is often enough.</li><li><strong>Reduce or remove the sound.</strong> In a long, small file it can take a fifth of the space.</li><li><strong>If it still does not fit, split it.</strong> A video of more than five minutes does not go into one good file of 25 MB. <a href="/compressor/split-video-by-size/">How to split a video by file size</a></li></ol>
+<h2>Smaller from the start</h2>
+<p>Open Camera in the Settings of the iPhone and record video in 1080p at 30 frames. New videos are then small from the start. Keep 4K for what you will watch on a large screen.</p>
+<h2>With the app</h2>
+<div class="end"><div><p>Video Compressor – MB Target does this calculation for you. Choose 10, 16 or 25 MB, or any number from 1 to 500 MB, and it sets the picture size and the bit rate. Then you watch the result next to the original. Three videos a day are free.</p><p><a class="btn" href="https://apps.apple.com/us/app/id1620501736">Get it on the App Store</a></p><p><a href="/compressor/">Everything the app does</a></p></div><img src="/compressor/img/target-en.jpg" width="640" height="859" alt="The app with a 216.8 MB video open and a target of 25 MB per file" loading="lazy"></div>
+</article></main><footer><div class="in"><p>Developer: Nihat Basmacı. Updated January 1, 2027, for version 4.0.</p><nav><a href="/compressor/support/">Support page</a><a href="/compressor/privacy/">Privacy</a><a href="/compressor/terms/">Terms</a><a href="https://apps.apple.com/us/developer/id1231971218">Other apps</a></nav></div></footer>
+<script>
+(function(){var m=document.getElementById('m'),s=document.getElementById('s'),b=document.getElementById('b'),o=document.getElementById('out');
+var P=[['4K',3840*2160],['1440p',2560*1440],['1080p',1920*1080],['720p',1280*720],['540p',960*540],['480p',854*480]];
+function n(x){return x.toLocaleString('en-US',{maximumFractionDigits:0});}
+function d(t){var a=Math.floor(t/60),c=Math.round(t%60);return (a?a+' min':'')+(a&&c?' ':'')+(c?c+' s':'');}
+function go(){var t=(+m.value||0)*60+(+s.value||0),mb=+b.value||0;if(t<=0||mb<=0){o.textContent='Enter the length and the limit.';return;}
+var v=mb*7600/t-96,h=null;
+for(var i=0;i<P.length;i++)if(v*1000/(P[i][1]*30)>=.04){h=P[i][0];break;}
+if(h)o.textContent='A video of '+d(t)+' fits into '+n(mb)+' MB at '+h+'. That leaves about '+n(v)+' kbit per second for the picture.';
+else{var L=Math.floor(mb*7600/588);o.textContent='A video of '+d(t)+' is too long for one good file of '+n(mb)+' MB. Trim it to '+d(L)+' or less, or split it into parts.';}}
+[m,s,b].forEach(function(x){x.addEventListener('input',go);});go();})();
+</script>
+</body>
+</html>

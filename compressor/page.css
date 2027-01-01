@@ -77,3 +77,8 @@ footer a{color:#fff;margin-right:20px;display:inline-block;padding:4px 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 :lang(tr) h1{line-height:1.09}:lang(tr) h2{line-height:1.1}
+.calc select{display:block;width:100%;height:59px;margin-top:6px;padding:0 10px;font:700 26px/1.2 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;color:var(--navy);border:2px solid var(--navy);border-radius:12px;background:#fff}
+.calc.five{grid-template-columns:repeat(6,1fr);align-items:end}
+.calc.five label{grid-column:span 2}.calc.five label:nth-of-type(n+4){grid-column:span 3}
+.calc+p{margin-top:18px}
+@media(max-width:700px){.calc select{height:52px;padding:0 2px;font-size:20px}}

@@ -1,20 +1,216 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tek Teker: Wheelie Rider</title>
-<link rel="stylesheet" href="./style.css">
+<title>Tek Teker – Offline motorcycle wheelie game for iPhone</title>
+<meta name="description" content="Preview Tek Teker, a single-player iPhone wheelie game set in a Turkish neighborhood. Ride offline, steer by touch or tilt and land softly for a 15% bonus.">
+<link rel="canonical" href="https://nihatbasmaci.github.io/tek-teker/">
+<link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/tek-teker/">
+<link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/tek-teker/tr/">
+<link rel="alternate" hreflang="pt-BR" href="https://nihatbasmaci.github.io/tek-teker/pt-br/">
+<link rel="alternate" hreflang="es-MX" href="https://nihatbasmaci.github.io/tek-teker/es-mx/">
+<link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/tek-teker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tek Teker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_MX">
+<meta property="og:title" content="Tek Teker – Offline motorcycle wheelie game for iPhone">
+<meta property="og:description" content="Preview Tek Teker, a single-player iPhone wheelie game set in a Turkish neighborhood. Ride offline, steer by touch or tilt and land softly for a 15% bonus.">
+<meta property="og:url" content="https://nihatbasmaci.github.io/tek-teker/">
+<meta property="og:image" content="https://nihatbasmaci.github.io/tek-teker/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tek Teker motorcycle ride under pennants on a Turkish market street.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc52e">
+<link rel="icon" href="./img/icon.jpg">
+<link rel="stylesheet" href="./home.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "@id": "https://nihatbasmaci.github.io/tek-teker/#game",
+  "name": "Tek Teker: Wheelie Rider",
+  "alternateName": "Tek Teker",
+  "url": "https://nihatbasmaci.github.io/tek-teker/",
+  "inLanguage": "en",
+  "description": "Preview Tek Teker, a single-player iPhone wheelie game set in a Turkish neighborhood. Ride offline, steer by touch or tilt and land softly for a 15% bonus.",
+  "author": {
+    "@type": "Person",
+    "name": "Nihat Basmacı"
+  },
+  "gamePlatform": "iPhone",
+  "operatingSystem": "iOS 18.0+",
+  "applicationCategory": "GameApplication",
+  "genre": "Motorcycle balance game",
+  "playMode": "https://schema.org/SinglePlayer",
+  "numberOfPlayers": {
+    "@type": "QuantitativeValue",
+    "value": 1
+  },
+  "image": "https://nihatbasmaci.github.io/tek-teker/img/icon.jpg",
+  "screenshot": "https://nihatbasmaci.github.io/tek-teker/img/wheelie.jpg"
+}
+</script>
 </head>
-<body>
-<header><a href="./">Tek Teker</a></header>
-<nav><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav>
+<body id="top">
+<a class="skip" href="#controls">Skip to the riding guide</a>
+<header id="game">
+  <div class="wrap">
+    <div class="mast">
+      <a class="brand" href="#top"><img src="./img/icon.jpg" width="256" height="256" alt="">Tek Teker</a>
+      <nav class="languages" aria-label="Language">
+<a lang="en" hreflang="en" href="./" aria-current="page" aria-label="English">EN</a>
+<a lang="tr" hreflang="tr" href="./tr/" aria-label="Türkçe">TR</a>
+<a lang="pt-BR" hreflang="pt-BR" href="./pt-br/" aria-label="Português do Brasil">PT-BR</a>
+<a lang="es-MX" hreflang="es-MX" href="./es-mx/" aria-label="Español de México">ES-MX</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <div>
+        <p class="kicker"><a href="#release">Game preview</a> <span>iPhone · iOS 18+</span></p>
+        <h1>Tek Teker</h1>
+        <p class="lead">Tek Teker is an offline motorcycle wheelie game for iPhone. Weave between taxis in a Turkish neighborhood and bring the front wheel down gently to keep your points. How far can you go on one wheel?</p>
+        <div class="actions">
+          <a class="button" href="#controls">Learn the controls <span aria-hidden="true">↓</span></a>
+          <a href="#facts">Game facts</a>
+        </div>
+      </div>
+      <img class="phone" src="./img/wheelie.jpg" width="600" height="1304" alt="Tek Teker rider balancing at 49° on a street at sunset, with 805 points still in the air." fetchpriority="high">
+    </div>
+  </div>
+</header>
+<nav class="index" aria-label="On this page">
+  <div class="wrap">
+    <a href="#controls">Controls</a>
+    <a href="#scoring">Scoring</a>
+    <a href="#route">Route</a>
+    <a href="#garage">Garage</a>
+    <a href="#faq">FAQ</a>
+    <a href="#release">Release</a>
+  </div>
+</nav>
 <main>
-<h1>Keep the front wheel up</h1>
-<p>Tek Teker is a motorcycle game for iPhone. Lift the front wheel, hold the balance and slip through the traffic of a Turkish neighbourhood. No account, no purchases, no internet needed. An ad plays only when you choose one for a reward.</p>
-<p>This is a game. Don't try wheelies on a real road, and always wear a helmet.</p>
-<p><a href="support/">Support</a> · <a href="privacy/">Privacy policy</a></p>
+  <section class="wrap pair" id="controls">
+    <div>
+      <h2>How do I hold a wheelie?</h2>
+      <p>Hold your iPhone upright. The first lesson takes you to an empty road so you can practice with both thumbs before you meet traffic.</p>
+      <ol>
+        <li><strong>Build up speed.</strong> Press and hold the right side of the screen for throttle. Slide your left thumb sideways to steer.</li>
+        <li><strong>Lift the front.</strong> Drag your right thumb down without lifting it. Watch the angle gauge on the right edge.</li>
+        <li><strong>Find the green zone.</strong> Ease your right thumb up a little, then pull back down in small steps. If the bike starts to tip over backwards, drag your left thumb down for the rear brake.</li>
+        <li><strong>Land softly.</strong> Move your right thumb up slowly. Your landing decides how many points you keep.</li>
+      </ol>
+      <h3 id="tilt">Can I steer by tilting my iPhone?</h3>
+      <p>Yes. Open Settings from the gear on the main screen and choose Tilt under Steering. Tilt gently to either side. Your left thumb still controls the rear brake.</p>
+    </div>
+    <img class="shot" src="./img/buses.jpg" width="600" height="1304" alt="The rider steers between two white buses on the coast road." loading="lazy">
+  </section>
+  <section class="wrap pair flip" id="scoring">
+    <div>
+      <h2>What does the angle mean?</h2>
+      <p>Keep the front wheel up for more than 0.35 seconds to start scoring. Each meter then earns points based on the angle. Close passes on one wheel raise a separate combo multiplier up to ×8.</p>
+      <table>
+        <thead><tr><th scope="col">Angle</th><th scope="col">Base</th><th scope="col">Effect</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">12° – &lt;38°</th><td><b>×1</b></td><td>Low wheelie</td></tr>
+          <tr><th scope="row">38° – &lt;58°</th><td><b>×2</b></td><td>Green balance zone</td></tr>
+          <tr><th scope="row">58° – 74°</th><td><b>×3</b></td><td>Tail scrape and sparks</td></tr>
+          <tr><th scope="row">&gt;74°</th><td><b>0</b></td><td>You flip over</td></tr>
+        </tbody>
+      </table>
+      <h3>What if I have 800 points in the air?</h3>
+      <p>A soft landing banks 920 points (+15%). A normal one keeps 800. A hard landing keeps 400. A fall costs the 800 in the air, but you keep points from earlier landings.</p>
+    </div>
+    <img class="shot" src="./img/sparks.jpg" width="600" height="1304" alt="Sparks fly from the tail of the bike at 58° on a night ride." loading="lazy">
+  </section>
+  <section class="wrap route" id="route">
+    <div>
+      <h2>A lap through a Turkish neighborhood</h2>
+      <p>Start among the shops and taxis, climb past painted houses and follow the seafront back through the park. The streets form one loop. The name Tek Teker means “one wheel” in Turkish. YAVAŞ on the road means “slow”.</p>
+      <p>The same street changes as you progress. Start in the afternoon, unlock sunset at rank 2 and night at rank 4.</p>
+    </div>
+    <figure><img class="shot" src="./img/hair.jpg" width="600" height="1304" alt="Shopfronts and colorful pennants above the busy market street in daylight." loading="lazy"><figcaption>Afternoon</figcaption></figure>
+    <figure><img class="shot" src="./img/night.jpg" width="600" height="1304" alt="The same street at night with lit shop windows." loading="lazy"><figcaption>Night</figcaption></figure>
+  </section>
+  <section id="garage">
+    <div class="wrap pair">
+      <div>
+        <h2>How do I unlock new motorcycles?</h2>
+        <p>Earn a coin for every 10 points you bank. Missions give extra coins and a star each. Three stars move you up one rank.</p>
+        <dl class="bikes">
+          <div><dt>Çıtır 50</dt><dd>Start on this light moped.</dd></div>
+          <div><dt>Kurye 125</dt><dd>At rank 3, spend 2,500 coins on this steady delivery bike.</dd></div>
+          <div><dt>Kanka 250</dt><dd>At rank 6, spend 9,000 coins on a more powerful bike that lifts quickly.</dd></div>
+        </dl>
+        <p>Choose from eight colors. The engine, balance, brakes and tires each have five upgrade levels. If the bike feels twitchy on a bumpy road, try improving its balance.</p>
+      </div>
+      <img class="shot" src="./img/garage.jpg" width="600" height="1304" alt="Green Kurye 125 delivery bike with eight paint choices and four upgrade rows." loading="lazy">
+    </div>
+  </section>
+  <section class="wrap" id="facts">
+    <h2>Tek Teker at a glance</h2>
+    <dl>
+      <div><dt>Game title</dt><dd>Tek Teker: Wheelie Rider</dd></div>
+      <div><dt>Developer</dt><dd>Nihat Basmacı</dd></div>
+      <div><dt>Device</dt><dd>iPhone with iOS 18 or later, held upright.</dd></div>
+      <div><dt>Players</dt><dd>Single-player. Try to beat your own score or finish missions. There is no multiplayer racing.</dd></div>
+      <div><dt>Languages</dt><dd>18 interface languages including English, Turkish, Brazilian Portuguese and Spanish. The shop signs stay in Turkish.</dd></div>
+      <div><dt>Cost</dt><dd>Free to play. Earn bikes and upgrades by riding and completing missions. Watching ads is optional.</dd></div>
+    </dl>
+  </section>
+  <section class="wrap" id="faq">
+    <h2>Questions about Tek Teker</h2>
+    <div class="answers">
+      <div id="offline">
+        <h3>Can I play in Airplane Mode?</h3>
+        <p>Yes. Once the game is installed, riding, missions and the garage work offline. You can play without creating a game account. Optional reward ads require an internet connection.</p>
+      </div>
+      <div id="ads">
+        <h3>Do I have to watch ads between rides?</h3>
+        <p>No. Ads play only when you choose a reward. In a regular ride you can get up once for free. After a second fall, you can choose to watch an ad for one extra restart.</p>
+      </div>
+      <div id="rewards">
+        <h3>When can I double my coins?</h3>
+        <p>Finish a ride with more than 25 meters total on one wheel to unlock rewards. The option can appear on that very first results screen if you earned at least 10 ride coins. Each eligible ride lets you double ride coins once by watching an ad. Mission bonuses stay the same.</p>
+      </div>
+      <div id="lesson">
+        <h3>Where can I practice without traffic?</h3>
+        <p>Tap the gear on the main screen and choose Repeat the lesson. Practice steering first, then try holding the angle in the green zone for a few seconds.</p>
+      </div>
+      <div id="progress">
+        <h3>Does progress move to another phone?</h3>
+        <p>The game saves your coins, bikes and records on your iPhone. It has no game account for syncing progress. Deleting the app removes the local save.</p>
+      </div>
+      <div id="platforms">
+        <h3>Is there an Android version?</h3>
+        <p>This preview covers the iPhone game. There is no Android or dedicated iPad version of Tek Teker.</p>
+      </div>
+      <div id="release">
+        <h3>Is Tek Teker out yet?</h3>
+        <p>This preview covers the iPhone game. An App Store link will appear here once the game is available.</p>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>© 2026 Nihat Basmacı</footer>
+<footer>
+  <div class="wrap">
+    <p class="safety">Keep wheelies in the game. Never try one on a real road. Always wear a helmet.</p>
+    <div class="foot">
+      <div>
+        <p>Developed by Nihat Basmacı</p>
+        <p>Need help? Email <a href="mailto:nihatbasmaci@hotmail.com">nihatbasmaci@hotmail.com</a>. Include your iPhone model, iOS version and what happened.</p>
+      </div>
+      <nav aria-label="Help and information">
+        <a hreflang="en" href="./support/">Support</a>
+        <a hreflang="en" href="./privacy/">Privacy policy</a>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </nav>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

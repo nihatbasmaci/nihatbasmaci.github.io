@@ -1,0 +1,148 @@
+/* Tek Teker. The colours and slanted type follow the in-game road signs. */
+:root {
+  --sun: #ffc52e;
+  --ink: #171921;
+  --paper: #f8f5ec;
+  --line: #d8d3c6;
+  --accent: #a5321d;
+  --green: #50df95;
+  --display: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", "Arial Black", sans-serif;
+  --gap: clamp(54px, 7.2vw, 96px);
+  --shot: clamp(235px, 26vw, 298px);
+}
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1.25rem }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 500 18px/1.55 "Avenir Next", Avenir, "Segoe UI", Roboto, sans-serif }
+a { color: inherit; text-decoration-thickness: .08em; text-underline-offset: .21em }
+a:hover { text-decoration-thickness: .16em }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px }
+.wrap { width: min(88%, 1080px); margin-inline: auto }
+.skip { position: absolute; top: -100vh; left: 1rem; background: var(--ink); color: white; padding: 12px; z-index: 2 }
+.skip:focus { top: 1rem }
+p, ol, dl, h1, h2, h3, dd, figure { margin: 0 }
+p + p { margin-top: 1em }
+h1, h2, .brand, .button, .bikes dt, td b { font: italic 900 1em/1.06 var(--display); letter-spacing: -.022em }
+h2 { font-size: clamp(2.1rem, 4.3vw, 3.25rem); text-wrap: balance; margin-bottom: 22px }
+h3 { font-size: 1.2em; line-height: 1.25; letter-spacing: -.015em; margin-bottom: 9px; text-wrap: pretty }
+
+/* Opening spread */
+header { background: var(--sun); overflow: hidden }
+.mast, .brand, .languages, .actions, .kicker, .index .wrap, .foot { display: flex; align-items: center; gap: 12px }
+.mast { justify-content: space-between; padding-block: 17px; border-bottom: 2px solid rgb(23 25 33 / 22%) }
+.brand { font-size: 27px; text-decoration: none }
+.brand img { display: block; width: 45px; height: 45px; border-radius: 12px }
+.languages { gap: 2px; font-size: 14px; font-weight: 800 }
+.languages a { padding: 10px 12px; border-radius: 8px; text-decoration: none }
+.languages a:hover { background: #ffe394 }
+.languages a[aria-current] { background: var(--ink); color: white; outline-color: var(--ink) }
+.hero { display: grid; grid-template-columns: 58% 42%; align-items: center }
+.hero > div { padding-block: clamp(40px, 6vw, 88px); position: relative; z-index: 1 }
+.kicker { gap: 17px; font-weight: 800; font-size: 15px; flex-wrap: wrap }
+.kicker span { border-left: 2px solid currentColor; padding-left: 17px }
+h1 { font-size: clamp(4rem, 10.3vw, 8.2rem); margin: 13px 0 20px -0.02em; line-height: 1; letter-spacing: -.025em; word-spacing: .025em }
+.lead { font-size: clamp(19px, 2vw, 23px); max-width: 26em; line-height: 1.46; font-weight: 500; text-wrap: pretty }
+.actions { gap: 15px 28px; flex-wrap: wrap; font-size: 17px; font-weight: 750; margin-top: 32px }
+.button { background: var(--ink); color: var(--sun); text-decoration: none; display: inline-flex; align-items: center; padding: 17px 23px; font-size: 24px; gap: 17px; border-radius: 11px; outline-color: var(--ink) }
+.button:hover { color: white }
+.button span { font-style: normal }
+.phone { width: min(76%, 313px); height: auto; transform: rotate(8deg); margin: 40px 0 -102px; align-self: end; justify-self: center; border-radius: 38px; border: 8px solid var(--ink); box-shadow: 13px 11px 0 #dd941d; background: var(--ink) }
+.index { position: relative; background: var(--ink); color: white }
+.index::before { content: ""; display: block; background: repeating-linear-gradient(115deg,var(--ink) 0 29px,var(--sun) 29px 58px); height: 12px }
+.index .wrap { flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding-block: 10px }
+.index a { text-decoration: none; font-size: 16px; font-weight: 700; padding-block: 12px }
+.index a:hover { color: var(--sun); text-decoration: underline }
+
+/* Guide and in-game screenshots */
+section { margin-top: var(--gap) }
+.pair { display: grid; align-items: center; grid-template-columns: 1fr var(--shot); gap: var(--gap) }
+.flip { grid-template-columns: var(--shot) 1fr }
+.flip > div { order: 2 }
+.shot { width: 100%; display: block; height: auto; border-radius: 27px; background: var(--ink) }
+ol { padding-left: 1.6em; margin: 1.25em 0 }
+li { padding-left: 5px; margin-top: 10px }
+li::marker { font-weight: 900; color: var(--accent) }
+#tilt, #scoring h3 { color: var(--accent) }
+table { width: 100%; border-collapse: collapse; text-align: left; margin: 1.15em 0 1.5em; font-size: .95em }
+th, td { padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line) }
+td:last-child { padding-right: 0 }
+thead th { color: #615e55; font-size: .92em }
+tbody th { font-variant-numeric: tabular-nums; white-space: nowrap }
+td b { display: inline-block; min-width: 54px; text-align: center; background: #e5e0d6; border-radius: 7px; font-size: 1.26em; padding: 5px }
+tr:nth-child(2) b { background: var(--green) }
+tr:nth-child(3) b { background: #ff9c43 }
+tr:nth-child(4) b { background: var(--ink); color: white }
+.route { display: grid; grid-template-columns: 1.52fr 1fr 1fr; align-items: center; gap: 22px }
+.route > div { margin-right: 17px }
+figure { text-align: center }
+figcaption { margin-top: 10px; font-weight: 700; font-size: 16px }
+#garage { background: var(--ink); color: var(--paper); padding-block: calc(var(--gap) * .85); scroll-margin-top: -1.25rem }
+#garage h2 { color: var(--sun) }
+dl > div { display: grid; grid-template-columns: 23% 1fr; gap: 18px; padding-block: 15px; border-top: 1px solid var(--line) }
+dt { font-weight: 750 }
+.bikes { margin: 1.45em 0 }
+.bikes div { grid-template-columns: 132px 1fr; border-color: #494953 }
+.bikes div:last-child { border-bottom: 1px solid #494953 }
+.bikes dt { font-size: 23px; color: var(--sun); padding-top: 2px }
+.answers { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 58px }
+.answers > div { border-top: 1px solid var(--line); padding-top: 23px }
+#release { grid-column: 1/-1; border-color: var(--ink) }
+
+/* Support */
+footer { background: var(--sun); margin-top: var(--gap); padding-block: 28px 38px }
+.safety { font-size: 1.1em; font-weight: 800; padding-bottom: 18px; border-bottom: 2px solid #19172240 }
+.foot { font-size: 16px; justify-content: space-between; align-items: flex-start; gap: 16px 44px; margin-top: 24px }
+.foot p { max-width: 38em; overflow-wrap: anywhere }
+.foot nav { display: grid; font-weight: 700; min-width: 155px }
+.foot nav a { padding-block: 7px }
+@media (max-width: 960px) {
+  .wrap { width: 90% }
+  body { font-size: 17px }
+  .pair { gap: 42px }
+  .route { grid-template-columns: 1.6fr 1fr 1fr; gap: 14px }
+  .route > div { margin: 0 }
+  .answers { column-gap: 32px }
+  .phone { margin-bottom: -90px; width: 76% }
+  .actions { column-gap: 18px }
+  .button { font-size: 21px; padding: 16px 18px }
+}
+@media (max-width: 760px) {
+  .wrap { width: min(90%, 570px) }
+  .mast { padding-block: 12px }
+  .brand { font-size: 22px; gap: 9px }
+  .brand img { width: 38px; height: 38px; border-radius: 9px }
+  .languages { font-size: 13px }
+  .languages a { padding: 10px 8px }
+  .hero, .pair, .answers { grid-template-columns: 1fr }
+  .hero > div { padding-block: 30px 0 }
+  h1 { font-size: clamp(3.85rem, 18vw, 6.5rem); margin-block: 10px 14px }
+  .kicker { font-size: 14px; gap: 12px }
+  .kicker span { padding-left: 12px }
+  .actions { font-size: 16px; margin-top: 22px }
+  .phone { width: min(66%, 252px); margin: 34px 0 -104px; border-width: 6px; border-radius: 28px }
+  .index .wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 6px; text-align: center }
+  .index a { font-size: 15px; padding-block: 9px }
+  .pair { gap: 26px }
+  .flip > div { order: 0 }
+  .shot { max-width: 244px; margin-inline: auto; border-radius: 23px }
+  .route { grid-template-columns: 1fr 1fr }
+  .route > div { grid-column: 1/-1; margin-bottom: 10px }
+  .route .shot { border-radius: 16px }
+  dl > div, .bikes div { grid-template-columns: 1fr; gap: 4px }
+  .foot { flex-direction: column }
+  .foot nav { display: flex; gap: 0 20px; flex-wrap: wrap }
+}
+@media (max-width: 430px) {
+  .brand { font-size: 20px; gap: 6px }
+  .languages { font-size: 12px }
+  .languages a { padding: 12px 6px }
+  .button { padding: 14px 15px; font-size: 20px; gap: 10px }
+  .actions { font-size: 15px; column-gap: 15px }
+  table { font-size: 15px; line-height: 1.35 }
+  th, td { padding-right: 8px }
+  td b { min-width: 41px }
+}
+@media (max-width: 367px) {
+  .brand img { display: none }
+  .index a { font-size: 13px }
+  .actions { align-items: flex-start; flex-direction: column }
+}

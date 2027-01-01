@@ -9,7 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://nihatbasmaci.github.io/apex/tv-guide-empty/">
 <link rel="alternate" hreflang="tr" href="https://nihatbasmaci.github.io/apex/tr/tv-rehberi-bos/">
 <link rel="alternate" hreflang="x-default" href="https://nihatbasmaci.github.io/apex/tv-guide-empty/">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Apex IPTV">
 <meta property="og:title" content="TV guide empty in your M3U player? Four things to check | Apex IPTV">
 <meta property="og:description" content="Why the TV guide (EPG) of an M3U playlist stays empty: no guide address, channel IDs that do not match, old data or a wrong time zone, and what to ask your provider.">
@@ -19,16 +19,43 @@
 <meta name="apple-itunes-app" content="app-id=6470847376">
 <link rel="icon" href="/apex/img/icon.jpg">
 <link rel="stylesheet" href="/apex/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "url": "https://nihatbasmaci.github.io/apex/tv-guide-empty/",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "https://nihatbasmaci.github.io/#nihat",
+    "name": "Nihat Basmacı",
+    "url": "https://nihatbasmaci.github.io/"
+  },
+  "description": "Why the TV guide (EPG) of an M3U playlist stays empty: no guide address, channel IDs that do not match, old data or a wrong time zone, and what to ask your provider.",
+  "image": "https://nihatbasmaci.github.io/apex/img/tv-guide-en.jpg",
+  "headline": "Why the TV guide stays empty in an M3U player, and what to check",
+  "mainEntityOfPage": "https://nihatbasmaci.github.io/apex/tv-guide-empty/",
+  "dateModified": "2027-01-01",
+  "about": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://nihatbasmaci.github.io/apex/#app",
+      "name": "IPTV Smarters Pro: Apex",
+      "url": "https://nihatbasmaci.github.io/apex/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header class="in"><div class="bar"><a class="brand" href="/apex/"><img src="/apex/img/icon.jpg" width="256" height="256" alt="">Apex</a><a class="lang" lang="tr" hreflang="tr" href="/apex/tr/tv-rehberi-bos/">Türkçe</a></div></header>
 <main><article>
 <h1>Why the TV guide stays empty in an M3U player, and what to check</h1>
-<p class="lead">A playlist holds channel names and stream addresses, not programs. The programs come from a second file, the guide (EPG), usually in XMLTV format. If the player cannot find that file, or cannot match it to your channels, the guide stays empty. The four checks below work with any player.</p>
+<p class="lead">A playlist holds channel names and stream addresses, not programs. The programs come from a second file, the guide (EPG), usually in XMLTV format. If the player cannot find that file, or cannot match it to your channels, the guide stays empty. These checks cover M3U playlists on iPhone, iPad and Apple TV.</p>
 <h2>1. Does the playlist name a guide address?</h2>
 <p>Open the M3U file in a text editor and look at the first line. A list with a guide looks like this:</p>
 <pre>#EXTM3U <b>url-tvg</b>="https://example.com/guide.xml"</pre>
-<p>Some lists write <code>x-tvg-url</code> instead. If neither is there, the list has no guide of its own. With a provider login you do not need this line, because the guide belongs to the account.</p>
+<p>Some lists write <code>x-tvg-url</code> instead. If neither is there, the list has no guide of its own. With a provider login you do not need this line, because a compatible service can supply the guide separately.</p>
 <h2>2. Do the channel IDs match?</h2>
 <p>Each channel line carries an ID, and the guide file uses the same ID for its programs:</p>
 <pre>#EXTINF:-1 <b>tvg-id="sample.one"</b>,Sample One
@@ -37,16 +64,18 @@
 <h2>3. Is the guide data up to date?</h2>
 <p>Guide files cover a few days. If the provider stops renewing the file, the last program ends one evening and everything after it is blank. Look for the newest <code>start</code> value in the file: its first eight digits are the date.</p>
 <h2>4. Are the programs shifted by one or more hours?</h2>
-<p>Then the guide is there, but its time zone is wrong. The digits after the time, such as <code>+0000</code>, say which zone the time is in. If they are wrong or missing, players show the programs too early or too late.</p>
+<p>Check the device clock and the time zone in the guide. The digits after the time, such as <code>+0000</code>, say which zone the time is in. If they are wrong or missing, players show the programs too early or too late.</p>
 <h2>What to write to your provider</h2>
 <div class="ask"><p>“Does my list include an XMLTV guide? Please check that the url-tvg address in the first line works, that the tvg-id of my channels matches the guide, and that the times carry the right time zone.”</p></div>
-<h2>How Apex handles it</h2>
+<h2>How Apex handles it on Apple devices</h2>
 <ol><li>Apex reads the guide address from the first line of your M3U list, or from your provider account.</li><li>Every channel with a matching ID appears under TV Guide on the home screen, with the current and the next program.</li><li>If the list has no guide, the TV Guide tile is hidden.</li><li>The guide is refreshed when it is older than six hours. The arrow at the top right loads it again at once.</li></ol>
 <img class="phone" src="/apex/img/phone-guide-en.jpg" width="600" height="1077" alt="TV Guide on an iPhone with invented sample channels, the current program marked Now and the refresh arrow at the top right" loading="lazy">
 <p class="cap">Channels and programs in the picture are invented.</p>
 <p>One limit: Apex has no field for a separate guide address. The guide has to come with your list or login.</p>
 <p><a href="/apex/">More about Apex</a>, a live TV player without channels of its own.</p>
+<p>Using Android TV? Apex can show now and next for compatible Xtream sources. An XMLTV link in a plain M3U playlist will not enable a full guide on Android.</p>
+<nav><p><a href="/apex/android/">Apex for Android and Android TV</a> · <a href="/apex/catch-up/">Restart or replay a TV program</a> · <a href="/iptv/m3u-xtream/">M3U link or Xtream login?</a> · <a href="/iptv/">Compare Apex and Nova</a></p></nav>
 </article></main>
 <footer><div class="in"><p><strong>Support:</strong> open Settings, Help in the app, or use the <a href="/iptv-support/#en">support page</a>. Include the app version and your device model. Never send passwords or your playlist link by e-mail.</p>
-<p>Developer: Nihat Basmacı. Updated December 31, 2026. Channels and programs in the pictures are invented. Sample films: Blender Foundation, CC BY, studio.blender.org.</p>
+<p>Developer: Nihat Basmacı. Updated January 1, 2027. Channels and programs in the pictures are invented. Sample films: Blender Foundation, CC BY, studio.blender.org.</p>
 <nav><a href="/iptv-support/#en">Support</a><a href="/privacy-policy/">Privacy</a><a href="/terms-and-conditions/">Terms</a><a href="https://apps.apple.com/us/developer/id1231971218">Other apps</a></nav></div></footer></body></html>
